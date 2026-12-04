@@ -1,0 +1,2677 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>မြန်မာ Essay 300 & Vocabulary 300 — ဆရာနှင့် လေ့ကျင့်ရေးစတူဒီယို</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Noto Sans Myanmar, Inter & Merriweather -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans Myanmar"', 'Inter', 'sans-serif'],
+            serif: ['Merriweather', '"Noto Sans Myanmar"', 'serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: "Noto Sans Myanmar", "Inter", sans-serif;
+    }
+    .essay-paper {
+      font-family: "Merriweather", "Noto Sans Myanmar", Georgia, serif;
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(148, 163, 184, 0.45);
+      border-radius: 9999px;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-[#FAF8F5] text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen transition-colors duration-200 flex flex-col">
+
+  <!-- Top Academic Navigation Header -->
+  <header class="sticky top-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b border-amber-200/70 dark:border-slate-800 shadow-2xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-700 to-teal-800 flex items-center justify-center text-white font-serif font-bold text-xl shadow-sm shrink-0">
+          ✍
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-2">
+            <h1 class="text-sm sm:text-base font-bold tracking-tight truncate">
+              မြန်မာ Essay 300 & Vocabulary 300 ဆရာ
+            </h1>
+            <span class="hidden md:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
+              100% FREE · COMPLETE EDITION
+            </span>
+          </div>
+          <p class="text-xs text-slate-500 dark:text-slate-400 truncate">
+            မရှိမဖြစ် Vocabulary ၃၀၀ ၊ မကျက်မဖြစ် Essay အပုဒ် ၃၀၀ နှင့် ဆရာ့အကဲဖြတ်စနစ်
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <!-- Progress Counters -->
+        <div class="hidden lg:flex items-center gap-3 px-3 py-1.5 rounded-xl bg-stone-100 dark:bg-slate-800 text-xs font-bold">
+          <span class="text-indigo-700 dark:text-indigo-300">📚 Vocab: <span id="headerVocabProgress">0</span>/300</span>
+          <span class="text-stone-300 dark:text-slate-600">|</span>
+          <span class="text-emerald-700 dark:text-emerald-300">📄 Essay: <span id="headerEssayProgress">0</span>/300</span>
+        </div>
+
+        <button
+          id="quickPracticeJumpBtn"
+          type="button"
+          class="px-3 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs sm:text-sm font-semibold shadow-xs transition flex items-center gap-1.5"
+        >
+          <span>📝</span>
+          <span class="hidden sm:inline">ကိုယ်တိုင်ရေးမယ်</span>
+          <span class="sm:hidden">ရေးမယ်</span>
+        </button>
+
+        <button
+          id="themeToggleBtn"
+          type="button"
+          title="အလင်း/အမှောင် အသွင်ပြောင်းရန်"
+          class="p-2 rounded-xl border border-stone-200 dark:border-slate-700 hover:bg-stone-100 dark:hover:bg-slate-800 transition"
+        >
+          <span id="themeIcon">🌙</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Primary 4-Tab Navigation Bar -->
+    <div class="border-t border-stone-200/70 dark:border-slate-800 bg-stone-50/80 dark:bg-slate-900/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 flex overflow-x-auto no-scrollbar gap-1.5 py-2">
+        <button
+          data-tab="guide"
+          class="main-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap bg-emerald-700 text-white shadow-xs transition"
+        >
+          🧑‍🏫 ၁။ ဆရာ့လမ်းညွှန် (Essay & Letter)
+        </button>
+        <button
+          data-tab="vocab"
+          class="main-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-stone-100 dark:hover:bg-slate-700 transition"
+        >
+          📚 ၂။ မရှိမဖြစ် Vocabulary 300
+        </button>
+        <button
+          data-tab="models"
+          class="main-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-stone-100 dark:hover:bg-slate-700 transition"
+        >
+          📄 ၃။ မကျက်မဖြစ် Essay အပုဒ် 300
+        </button>
+        <button
+          data-tab="practice"
+          class="main-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-stone-100 dark:hover:bg-slate-700 transition"
+        >
+          ✍️ ၄။ ကိုယ်တိုင်လေ့ကျင့်ရေးနှင့် အမှတ်စစ်စနစ်
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Toast Notification Banner -->
+  <div id="toastBanner" class="fixed bottom-5 right-5 z-50 hidden max-w-sm px-4 py-3 rounded-xl bg-slate-900 dark:bg-emerald-800 text-white text-xs sm:text-sm font-medium shadow-lg border border-slate-700 dark:border-emerald-600 transition-all"></div>
+
+  <!-- Main Workspace -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6">
+
+    <!-- ===================================================================
+         TAB 1: TEACHER'S GUIDE & BLUEPRINTS
+         =================================================================== -->
+    <section id="tab-guide" class="tab-panel space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-stone-200 dark:border-slate-800 p-5 sm:p-6 shadow-xs">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
+              Classroom Blueprint
+            </span>
+            <h2 class="text-lg sm:text-xl font-extrabold mt-0.5">
+              ဆရာတစ်ဦးလို နားလည်လွယ်စေမည့် ရေးသားပုံ အဆင့်ဆင့်
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">
+              အောက်ပါ ခလုတ်များကို နှိပ်ပြီး စာစီစာကုံး (Essay) နှင့် ပေးစာ (Letter) ဖွဲ့စည်းပုံ အဆင့်ဆင့်ကို လေ့လာပါ။
+            </p>
+          </div>
+
+          <div class="flex flex-wrap gap-2 bg-stone-100 dark:bg-slate-800 p-1.5 rounded-xl">
+            <button
+              data-blueprint="essay"
+              class="blueprint-toggle px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold bg-white dark:bg-slate-900 text-emerald-700 dark:text-emerald-400 shadow-2xs transition"
+            >
+              📝 Essay (စာစီစာကုံး)
+            </button>
+            <button
+              data-blueprint="informal"
+              class="blueprint-toggle px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition"
+            >
+              💌 Informal Letter (သူငယ်ချင်း/မိဘထံ)
+            </button>
+            <button
+              data-blueprint="formal"
+              class="blueprint-toggle px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition"
+            >
+              🏛️ Formal Letter (တရားဝင်စာ)
+            </button>
+          </div>
+        </div>
+
+        <div id="blueprintIntroBox" class="mt-5 p-4 rounded-xl bg-amber-50/80 dark:bg-amber-950/30 border border-amber-200/80 dark:border-amber-800/50 text-xs sm:text-sm leading-relaxed space-y-1.5"></div>
+      </div>
+
+      <div id="blueprintStepsContainer" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-emerald-200 dark:border-emerald-900/60 p-5 shadow-xs">
+          <h3 class="text-sm sm:text-base font-bold text-emerald-800 dark:text-emerald-300 flex items-center gap-2 mb-3">
+            <span>✅</span>
+            <span>အမှတ်ပြည့်ရအောင် လုပ်ဆောင်သင့်သည်များ (Do's)</span>
+          </h3>
+          <ul id="dosList" class="space-y-2 text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed"></ul>
+        </div>
+
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-rose-200 dark:border-rose-900/60 p-5 shadow-xs">
+          <h3 class="text-sm sm:text-base font-bold text-rose-800 dark:text-rose-300 flex items-center gap-2 mb-3">
+            <span>❌</span>
+            <span>ရှောင်ကြဉ်ရမည့် အမှားများ (Don'ts)</span>
+          </h3>
+          <ul id="dontsList" class="space-y-2 text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         TAB 2: 300 ESSENTIAL VOCABULARIES + FLASHCARD STUDY MODE
+         =================================================================== -->
+    <section id="tab-vocab" class="tab-panel hidden space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-stone-200 dark:border-slate-800 p-5 sm:p-6 shadow-xs space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <div class="flex items-center gap-2">
+              <h2 class="text-lg sm:text-xl font-extrabold">
+                📚 မရှိမဖြစ်လိုအပ်သော Vocabulary 300
+              </h2>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-indigo-100 text-indigo-800 dark:bg-indigo-950 dark:text-indigo-300">
+                မှတ်မိပြီးသား: <span id="vocabLearnedCount">0</span> / 300
+              </span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">
+              အင်္ဂလိပ်စကားလုံး၊ အသံထွက်/အမျိုးအစား၊ မြန်မာအဓိပ္ပာယ်နှင့် ဥပမာဝါကျ ၃၀၀ အပြည့်အစုံ ပါဝင်ပါသည်။
+            </p>
+          </div>
+
+          <!-- View Switcher: List vs Flashcard -->
+          <div class="flex items-center gap-2">
+            <div class="flex bg-stone-100 dark:bg-slate-800 p-1 rounded-xl">
+              <button
+                id="vocabViewListBtn"
+                type="button"
+                class="px-3 py-1.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-900 text-indigo-700 dark:text-indigo-300 shadow-2xs transition"
+              >
+                📋 စာရင်းအပြည့် (300)
+              </button>
+              <button
+                id="vocabViewFlashBtn"
+                type="button"
+                class="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 transition"
+              >
+                🗂️ Flashcard ကျက်မယ်
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Search & Filter Bar -->
+        <div class="flex flex-col sm:flex-row gap-3">
+          <input
+            id="vocabSearchInput"
+            type="text"
+            placeholder="နံပါတ် (1–300) သို့မဟုတ် စကားလုံး ရှာရန် (ဥပမာ - crucial, Furthermore, ဖွံ့ဖြိုး)..."
+            class="flex-1 px-3.5 py-2 rounded-xl border border-stone-300 dark:border-slate-700 bg-stone-50 dark:bg-slate-800 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-indigo-600"
+          />
+
+          <select
+            id="vocabStatusFilter"
+            class="px-3.5 py-2 rounded-xl border border-stone-300 dark:border-slate-700 bg-stone-50 dark:bg-slate-800 text-xs sm:text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-indigo-600"
+          >
+            <option value="all">အားလုံး ပြမယ် (All 300)</option>
+            <option value="unlearned">မကျက်ရသေးသည်များ (To Learn)</option>
+            <option value="learned">ကျက်မှတ်ပြီးသည်များ (Learned ✔)</option>
+          </select>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div id="vocabCategoryBar" class="flex flex-wrap gap-1.5"></div>
+      </div>
+
+      <!-- FLASHCARD MODE PANE -->
+      <div id="vocabFlashcardPane" class="hidden max-w-2xl mx-auto">
+        <div class="bg-white dark:bg-slate-900 rounded-3xl border-2 border-indigo-200 dark:border-indigo-900/70 p-6 sm:p-8 shadow-md text-center space-y-5">
+          <div class="flex items-center justify-between text-xs font-bold text-slate-500">
+            <span id="fcIndexLabel" class="px-2.5 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300">
+              Word #1 of 300
+            </span>
+            <span id="fcCategoryLabel">Category</span>
+          </div>
+
+          <div class="py-6 space-y-3">
+            <div id="fcWordEn" class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white"></div>
+            <div id="fcPos" class="text-xs font-mono text-indigo-600 dark:text-indigo-400"></div>
+
+            <!-- Answer Reveal Area -->
+            <div id="fcAnswerArea" class="hidden pt-4 mt-4 border-t border-stone-200 dark:border-slate-800 space-y-2.5">
+              <div id="fcWordMm" class="text-lg sm:text-xl font-bold text-emerald-700 dark:text-emerald-400"></div>
+              <p id="fcExample" class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 italic max-w-lg mx-auto leading-relaxed"></p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-2.5">
+            <button
+              id="fcPrevBtn"
+              type="button"
+              class="px-4 py-2.5 rounded-xl border border-stone-200 dark:border-slate-700 hover:bg-stone-100 dark:hover:bg-slate-800 text-xs sm:text-sm font-semibold transition"
+            >
+              ← ရှေ့စကားလုံး
+            </button>
+
+            <button
+              id="fcRevealBtn"
+              type="button"
+              class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-bold shadow-xs transition"
+            >
+              👁️ မြန်မာအဓိပ္ပာယ် ကြည့်မယ်
+            </button>
+
+            <button
+              id="fcMarkLearnedBtn"
+              type="button"
+              class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold shadow-xs transition"
+            >
+              ✔ မှတ်မိပြီ
+            </button>
+
+            <button
+              id="fcNextBtn"
+              type="button"
+              class="px-4 py-2.5 rounded-xl border border-stone-200 dark:border-slate-700 hover:bg-stone-100 dark:hover:bg-slate-800 text-xs sm:text-sm font-semibold transition"
+            >
+              နောက်စကားလုံး →
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- LIST MODE GRID + PAGINATION -->
+      <div id="vocabListPane" class="space-y-4">
+        <div class="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 px-1">
+          <span id="vocabResultSummary">ပြသထားမှု: 1–30 of 300</span>
+          <div class="flex items-center gap-1.5">
+            <button id="vocabPrevPageBtn" type="button" class="px-3 py-1.5 rounded-lg border border-stone-200 dark:border-slate-700 bg-white dark:bg-slate-900 font-semibold disabled:opacity-40">← ရှေ့စာမျက်နှာ</button>
+            <span id="vocabPageIndicator" class="px-2 font-bold">1 / 10</span>
+            <button id="vocabNextPageBtn" type="button" class="px-3 py-1.5 rounded-lg border border-stone-200 dark:border-slate-700 bg-white dark:bg-slate-900 font-semibold disabled:opacity-40">နောက်စာမျက်နှာ →</button>
+          </div>
+        </div>
+
+        <div id="vocabGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+
+        <div class="flex items-center justify-center gap-2 pt-2">
+          <button id="vocabPrevPageBtnBottom" type="button" class="px-4 py-2 rounded-xl border border-stone-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-semibold disabled:opacity-40">← ရှေ့စာမျက်နှာ</button>
+          <span id="vocabPageIndicatorBottom" class="text-xs font-bold px-3">1 / 10</span>
+          <button id="vocabNextPageBtnBottom" type="button" class="px-4 py-2 rounded-xl border border-stone-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-semibold disabled:opacity-40">နောက်စာမျက်နှာ →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         TAB 3: 300 MUST-STUDY ESSAYS LIBRARY
+         =================================================================== -->
+    <section id="tab-models" class="tab-panel hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+        <!-- Left Sidebar: Searchable & Paginated 300 Essays List (5 cols) -->
+        <div class="lg:col-span-5 bg-white dark:bg-slate-900 rounded-2xl border border-stone-200 dark:border-slate-800 p-4 shadow-xs space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-sm sm:text-base font-extrabold">📄 မကျက်မဖြစ် Essay အပုဒ် 300</h3>
+            <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
+              ကျက်ပြီး: <span id="essayMemorizedCount">0</span>/300
+            </span>
+          </div>
+
+          <!-- Search Input -->
+          <input
+            id="essaySearchInput"
+            type="text"
+            placeholder="နံပါတ် (1–300) သို့မဟုတ် ခေါင်းစဉ် ရှာရန်..."
+            class="w-full px-3 py-2 rounded-xl border border-stone-300 dark:border-slate-700 bg-stone-50 dark:bg-slate-800 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
+          />
+
+          <!-- Category Select & Memorized Filter -->
+          <div class="grid grid-cols-2 gap-2">
+            <select
+              id="essayCategorySelect"
+              class="px-2.5 py-2 rounded-xl border border-stone-300 dark:border-slate-700 bg-stone-50 dark:bg-slate-800 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-emerald-600"
+            ></select>
+
+            <select
+              id="essayStatusSelect"
+              class="px-2.5 py-2 rounded-xl border border-stone-300 dark:border-slate-700 bg-stone-50 dark:bg-slate-800 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-emerald-600"
+            >
+              <option value="all">အားလုံး (300)</option>
+              <option value="unmemorized">မကျက်ရသေးပါ</option>
+              <option value="memorized">ကျက်မှတ်ပြီး ✔</option>
+            </select>
+          </div>
+
+          <!-- Pagination Controls -->
+          <div class="flex items-center justify-between text-[11px] text-slate-500 pt-1">
+            <span id="essayListSummary">1–20 of 300</span>
+            <div class="flex items-center gap-1">
+              <button id="essayPrevPageBtn" type="button" class="px-2.5 py-1 rounded-lg border border-stone-200 dark:border-slate-700 hover:bg-stone-100 dark:hover:bg-slate-800 font-bold disabled:opacity-40">←</button>
+              <span id="essayPageIndicator" class="px-1.5 font-bold">1 / 15</span>
+              <button id="essayNextPageBtn" type="button" class="px-2.5 py-1 rounded-lg border border-stone-200 dark:border-slate-700 hover:bg-stone-100 dark:hover:bg-slate-800 font-bold disabled:opacity-40">→</button>
+            </div>
+          </div>
+
+          <!-- Essay Items List -->
+          <div id="modelListContainer" class="space-y-1.5 max-h-[62vh] overflow-y-auto pr-1"></div>
+        </div>
+
+        <!-- Right Reader Pane: Full 4-Paragraph Essay + Burmese Teacher Notes (7 cols) -->
+        <div class="lg:col-span-7 bg-white dark:bg-slate-900 rounded-2xl border border-stone-200 dark:border-slate-800 p-5 sm:p-7 shadow-xs space-y-5">
+          <div class="flex flex-wrap items-start justify-between gap-3 pb-4 border-b border-stone-100 dark:border-slate-800">
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-2">
+                <span id="modelNumberBadge" class="px-2.5 py-0.5 rounded-lg bg-indigo-100 text-indigo-800 dark:bg-indigo-950 dark:text-indigo-300 text-xs font-extrabold">
+                  Essay #1
+                </span>
+                <span id="modelTypeBadge" class="px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 text-xs font-bold">
+                  Education & Youth
+                </span>
+                <span id="modelWordCountBadge" class="text-xs text-slate-500 dark:text-slate-400 font-medium">
+                  ~210 words
+                </span>
+              </div>
+              <h2 id="modelTitleEn" class="text-lg sm:text-xl font-extrabold mt-1"></h2>
+              <p id="modelTitleMm" class="text-xs sm:text-sm text-emerald-700 dark:text-emerald-400 font-semibold"></p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+              <button
+                id="toggleMemorizedEssayBtn"
+                type="button"
+                class="px-3 py-2 rounded-xl border border-emerald-300 dark:border-emerald-800 hover:bg-emerald-50 dark:hover:bg-emerald-950/50 text-xs font-bold text-emerald-700 dark:text-emerald-300 transition"
+              >
+                ☆ ကျက်ပြီးကြောင်း မှတ်မယ်
+              </button>
+              <button
+                id="copyModelBtn"
+                type="button"
+                class="px-3 py-2 rounded-xl border border-stone-200 dark:border-slate-700 hover:bg-stone-100 dark:hover:bg-slate-800 text-xs font-semibold transition"
+              >
+                📋 Copy
+              </button>
+              <button
+                id="loadModelToPracticeBtn"
+                type="button"
+                class="px-3.5 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold shadow-xs transition"
+              >
+                ✍️ လေ့ကျင့်ရေး Editor ထဲထည့်မယ်
+              </button>
+            </div>
+          </div>
+
+          <!-- Teacher's Summary & Key Vocabulary Box -->
+          <div class="p-4 rounded-xl bg-amber-50/80 dark:bg-amber-950/30 border border-amber-200/80 dark:border-amber-800/50 space-y-2">
+            <div class="text-xs font-bold text-amber-800 dark:text-amber-300">
+              🧑‍🏫 ဆရာ့ အနှစ်ချုပ် ရှင်းလင်းချက်နှင့် မှတ်သားရန် အချက်များ:
+            </div>
+            <p id="modelTeacherSummary" class="text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed"></p>
+            <div id="modelKeyVocabTags" class="flex flex-wrap gap-1.5 pt-1"></div>
+          </div>
+
+          <!-- 4-Paragraph Essay Body -->
+          <div id="modelParagraphsContainer" class="space-y-4"></div>
+
+          <!-- Prev / Next Essay Navigation -->
+          <div class="pt-3 border-t border-stone-100 dark:border-slate-800 flex items-center justify-between">
+            <button id="prevEssayReaderBtn" type="button" class="px-3.5 py-2 rounded-xl border border-stone-200 dark:border-slate-700 hover:bg-stone-100 dark:hover:bg-slate-800 text-xs font-semibold disabled:opacity-40">
+              ← ရှေ့ Essay
+            </button>
+            <span id="readerPositionText" class="text-xs text-slate-500 font-semibold">1 / 300</span>
+            <button id="nextEssayReaderBtn" type="button" class="px-3.5 py-2 rounded-xl border border-stone-200 dark:border-slate-700 hover:bg-stone-100 dark:hover:bg-slate-800 text-xs font-semibold disabled:opacity-40">
+              နောက် Essay →
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         TAB 4: INTERACTIVE WRITING PRACTICE & SMART TEACHER EVALUATOR
+         =================================================================== -->
+    <section id="tab-practice" class="tab-panel hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+        <!-- Left Writing Editor (7 cols) -->
+        <div class="lg:col-span-7 bg-white dark:bg-slate-900 rounded-2xl border border-stone-200 dark:border-slate-800 p-5 sm:p-6 shadow-xs space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 class="text-base sm:text-lg font-extrabold">✍️ ကိုယ်တိုင် ရေးသားလေ့ကျင့်ရန် စာရွက်</h2>
+              <p class="text-xs text-slate-500 dark:text-slate-400">
+                Essay 300 ထဲမှ ခေါင်းစဉ်ရွေးချယ်ပြီး ရေးသားပါ — ပြီးလျှင် "ဆရာ့ထံ အမှတ်စစ်မယ်" ကို နှိပ်ပါ။
+              </p>
+            </div>
+
+            <div class="flex items-center gap-1.5 bg-stone-100 dark:bg-slate-800 p-1 rounded-xl">
+              <button
+                data-wtype="essay"
+                class="wtype-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-900 text-emerald-700 dark:text-emerald-400 shadow-2xs transition"
+              >
+                Essay
+              </button>
+              <button
+                data-wtype="informal"
+                class="wtype-btn px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 transition"
+              >
+                Informal Letter
+              </button>
+              <button
+                data-wtype="formal"
+                class="wtype-btn px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 transition"
+              >
+                Formal Letter
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="practiceTopicSelect" class="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1">
+                ခေါင်းစဉ်ရွေးရန်:
+              </label>
+              <select
+                id="practiceTopicSelect"
+                class="w-full px-3 py-2 rounded-xl border border-stone-300 dark:border-slate-700 bg-stone-50 dark:bg-slate-800 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
+              ></select>
+            </div>
+
+            <div>
+              <label for="customTopicInput" class="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1">
+                ခေါင်းစဉ်အမည် (ကိုယ်တိုင် ပြင်ရေးနိုင်သည်):
+              </label>
+              <input
+                id="customTopicInput"
+                type="text"
+                class="w-full px-3 py-2 rounded-xl border border-stone-300 dark:border-slate-700 bg-stone-50 dark:bg-slate-800 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
+              />
+            </div>
+          </div>
+
+          <!-- Quick Insert Vocabulary Toolbar -->
+          <div class="p-3 rounded-xl bg-stone-50 dark:bg-slate-800/70 border border-stone-200/80 dark:border-slate-700/80">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-[11px] font-bold text-slate-500 dark:text-slate-400">
+                ⚡ အသုံးများသော စကားလုံး အမြန်ထည့်ရန်:
+              </span>
+              <button
+                id="insertStarterTemplateBtn"
+                type="button"
+                class="text-[11px] font-bold text-emerald-700 dark:text-emerald-400 hover:underline"
+              >
+                + အခြေခံ ပုံစံခွက် (Template) ထည့်မယ်
+              </button>
+            </div>
+            <div id="quickInsertToolbar" class="flex flex-wrap gap-1.5"></div>
+          </div>
+
+          <div>
+            <textarea
+              id="practiceEditor"
+              rows="13"
+              placeholder="ဤနေရာတွင် အင်္ဂလိပ်လို စတင်ရေးသားပါ... (စာပိုဒ်တစ်ပိုဒ်နှင့် တစ်ပိုဒ်ကြား Enter နှစ်ချက်ခေါက်၍ ခွဲရေးပါ)"
+              class="essay-paper w-full p-4 rounded-xl border border-stone-300 dark:border-slate-700 bg-[#FFFDF9] dark:bg-slate-950 text-sm sm:text-base leading-relaxed focus:outline-none focus:ring-2 focus:ring-emerald-600"
+            ></textarea>
+
+            <div class="mt-2 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+              <div class="flex items-center gap-3 font-semibold">
+                <span>စကားလုံးရေ (Words): <strong id="liveWordCount" class="text-slate-800 dark:text-slate-200">0</strong></span>
+                <span>စာပိုဒ်ရေ (Paragraphs): <strong id="liveParaCount" class="text-slate-800 dark:text-slate-200">0</strong></span>
+                <span id="targetRangeHint" class="text-emerald-700 dark:text-emerald-400">Target: 150–250 words</span>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <button
+                  id="copyPracticeBtn"
+                  type="button"
+                  class="px-2.5 py-1 rounded-lg border border-stone-200 dark:border-slate-700 hover:bg-stone-100 dark:hover:bg-slate-800 font-semibold transition"
+                >
+                  📋 Copy
+                </button>
+                <button
+                  id="clearPracticeBtn"
+                  type="button"
+                  class="px-2.5 py-1 rounded-lg border border-stone-200 dark:border-slate-700 hover:bg-rose-50 dark:hover:bg-rose-950/30 text-rose-600 dark:text-rose-400 font-semibold transition"
+                >
+                  ရှင်းလင်း
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <button
+            id="evaluateBtn"
+            type="button"
+            class="w-full py-3 px-5 rounded-xl bg-gradient-to-r from-emerald-700 to-teal-700 hover:from-emerald-800 hover:to-teal-800 text-white font-bold text-sm sm:text-base shadow-sm transition flex items-center justify-center gap-2"
+          >
+            <span>🧑‍🏫</span>
+            <span>ဆရာ့ထံ အမှတ်စစ်ဆေးပြီး အကြံဉာဏ် ရယူမယ်</span>
+          </button>
+        </div>
+
+        <!-- Right: Smart Teacher Evaluation Report Card (5 cols) -->
+        <div class="lg:col-span-5 bg-white dark:bg-slate-900 rounded-2xl border border-stone-200 dark:border-slate-800 p-5 sm:p-6 shadow-xs space-y-5">
+          <div class="flex items-center gap-2.5 pb-3 border-b border-stone-100 dark:border-slate-800">
+            <div class="w-10 h-10 rounded-xl bg-amber-100 dark:bg-amber-950 text-amber-700 dark:text-amber-300 flex items-center justify-center text-xl">
+              🎓
+            </div>
+            <div>
+              <h3 class="text-base font-bold">ဆရာ့ အမှတ်ပေး အကဲဖြတ်မှတ်တမ်း</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400">100% Free Built-in Evaluation Engine</p>
+            </div>
+          </div>
+
+          <div id="evalEmptyState" class="py-8 text-center space-y-3">
+            <div class="text-4xl">📝</div>
+            <p class="text-sm font-semibold text-slate-700 dark:text-slate-300">
+              ဘယ်ဘက်စာရွက်တွင် စာရေးပြီး "ဆရာ့ထံ အမှတ်စစ်ဆေးမယ်" ခလုတ်ကို နှိပ်ပါ။
+            </p>
+            <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+              စကားလုံးအရေအတွက်၊ စာပိုဒ်ဖွဲ့စည်းပုံ၊ Linking Words နှင့် Vocabulary 300 အသုံးပြုမှု၊ Formal/Informal လေယူလေသိမ်းနှင့် Grammar များကို အသေးစိတ် စစ်ဆေးပေးပါမည်။
+            </p>
+          </div>
+
+          <div id="evalResultContainer" class="hidden space-y-4">
+            <div class="p-4 rounded-2xl bg-gradient-to-br from-emerald-50 to-teal-50 dark:from-emerald-950/50 dark:to-teal-950/50 border border-emerald-200 dark:border-emerald-800 flex items-center justify-between">
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
+                  စုစုပေါင်း ရမှတ် (Estimated Score)
+                </div>
+                <div id="evalGradeLabel" class="text-sm font-bold text-slate-800 dark:text-slate-200 mt-0.5">
+                  Grade A — အလွန်ကောင်းမွန်ပါသည်
+                </div>
+              </div>
+              <div class="text-right">
+                <span id="evalTotalScore" class="text-3xl font-extrabold text-emerald-700 dark:text-emerald-400">85</span>
+                <span class="text-sm font-bold text-slate-500">/100</span>
+              </div>
+            </div>
+
+            <div id="evalCriteriaList" class="space-y-3"></div>
+
+            <div class="p-3.5 rounded-xl bg-stone-50 dark:bg-slate-800/60 border border-stone-200/80 dark:border-slate-700/80 space-y-1.5">
+              <div class="text-xs font-bold text-slate-700 dark:text-slate-300">
+                ✨ သင်အသုံးပြုထားသော High-Scoring Vocabulary & Connectors:
+              </div>
+              <div id="evalFoundConnectors" class="flex flex-wrap gap-1.5 text-xs"></div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-amber-50/80 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/50 space-y-2">
+              <div class="text-xs font-bold text-amber-800 dark:text-amber-300">
+                🧑‍🏫 ဆရာ့ အကြံပြုသုံးသပ်ချက် (Teacher's Feedback):
+              </div>
+              <ul id="evalFeedbackList" class="space-y-1.5 text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed"></ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-stone-200 dark:border-slate-800 py-4 text-center text-xs text-slate-500 dark:text-slate-400">
+    မြန်မာ Essay 300 & Vocabulary 300 ဆရာ · ကျောင်းသား/သူများအတွက် ၁၀၀% အခမဲ့ သင်ကြားရေး ဆော့ဖ်ဝဲ
+  </footer>
+
+  <script>
+    /**
+     * =========================================================================
+     * 1. TEACHER'S BLUEPRINTS (ESSAY, INFORMAL LETTER, FORMAL LETTER)
+     * =========================================================================
+     */
+    const BLUEPRINTS = {
+      essay: {
+        intro: "🧑‍🏫 <strong>ဆရာ့အမှာစကား:</strong> စာစီစာကုံး (Essay) တစ်ပုဒ်ကို အမှတ်ပြည့်နီးပါး ရရှိဖို့ <strong>စာပိုဒ် (၄) ပိုဒ် (Introduction, Body 1, Body 2, Conclusion)</strong> စနစ်ကို သုံးပါ။ စာကြောင်းရှည်ကြီးတွေ ရေးပြီး Grammar မှားသွားတာထက် ရှင်းလင်းတိကျတဲ့ စာကြောင်းတွေကို <strong>Linking Words</strong> တွေနဲ့ လှလှပပ ဆက်ရေးတာက အမှတ်ပိုရစေပါတယ်။",
+        steps: [
+          {
+            step: "အဆင့် (၁) · Introduction (နိဒါန်းစာပိုဒ် — စာကြောင်း ၃–၄ ကြောင်း)",
+            desc: "ခေါင်းစဉ်ရဲ့ အရေးပါပုံကို ယေဘုယျ မိတ်ဆက် (Hook) ပြီး မိမိဆွေးနွေးမယ့် အဓိကအချက် (Thesis Statement) ကို ရှင်းရှင်းလင်းလင်း ဖော်ပြပါ။",
+            template: "In the modern era, [Topic] plays a vital role in our daily lives. While some people view it differently, I strongly believe that [Main Idea] brings numerous benefits to both individuals and society."
+          },
+          {
+            step: "အဆင့် (၂) · Body Paragraph 1 (ပထမ အဓိကအချက် — စာကြောင်း ၅–၆ ကြောင်း)",
+            desc: "ပထမဆုံး အရေးကြီးဆုံး အချက်ကို Topic Sentence ဖြင့် စတင်ပါ။ ထို့နောက် အကြောင်းပြချက် (Explanation) နှင့် လက်တွေ့ဥပမာ (Example) တစ်ခု ထည့်ပါ။",
+            template: "First and foremost, one major advantage of [Topic] is that... For instance, students can... Consequently, this leads to..."
+          },
+          {
+            step: "အဆင့် (၃) · Body Paragraph 2 (ဒုတိယ အဓိကအချက် / တစ်ဖက်အမြင်)",
+            desc: "နောက်ထပ် အရေးပါသော အချက်တစ်ခု (သို့မဟုတ် ဆိုးကျိုး/ဖြေရှင်းနည်း) ကို 'Furthermore' သို့မဟုတ် 'On the other hand' ဖြင့် ဆက်လက်ဆွေးနွေးပါ။",
+            template: "Furthermore, another significant point to consider is... However, if people misuse it, it may cause... Therefore, proper guidance is essential."
+          },
+          {
+            step: "အဆင့် (၄) · Conclusion (နိဂုံးစာပိုဒ် — စာကြောင်း ၃–၄ ကြောင်း)",
+            desc: "အပေါ်မှာ ပြောခဲ့တဲ့ အချက်တွေကို စကားလုံးအသစ်ဖြင့် ပြန်လည်အကျဉ်းချုပ်ပါ (အချက်အလက်အသစ် လုံးဝ မထည့်ရပါ)။ အနာဂတ် မျှော်လင့်ချက်ဖြင့် ပိတ်ပါ။",
+            template: "In conclusion, [Topic] has a profound impact on our lives. By utilizing it wisely, we can create a brighter and more successful future."
+          }
+        ],
+        dos: [
+          "စာပိုဒ်တစ်ပိုဒ်နှင့် တစ်ပိုဒ်ကြား လိုင်းတစ်ကြောင်း ခြား၍ ရှင်းလင်းစွာ ရေးပါ။",
+          "စာပိုဒ်တိုင်း၏ အစတွင် Furthermore, However, In conclusion စသည့် Linking Words များ သုံးပါ။",
+          "Vocabulary 300 မှ အဆင့်မြင့် စကားလုံးများ (crucial, beneficial, detrimental) ကို အစားထိုးသုံးပါ။",
+          "ရေးပြီးတိုင်း Subject-Verb Agreement နှင့် Tense များကို ပြန်စစ်ပါ။"
+        ],
+        donts: [
+          "စာပိုဒ်မခွဲဘဲ တစ်ဆက်တည်း အရှည်ကြီး (One giant block) မရေးပါနှင့်။",
+          "Conclusion စာပိုဒ်ထဲတွင် အကြောင်းအရာအသစ်များ ထပ်မထည့်ပါနှင့်။",
+          "Informal အတိုကောက်စကားလုံးများ (gonna, wanna, kids, stuff, u) ကို Essay တွင် မသုံးပါနှင့်။",
+          "စကားလုံး တစ်လုံးတည်းကို ခဏခဏ ထပ်မသုံးဘဲ Synonym ပြောင်းသုံးပါ။"
+        ]
+      },
+      informal: {
+        intro: "🧑‍🏫 <strong>ဆရာ့အမှာစကား:</strong> <strong>Informal Letter</strong> ဆိုသည်မှာ သူငယ်ချင်း၊ ညီအစ်ကိုမောင်နှမ၊ မိဘဆွေမျိုးများထံ ရေးသားသော ခင်မင်ရင်းနှီးသည့် ပေးစာဖြစ်ပါသည်။ နွေးထွေးဖော်ရွေသော လေယူလေသိမ်း (Warm & Friendly Tone) နှင့် အတိုကောက်စကားလုံး (I'm, don't, we'll) များကို သဘာဝကျကျ သုံးနိုင်ပါသည်။",
+        steps: [
+          {
+            step: "အဆင့် (၁) · Sender's Address & Date (ပေးပို့သူ လိပ်စာနှင့် ရက်စွဲ)",
+            desc: "စာမျက်နှာ၏ အပေါ်ထောင့်တွင် မိမိနေရပ်လိပ်စာ (အိမ်နံပါတ်၊ လမ်း၊ မြို့) နှင့် ရက်စွဲကို အစဉ်လိုက် ရေးပါ။",
+            template: "No. 45, Pyay Road,\nKamayut Township, Yangon.\n3rd December, 2026"
+          },
+          {
+            step: "အဆင့် (၂) · Salutation & Opening (နှုတ်ခွန်းဆက်ခြင်းနှင့် အဖွင့်စာပိုဒ်)",
+            desc: "'Dear [သူငယ်ချင်းနာမည်],' ဖြင့် စတင်ပြီး နေကောင်းကျန်းမာကြောင်း မေးမြန်းကာ စာရေးရခြင်း အကြောင်းရင်းကို ပြောပါ။",
+            template: "Dear Su Su,\n\nHow are you doing? I hope this letter finds you and your family in good health and high spirits. I'm writing to tell you about..."
+          },
+          {
+            step: "အဆင့် (၃) · Body Paragraphs (အဓိက ပြောလိုသော အကြောင်းအရာ)",
+            desc: "ဖိတ်ခေါ်ချက်၊ အကြံပေးချက် သို့မဟုတ် မိမိ၏ အတွေ့အကြုံများကို စိတ်ဝင်စားဖွယ် အသေးစိတ် ရှင်းပြပါ။",
+            template: "Guess what! Our summer vacation starts next week, and I would love for you to visit my hometown. We can visit famous pagodas and try delicious local food together."
+          },
+          {
+            step: "အဆင့် (၄) · Closing & Sign-off (အပိတ်စာပိုဒ်နှင့် နှုတ်ဆက်လက်မှတ်)",
+            desc: "စာပြန်ရန် မျှော်လင့်ကြောင်းနှင့် မိသားစုကို နှုတ်ဆက်ပေးရန် ရေးပြီး 'Yours lovingly,' သို့မဟုတ် 'Your best friend,' ဖြင့် အဆုံးသတ်ပါ။",
+            template: "Please convey my warm regards to your parents. Looking forward to hearing from you soon!\n\nYour best friend,\nKyaw Kyaw"
+          }
+        ],
+        dos: [
+          "ရင်းနှီးနွေးထွေးသော စကားလုံးများ (I'm so excited, Guess what, How are you?) ကို သုံးပါ။",
+          "Salutation တွင် 'Dear Mg Mg,' ဟု နာမည်တပ်၍ နှုတ်ဆက်ပါ။",
+          "အပိတ်တွင် မိဘများကို နှုတ်ဆက်ပေးရန် ထည့်ရေးခြင်းက မြန်မာ့ယဉ်ကျေးမှုနှင့် ကိုက်ညီပြီး အမှတ်ကောင်းစေပါသည်။"
+        ],
+        donts: [
+          "'Dear Sir/Madam' သို့မဟုတ် 'Yours faithfully' ကဲ့သို့ ရုံးသုံးစကားလုံးများ မသုံးပါနှင့်။",
+          "Informal Letter တွင် လက်ခံသူ၏ လိပ်စာ (Recipient's Address) ထည့်ရေးရန် မလိုပါ။",
+          "အကြောင်းအရာ မပါဘဲ နေကောင်းလား မေးရုံသက်သက်ဖြင့် စာကို မပိတ်ပါနှင့်။"
+        ]
+      },
+      formal: {
+        intro: "🧑‍🏫 <strong>ဆရာ့အမှာစကား:</strong> <strong>Formal Letter</strong> ဆိုသည်မှာ ကျောင်းအုပ်ကြီး၊ မန်နေဂျာ၊ အယ်ဒီတာ သို့မဟုတ် သက်ဆိုင်ရာ အာဏာပိုင်များထံ တရားဝင် ရေးသားသော စာဖြစ်ပါသည်။ ယဉ်ကျေးလေးစားသော လေယူလေသိမ်း (Polite & Professional Tone) ကိုသာ သုံးရမည်။",
+        steps: [
+          {
+            step: "အဆင့် (၁) · Sender's Address, Date & Recipient's Address",
+            desc: "မိမိလိပ်စာနှင့် ရက်စွဲအောက်တွင် လက်ခံမည့် တာဝန်ရှိသူ၏ ရာထူးနှင့် လိပ်စာကို ထည့်သွင်းရေးသားပါ။",
+            template: "No. 12, Strand Road, Mandalay.\n3rd December, 2026\n\nThe Principal,\nNo. 1 Basic Education High School,\nMandalay."
+          },
+          {
+            step: "အဆင့် (၂) · Salutation & Subject Line (နှုတ်ခွန်းဆက်နှင့် အကြောင်းအရာခေါင်းစဉ်)",
+            desc: "'Dear Sir/Madam,' (နာမည်မသိလျှင်) ဖြင့် စတင်ပြီး စာရေးရခြင်း ရည်ရွယ်ချက်ကို ပထမဆုံး စာကြောင်းတွင် တိုက်ရိုက် ဖော်ပြပါ။",
+            template: "Dear Sir/Madam,\n\nSubject: Request for Permission to Organize a Science Exhibition\n\nI am writing to formally request your permission to hold an annual science exhibition at our school hall."
+          },
+          {
+            step: "အဆင့် (၃) · Body Details (အသေးစိတ် အချက်အလက်နှင့် အကျိုးကျေးဇူး)",
+            desc: "မိမိတောင်းဆိုလိုသော အချက် (သို့မဟုတ် တိုင်ကြားလိုသော ပြဿနာ) ကို အချက်အလက် ခိုင်ခိုင်လုံလုံဖြင့် ယဉ်ကျေးစွာ တင်ပြပါ။",
+            template: "The event is scheduled for 15th December and aims to enhance students' practical knowledge in physics and chemistry. All safety precautions will be strictly followed."
+          },
+          {
+            step: "အဆင့် (၄) · Formal Closing & Sign-off",
+            desc: "အချိန်ပေး စဉ်းစားပေးမှုအတွက် ကျေးဇူးတင်ကြောင်း ပြောပြီး 'Yours faithfully,' (Dear Sir/Madam အတွက်) ဖြင့် အဆုံးသတ်ပါ။",
+            template: "Thank you for your time and kind consideration. I look forward to your favorable response.\n\nYours faithfully,\nAung Aung\n(Grade 11 Student)"
+          }
+        ],
+        dos: [
+          "ယဉ်ကျေးသော စကားလုံးများ (I would be grateful if..., I am writing to request...) ကို သုံးပါ။",
+          "'Dear Sir/Madam,' ဖြင့် စလျှင် 'Yours faithfully,' ဖြင့် ပိတ်ပါ။",
+          "စာလုံးအပြည့်အစုံ (I am, do not, cannot) ကိုသာ ရေးပါ။"
+        ],
+        donts: [
+          "အတိုကောက်စကားလုံးများ (I'm, don't, can't, thanks a lot) လုံးဝ မသုံးပါနှင့်။",
+          "ဒေါသထွက်သော၊ ရိုင်းပျသော အသုံးအနှုန်းများ မသုံးပါနှင့်။",
+          "'How are you? I hope you are fine' ကဲ့သို့ သူငယ်ချင်းဆန်သော အဖွင့်စကား မသုံးပါနှင့်။"
+        ]
+      }
+    };
+
+    /**
+     * =========================================================================
+     * 2. COMPLETE 300 ESSENTIAL VOCABULARIES DATABASE
+     * =========================================================================
+     */
+    const RAW_VOCAB_LIST = [
+      // 1-35: Linking & Transition Words
+      ["Furthermore", "Adv", "Linking & Transitions", "ထို့အပြင် / ထပ်လောင်းဆိုရသော်", "Furthermore, regular exercise strengthens the immune system."],
+      ["Moreover", "Adv", "Linking & Transitions", "ထို့ပြင် / ပို၍အရေးကြီးသည်မှာ", "Moreover, reading books enriches a student's vocabulary."],
+      ["In addition", "Phrase", "Linking & Transitions", "ထပ်ဖြည့်ပြောရလျှင်", "In addition, public libraries provide free internet access."],
+      ["First and foremost", "Phrase", "Linking & Transitions", "ပထမဦးဆုံးနှင့် အရေးအကြီးဆုံးအနေဖြင့်", "First and foremost, education empowers young people."],
+      ["On the other hand", "Phrase", "Linking & Transitions", "တစ်ဖက်တွင်မူ", "On the other hand, excessive screen time harms eyesight."],
+      ["Nevertheless", "Adv", "Linking & Transitions", "သို့သော်ငြားလည်း", "The task was difficult; nevertheless, she completed it on time."],
+      ["Nonetheless", "Adv", "Linking & Transitions", "မည်သို့ပင်ဆိုစေကာမူ", "It was raining heavily; nonetheless, the event proceeded."],
+      ["In contrast", "Phrase", "Linking & Transitions", "ဆန့်ကျင်ဘက်အနေဖြင့်", "In contrast, rural areas enjoy cleaner air and quieter surroundings."],
+      ["Conversely", "Adv", "Linking & Transitions", "ပြောင်းပြန်အားဖြင့်", "Conversely, lack of sleep reduces concentration in class."],
+      ["Whereas", "Conj", "Linking & Transitions", "...သော်လည်းပဲ / နှိုင်းယှဉ်ကြည့်လျှင်", "Whereas city life is fast-paced, village life is peaceful."],
+      ["Consequently", "Adv", "Linking & Transitions", "အကျိုးဆက်အနေဖြင့်", "He neglected his studies; consequently, he failed the exam."],
+      ["As a result", "Phrase", "Linking & Transitions", "ရလဒ်အနေဖြင့် / ထို့ကြောင့်", "As a result, air quality in the city improved significantly."],
+      ["Therefore", "Adv", "Linking & Transitions", "ထို့ကြောင့်", "Therefore, students must manage their time wisely."],
+      ["Thus", "Adv", "Linking & Transitions", "ဤသို့ဖြင့် / ထို့ကြောင့်", "Solar panels generate clean power, thus reducing carbon emissions."],
+      ["Hence", "Adv", "Linking & Transitions", "ထိုအကြောင်းကြောင့်", "Water is scarce in this region; hence, conservation is vital."],
+      ["For instance", "Phrase", "Linking & Transitions", "ဥပမာအားဖြင့်", "For instance, planting trees helps cool urban neighborhoods."],
+      ["To illustrate", "Phrase", "Linking & Transitions", "သာဓကပြရလျှင်", "To illustrate, online courses allow flexible learning schedules."],
+      ["In particular", "Phrase", "Linking & Transitions", "အထူးသဖြင့်", "Young children, in particular, need nutritious meals to grow."],
+      ["Specifically", "Adv", "Linking & Transitions", "တိတိကျကျဆိုရသော်", "Specifically, plastic waste poses a grave threat to marine life."],
+      ["In conclusion", "Phrase", "Linking & Transitions", "နိဂုံးချုပ်အားဖြင့်", "In conclusion, lifelong learning is the key to personal growth."],
+      ["To sum up", "Phrase", "Linking & Transitions", "အချုပ်ဆိုရသော်", "To sum up, teamwork makes complex projects achievable."],
+      ["All things considered", "Phrase", "Linking & Transitions", "အရာအားလုံးကို ခြုံငုံစဉ်းစားလျှင်", "All things considered, studying abroad is a valuable experience."],
+      ["Ultimately", "Adv", "Linking & Transitions", "နောက်ဆုံးတွင် / အဆုံးစွန်အားဖြင့်", "Ultimately, individual actions determine environmental health."],
+      ["Undoubtedly", "Adv", "Linking & Transitions", "သံသယဖြစ်ဖွယ်မရှိဘဲ / ဧကန်မုချ", "Undoubtedly, clean water is a basic human right."],
+      ["It is widely acknowledged that", "Phrase", "Linking & Transitions", "လူအများ ကျယ်ကျယ်ပြန့်ပြန့် လက်ခံထားသည်မှာ", "It is widely acknowledged that health is greater than wealth."],
+      ["Not only ... but also", "Conj", "Linking & Transitions", "...သာမက ...လည်းပဲ", "Sports not only build strength but also teach discipline."],
+      ["Despite", "Prep", "Linking & Transitions", "...ဖြစ်သော်လည်းပဲ (+ Noun/V-ing)", "Despite the heavy rain, volunteers arrived early."],
+      ["In spite of", "Prep", "Linking & Transitions", "...လင့်ကစား (+ Noun/V-ing)", "In spite of financial hardships, he graduated with honors."],
+      ["Due to", "Prep", "Linking & Transitions", "...ကြောင့် (+ Noun)", "The match was postponed due to severe weather."],
+      ["Owing to", "Prep", "Linking & Transitions", "...အကြောင်းရင်းကြောင့် (+ Noun)", "Owing to rapid urbanization, green spaces are shrinking."],
+      ["Provided that", "Conj", "Linking & Transitions", "...မည်ဆိုပါက (အခြေအနေပြ)", "You will succeed provided that you stay persistent."],
+      ["Regardless of", "Prep", "Linking & Transitions", "...ကို မည်သို့ပင်ဖြစ်စေ / မခွဲခြားဘဲ", "Education should be accessible regardless of background."],
+      ["In terms of", "Phrase", "Linking & Transitions", "...ရှုထောင့်မှ ကြည့်လျှင်", "In terms of convenience, e-books are easy to carry."],
+      ["With regard to", "Phrase", "Linking & Transitions", "...နှင့် ပတ်သက်၍", "With regard to safety, all drivers must wear seatbelts."],
+      ["On the whole", "Phrase", "Linking & Transitions", "ခြုံငုံပြောရလျှင်", "On the whole, modern medicine has extended human lifespan."],
+
+      // 36-85: Upgraded Adjectives & Verbs (High-Scoring Replacements)
+      ["Crucial", "Adj", "Upgraded Words", "အလွန်အရေးပါသော (Important အစား)", "Time management is crucial for exam success."],
+      ["Vital", "Adj", "Upgraded Words", "မရှိမဖြစ် အရေးကြီးသော", "Clean air is vital for human survival."],
+      ["Essential", "Adj", "Upgraded Words", "အခြေခံကျ၍ အရေးကြီးသော", "Honesty is essential in building trust."],
+      ["Indispensable", "Adj", "Upgraded Words", "မရှိမဖြစ် လိုအပ်သော", "The internet has become an indispensable tool for research."],
+      ["Paramount", "Adj", "Upgraded Words", "အဓိကအကျဆုံး / ထိပ်တန်းအရေးကြီးသော", "Passenger safety is of paramount importance."],
+      ["Beneficial", "Adj", "Upgraded Words", "အကျိုးရှိသော (Good အစား)", "Morning walks are highly beneficial to cardiovascular health."],
+      ["Advantageous", "Adj", "Upgraded Words", "အားသာချက်ရှိသော", "Learning a second language is advantageous in global careers."],
+      ["Constructive", "Adj", "Upgraded Words", "အပြုသဘောဆောင်သော", "Teachers provide constructive feedback to help students improve."],
+      ["Remarkable", "Adj", "Upgraded Words", "ထူးခြားကောင်းမွန်သော", "She made remarkable progress in English writing."],
+      ["Profound", "Adj", "Upgraded Words", "နက်ရှိုင်းသော / ကြီးမားသော", "Books have a profound influence on young minds."],
+      ["Detrimental", "Adj", "Upgraded Words", "ထိခိုက်နစ်နာစေသော (Bad/Harmful အစား)", "Smoking is detrimental to both lungs and heart."],
+      ["Adverse", "Adj", "Upgraded Words", "ဆိုးကျိုးသက်ရောက်စေသော", "Pollution has an adverse effect on marine ecosystems."],
+      ["Hazardous", "Adj", "Upgraded Words", "ဘေးအန္တရာယ်ရှိသော", "Improper disposal of chemicals is hazardous to soil."],
+      ["Counterproductive", "Adj", "Upgraded Words", "ဆန့်ကျင်ဘက်အကျိုးသက်ရောက်သော", "Studying without sleep is often counterproductive."],
+      ["Numerous", "Adj", "Upgraded Words", "မြောက်မြားစွာသော (Many အစား)", "There are numerous reasons to protect wildlife."],
+      ["Abundant", "Adj", "Upgraded Words", "ပေါများကြွယ်ဝသော", "Myanmar is blessed with abundant natural resources."],
+      ["Scarce", "Adj", "Upgraded Words", "ရှားပါးသော / မလုံလောက်သော", "Freshwater is becoming scarce in drought-stricken areas."],
+      ["Inevitable", "Adj", "Upgraded Words", "မလွဲမသွေ ဖြစ်ပေါ်လာမည့်", "Technological change is inevitable in the twenty-first century."],
+      ["Substantial", "Adj", "Upgraded Words", "သိသာထင်ရှားသော / များပြားသော", "The government invested a substantial amount in schools."],
+      ["Significant", "Adj", "Upgraded Words", "အရေးပါသော / ထင်ရှားသော", "There has been a significant rise in renewable energy use."],
+      ["Prevalent", "Adj", "Upgraded Words", "ပျံ့နှံ့လျက်ရှိသော / အဖြစ်များသော", "Smartphone usage is prevalent among teenagers today."],
+      ["Urgent", "Adj", "Upgraded Words", "အရေးတကြီး လိုအပ်သော", "Climate change requires urgent international cooperation."],
+      ["Sustainable", "Adj", "Upgraded Words", "ရေရှည်တည်တံ့သော", "We must adopt sustainable farming practices."],
+      ["Comprehensive", "Adj", "Upgraded Words", "ပြည့်စုံကျယ်ပြန့်သော", "The report offers a comprehensive analysis of traffic issues."],
+      ["Innovative", "Adj", "Upgraded Words", "တီထွင်ဆန်းသစ်သော", "Innovative solutions are needed to reduce plastic waste."],
+      ["Enhance", "Verb", "Upgraded Words", "မြှင့်တင်ပေးသည် (Improve အစား)", "Group discussions enhance communication skills."],
+      ["Foster", "Verb", "Upgraded Words", "ပြုစုပျိုးထောင်သည် / အားပေးသည်", "Schools should foster creativity among students."],
+      ["Cultivate", "Verb", "Upgraded Words", "ပျိုးထောင်မွေးမြူသည်", "Parents help children cultivate good reading habits."],
+      ["Mitigate", "Verb", "Upgraded Words", "လျော့ပါးသက်သာစေသည်", "Planting trees helps mitigate urban heat."],
+      ["Alleviate", "Verb", "Upgraded Words", "သက်သာရာရစေသည်", "Charity programs help alleviate poverty in rural communities."],
+      ["Exacerbate", "Verb", "Upgraded Words", "ပိုမိုဆိုးရွားစေသည်", "Deforestation exacerbates the risk of severe flooding."],
+      ["Escalate", "Verb", "Upgraded Words", "အရှိန်အဟုန်ဖြင့် မြင့်တက်သည်", "Fuel prices continue to escalate worldwide."],
+      ["Diminish", "Verb", "Upgraded Words", "တဖြည်းဖြည်း လျော့နည်းသည်", "Constant distractions diminish our productivity."],
+      ["Deteriorate", "Verb", "Upgraded Words", "ယိုယွင်းကျဆင်းသည်", "Without maintenance, old buildings quickly deteriorate."],
+      ["Flourish", "Verb", "Upgraded Words", "ဖွံ့ဖြိုးဝေဆာသည်", "Small businesses flourish when supported by fair policies."],
+      ["Implement", "Verb", "Upgraded Words", "အကောင်အထည်ဖော်သည်", "The school implemented a new recycling program."],
+      ["Facilitate", "Verb", "Upgraded Words", "လွယ်ကူချောမွေ့စေသည်", "Digital tools facilitate instant sharing of knowledge."],
+      ["Hinder", "Verb", "Upgraded Words", "အဟန့်အတားဖြစ်စေသည်", "Lack of funding can hinder scientific research."],
+      ["Advocate", "Verb", "Upgraded Words", "ထောက်ခံအားပေးပြောဆိုသည်", "Many experts advocate balanced screen time for youth."],
+      ["Emphasize", "Verb", "Upgraded Words", "အလေးအနက်ထား ပြောကြားသည်", "Teachers emphasize the importance of daily revision."],
+      ["Utilize", "Verb", "Upgraded Words", "အကျိုးရှိစွာ အသုံးချသည်", "Students should utilize library resources effectively."],
+      ["Acquire", "Verb", "Upgraded Words", "ဆည်းပူးရရှိသည်", "Internships help graduates acquire practical experience."],
+      ["Contribute", "Verb", "Upgraded Words", "ပံ့ပိုးကူညီသည် / ပါဝင်အားဖြည့်သည်", "Every citizen can contribute to community cleanliness."],
+      ["Overcome", "Verb", "Upgraded Words", "ကျော်လွှားအောင်မြင်သည်", "Determination helps us overcome life's obstacles."],
+      ["Prioritize", "Verb", "Upgraded Words", "ဦးစားပေးလုပ်ဆောင်သည်", "Students must prioritize academic goals over distractions."],
+      ["Collaborate", "Verb", "Upgraded Words", "ပူးပေါင်းဆောင်ရွက်သည်", "Scientists collaborate globally to develop new vaccines."],
+      ["Eliminate", "Verb", "Upgraded Words", "ဖယ်ရှားပစ်သည်", "Education helps eliminate ignorance and superstition."],
+      ["Preserve", "Verb", "Upgraded Words", "ထိန်းသိမ်းစောင့်ရှောက်သည်", "We must preserve our cultural heritage for future generations."],
+      ["Transform", "Verb", "Upgraded Words", "အသွင်ပြောင်းလဲစေသည်", "Artificial intelligence is transforming modern workplaces."],
+      ["Demonstrate", "Verb", "Upgraded Words", "သရုပ်ပြသည် / သက်သေပြသည်", "Experiments demonstrate how renewable energy works."],
+
+      // 86-125: Education & Youth
+      ["Academic performance", "Noun", "Education & Youth", "ပညာရေးစွမ်းဆောင်ရည် / အမှတ်စာရင်း", "Consistent study habits boost academic performance."],
+      ["Critical thinking", "Noun", "Education & Youth", "ဝေဖန်ပိုင်းခြား စဉ်းစားနိုင်စွမ်း", "Debating clubs sharpen students' critical thinking."],
+      ["Broaden one's horizons", "Idiom", "Education & Youth", "အသိအမြင် ဗဟုသုတ ကျယ်ပြန့်စေသည်", "Reading world literature broadens our horizons."],
+      ["Extracurricular activities", "Noun", "Education & Youth", "သင်ရိုးပြင်ပ လှုပ်ရှားမှုများ", "Extracurricular activities develop teamwork and confidence."],
+      ["Curriculum", "Noun", "Education & Youth", "သင်ရိုးညွှန်းတမ်း", "Environmental studies should be included in the school curriculum."],
+      ["Peer pressure", "Noun", "Education & Youth", "အပေါင်းအသင်း ဖိအား", "Teenagers need guidance to resist negative peer pressure."],
+      ["Lifelong learning", "Noun", "Education & Youth", "တစ်သက်တာ သင်ယူလေ့လာခြင်း", "Lifelong learning keeps the mind active at any age."],
+      ["Self-discipline", "Noun", "Education & Youth", "မိမိကိုယ်ကို စည်းကမ်းထိန်းသိမ်းမှု", "Self-discipline is the foundation of every achievement."],
+      ["Holistic development", "Noun", "Education & Youth", "ဘက်စုံဖွံ့ဖြိုးတိုးတက်မှု", "Education aims at the holistic development of a child."],
+      ["Rote memorization", "Noun", "Education & Youth", "အလွတ်ကျက်မှတ်ခြင်း", "Modern teaching moves away from pure rote memorization."],
+      ["Practical skills", "Noun", "Education & Youth", "လက်တွေ့ကျသော ကျွမ်းကျင်မှုများ", "Vocational training equips youth with practical skills."],
+      ["Literacy rate", "Noun", "Education & Youth", "စာတတ်မြောက်မှုနှုန်း", "Increasing the literacy rate accelerates national progress."],
+      ["Scholarship", "Noun", "Education & Youth", "ပညာသင်ဆု", "Hardworking students can win international scholarships."],
+      ["Mentorship", "Noun", "Education & Youth", "လမ်းညွှန်သင်ကြားပြသမှု", "Good mentorship inspires young learners to aim high."],
+      ["Diligent", "Adj", "Education & Youth", "လုံ့လဝီရိယရှိသော / ကြိုးစားသော", "Diligent students review their lessons every evening."],
+      ["Procrastination", "Noun", "Education & Youth", "အချိန်ဆွဲခြင်း", "Overcoming procrastination is vital before final exams."],
+      ["Time management", "Noun", "Education & Youth", "အချိန်စီမံခန့်ခွဲမှု", "Effective time management reduces exam stress."],
+      ["Intellectual growth", "Noun", "Education & Youth", "ဉာဏ်ရည်ဉာဏ်သွေး ဖွံ့ဖြိုးမှု", "Libraries provide a quiet sanctuary for intellectual growth."],
+      ["Cooperation", "Noun", "Education & Youth", "ပူးပေါင်းဆောင်ရွက်မှု", "Group projects teach students the value of cooperation."],
+      ["Perseverance", "Noun", "Education & Youth", "ဇွဲလုံ့လ", "With perseverance, even difficult subjects become manageable."],
+      ["Moral values", "Noun", "Education & Youth", "ကိုယ်ကျင့်တရား တန်ဖိုးများ", "Schools and parents must instill strong moral values."],
+      ["Role model", "Noun", "Education & Youth", "စံပြပုဂ္ဂိုလ်", "Dedicated teachers serve as positive role models for youth."],
+      ["Potential", "Noun", "Education & Youth", "အလားအလာ / စွမ်းရည်အစွမ်းအစ", "Every student has unique potential waiting to be unlocked."],
+      ["Aptitude", "Noun", "Education & Youth", "ပင်ကိုယ်ဉာဏ်ရည် / ဝါသနာပါရမီ", "She showed an early aptitude for mathematics and science."],
+      ["Aspiration", "Noun", "Education & Youth", "ရည်မှန်းချက် ပြင်းပြမှု", "Young graduates have high aspirations for their careers."],
+      ["Interactive learning", "Noun", "Education & Youth", "အပြန်အလှန် ဆွေးနွေးသင်ယူခြင်း", "Interactive learning keeps students engaged in class."],
+      ["Distance education", "Noun", "Education & Youth", "အဝေးသင်ပညာရေး", "Distance education makes degrees accessible to working adults."],
+      ["Digital literacy", "Noun", "Education & Youth", "ဒစ်ဂျစ်တယ် နည်းပညာ တတ်ကျွမ်းမှု", "Digital literacy is mandatory in modern universities."],
+      ["Plagiarism", "Noun", "Education & Youth", "စာခိုးချခြင်း", "Universities strictly prohibit plagiarism in academic essays."],
+      ["Graduation", "Noun", "Education & Youth", "ဘွဲ့ရရှိခြင်း", "After graduation, many youths seek meaningful employment."],
+      ["Vocational training", "Noun", "Education & Youth", "အသက်မွေးဝမ်းကျောင်း ပညာသင်တန်း", "Vocational training reduces youth unemployment."],
+      ["Curiosity", "Noun", "Education & Youth", "စူးစမ်းလိုစိတ်", "Scientific discoveries begin with human curiosity."],
+      ["Punctuality", "Noun", "Education & Youth", "အချိန်တိကျမှု", "Punctuality reflects respect for others' time."],
+      ["Integrity", "Noun", "Education & Youth", "ဖြောင့်မတ်တည်ကြည်မှု", "Academic integrity means doing one's own work honestly."],
+      ["Empower", "Verb", "Education & Youth", "စွမ်းရည်မြှင့်တင်ပေးသည်", "Quality education empowers youth to shape their future."],
+      ["Assimilate", "Verb", "Education & Youth", "နားလည်သဘောပေါက် စုပ်ယူသည်", "Visual aids help students assimilate complex concepts."],
+      ["Evaluate", "Verb", "Education & Youth", "အကဲဖြတ်စစ်ဆေးသည်", "Exams evaluate a student's understanding of the syllabus."],
+      ["Nurture", "Verb", "Education & Youth", "ပြုစုပျိုးထောင်သည်", "Art classes nurture imagination and self-expression."],
+      ["Broad-minded", "Adj", "Education & Youth", "စိတ်သဘောထား ကျယ်ပြန့်သော", "Travel makes young people more tolerant and broad-minded."],
+      ["Competent", "Adj", "Education & Youth", "အရည်အချင်းပြည့်ဝသော", "Training prepares competent professionals for society."],
+
+      // 126-165: Technology & Social Media
+      ["Digital era", "Noun", "Technology & Media", "ဒစ်ဂျစ်တယ်ခေတ်", "In the digital era, information travels at lightning speed."],
+      ["Artificial intelligence", "Noun", "Technology & Media", "ဉာဏ်ရည်တု နည်းပညာ (AI)", "Artificial intelligence assists doctors in diagnosing diseases."],
+      ["Automation", "Noun", "Technology & Media", "အလိုအလျောက် စက်ယန္တရားစနစ်", "Automation has increased efficiency in manufacturing."],
+      ["Cyberbullying", "Noun", "Technology & Media", "အွန်လိုင်းပေါ်မှ အနိုင်ကျင့်နှောင့်ယှက်ခြင်း", "Strict laws are needed to combat cyberbullying."],
+      ["Misinformation", "Noun", "Technology & Media", "သတင်းမှားများ", "Users must verify facts before sharing to stop misinformation."],
+      ["Screen addiction", "Noun", "Technology & Media", "ဖုန်း/ကွန်ပျူတာ စွဲလမ်းခြင်း", "Screen addiction disrupts healthy sleep patterns."],
+      ["Privacy breach", "Noun", "Technology & Media", "ကိုယ်ရေးအချက်အလက် ပေါက်ကြားမှု", "Strong passwords protect users from a privacy breach."],
+      ["Cybersecurity", "Noun", "Technology & Media", "ဆိုက်ဘာလုံခြုံရေး", "Banks invest heavily in cybersecurity to protect customers."],
+      ["Cutting-edge", "Adj", "Technology & Media", "ခေတ်မီဆန်းသစ်သော", "Cutting-edge medical devices save countless lives."],
+      ["Instantaneous", "Adj", "Technology & Media", "ချက်ချင်းလက်ငင်း ဖြစ်သော", "Smartphones enable instantaneous global communication."],
+      ["Virtual reality", "Noun", "Technology & Media", "ပုံရိပ်ယောင် နည်းပညာ (VR)", "Virtual reality offers immersive historical simulations."],
+      ["E-commerce", "Noun", "Technology & Media", "အွန်လိုင်း ကူးသန်းရောင်းဝယ်ရေး", "E-commerce allows small artisans to reach global buyers."],
+      ["Remote work", "Noun", "Technology & Media", "အဝေးမှ အလုပ်လုပ်ခြင်း", "Cloud software has made remote work widely feasible."],
+      ["Digital divide", "Noun", "Technology & Media", "ဒစ်ဂျစ်တယ် နည်းပညာ ကွာဟချက်", "Affordable internet helps bridge the digital divide."],
+      ["Algorithm", "Noun", "Technology & Media", "ကွန်ပျူတာ တွက်ချက်မှုစနစ်", "Social media algorithms recommend content based on user clicks."],
+      ["Revolutionize", "Verb", "Technology & Media", "တော်လှန်ပြောင်းလဲစေသည်", "The internet has revolutionized how we access knowledge."],
+      ["Connectivity", "Noun", "Technology & Media", "ချိတ်ဆက်ဆက်သွယ်နိုင်မှု", "High-speed connectivity supports online education."],
+      ["Obsolescence", "Noun", "Technology & Media", "ခေတ်နောက်ကျ ပျောက်ကွယ်သွားခြင်း", "Rapid innovation leads to quick obsolescence of older gadgets."],
+      ["Social isolation", "Noun", "Technology & Media", "လူမှုရေး အထီးကျန်မှု", "Over-reliance on virtual chats can cause social isolation."],
+      ["Digital footprint", "Noun", "Technology & Media", "အွန်လိုင်းပေါ်မှ ခြေရာလက်ရာ", "Students should maintain a positive digital footprint."],
+      ["Technological advancement", "Noun", "Technology & Media", "နည်းပညာ တိုးတက်မှု", "Technological advancement drives economic growth."],
+      ["Telemedicine", "Noun", "Technology & Media", "အဝေးရောက် ဆေးကုသမှုစနစ်", "Telemedicine connects rural patients with city specialists."],
+      ["Data privacy", "Noun", "Technology & Media", "အချက်အလက် လုံခြုံမှု", "Tech companies must respect user data privacy."],
+      ["Double-edged sword", "Idiom", "Technology & Media", "ကောင်းကျိုးရော ဆိုးကျိုးပါ ရှိသောအရာ", "Modern technology is a double-edged sword."],
+      ["User-friendly", "Adj", "Technology & Media", "အသုံးပြုရ လွယ်ကူသော", "Educational apps should be intuitive and user-friendly."],
+      ["Gadget", "Noun", "Technology & Media", "ခေတ်မီ အီလက်ထရွန်းနစ် ကိရိယာငယ်", "Many young people carry multiple electronic gadgets."],
+      ["Surveillance", "Noun", "Technology & Media", "စောင့်ကြည့်ထောက်လှမ်းမှု", "Security cameras provide surveillance in public spaces."],
+      ["Innovation", "Noun", "Technology & Media", "တီထွင်ဆန်းသစ်မှု", "Innovation is essential for solving energy challenges."],
+      ["Online harassment", "Noun", "Technology & Media", "အွန်လိုင်း နှောင့်ယှက်စော်ကားမှု", "Platforms must take swift action against online harassment."],
+      ["Verify", "Verb", "Technology & Media", "မှန်ကန်ကြောင်း အတည်ပြုစစ်ဆေးသည်", "Always verify news sources before believing headlines."],
+      ["Streamline", "Verb", "Technology & Media", "ပိုမိုမြန်ဆန် ချောမွေ့အောင် လုပ်သည်", "Digital banking streamlines financial transactions."],
+      ["Interactive", "Adj", "Technology & Media", "အပြန်အလှန် တုံ့ပြန်နိုင်သော", "Interactive quizzes make studying enjoyable."],
+      ["Breakthrough", "Noun", "Technology & Media", "အရေးပါသော ရှာဖွေတွေ့ရှိမှုအသစ်", "Clean fusion energy would be a historic breakthrough."],
+      ["Dependence", "Noun", "Technology & Media", "မှီခိုအားထားလွန်းခြင်း", "Blind dependence on GPS can weaken map-reading skills."],
+      ["Distraction", "Noun", "Technology & Media", "အာရုံပျံ့လွင့်စေသော အရာ", "Phone notifications are a major distraction while studying."],
+      ["Disseminate", "Verb", "Technology & Media", "ဖြန့်ဝေသည်", "Websites disseminate public health alerts rapidly."],
+      ["Cybercrime", "Noun", "Technology & Media", "အွန်လိုင်း ရာဇဝတ်မှု", "International cooperation helps prevent cybercrime."],
+      ["Ubiquitous", "Adj", "Technology & Media", "နေရာတိုင်းတွင် တွေ့ရှိရသော", "Smartphones have become ubiquitous in modern cities."],
+      ["Empowerment", "Noun", "Technology & Media", "စွမ်းဆောင်နိုင်ရည် မြှင့်တင်ပေးခြင်း", "Access to information leads to youth empowerment."],
+      ["Integration", "Noun", "Technology & Media", "ပေါင်းစပ်အသုံးပြုခြင်း", "The integration of computers in classrooms aids visual learners."],
+
+      // 166-205: Environment & Nature
+      ["Climate change", "Noun", "Environment & Nature", "ရာသီဥတု ပြောင်းလဲခြင်း", "Climate change causes extreme weather events worldwide."],
+      ["Global warming", "Noun", "Environment & Nature", "ကမ္ဘာကြီး ပူနွေးလာမှု", "Greenhouse gases are the main driver of global warming."],
+      ["Deforestation", "Noun", "Environment & Nature", "သစ်တောပြုန်းတီးခြင်း", "Deforestation leads to soil erosion and loss of biodiversity."],
+      ["Biodiversity", "Noun", "Environment & Nature", "ဇီဝမျိုးစုံမျိုးကွဲ", "Tropical rainforests harbor immense biodiversity."],
+      ["Ecosystem", "Noun", "Environment & Nature", "ဂေဟစနစ်", "Plastic pollution disrupts delicate ocean ecosystems."],
+      ["Renewable energy", "Noun", "Environment & Nature", "ပြန်လည်ပြည့်ဖြိုးမြဲ စွမ်းအင်", "Solar and wind are clean sources of renewable energy."],
+      ["Fossil fuels", "Noun", "Environment & Nature", "ရုပ်ကြွင်းလောင်စာများ (ကျောက်မီးသွေး၊ ရေနံ)", "Burning fossil fuels releases harmful carbon dioxide."],
+      ["Carbon footprint", "Noun", "Environment & Nature", "ကာဗွန်ထုတ်လွှတ်မှု ပမာဏ", "Using public transport shrinks your personal carbon footprint."],
+      ["Eco-friendly", "Adj", "Environment & Nature", "သဘာဝပတ်ဝန်းကျင်နှင့် သဟဇာတဖြစ်သော", "Consumers prefer eco-friendly packaging over plastic."],
+      ["Conservation", "Noun", "Environment & Nature", "ထိန်းသိမ်းစောင့်ရှောက်ရေး", "Wildlife conservation protects endangered species."],
+      ["Endangered species", "Noun", "Environment & Nature", "မျိုးသုဉ်းလုနီးပါး မျိုးစိတ်များ", "Tigers and elephants are protected endangered species."],
+      ["Habitat destruction", "Noun", "Environment & Nature", "နေရင်းဒေသ ပျက်စီးဆုံးရှုံးမှု", "Habitat destruction threatens thousands of forest animals."],
+      ["Pollution", "Noun", "Environment & Nature", "ညစ်ညမ်းမှု", "Industrial waste contributes to river pollution."],
+      ["Biodegradable", "Adj", "Environment & Nature", "သဘာဝအလျောက် ဆွေးမြေ့ပျက်စီးနိုင်သော", "Paper bags are biodegradable, unlike plastic bags."],
+      ["Single-use plastic", "Noun", "Environment & Nature", "တစ်ခါသုံး ပလတ်စတစ်", "Banning single-use plastic keeps rivers clean."],
+      ["Reforestation", "Noun", "Environment & Nature", "သစ်တောပြန်လည်စိုက်ပျိုးခြင်း", "Reforestation projects restore degraded hillsides."],
+      ["Soil erosion", "Noun", "Environment & Nature", "မြေဆီလွှာ တိုက်စားခြင်း", "Tree roots hold soil together and prevent soil erosion."],
+      ["Drought", "Noun", "Environment & Nature", "မိုးခေါင်ရေရှားမှု", "Prolonged drought devastates agricultural harvests."],
+      ["Environmental degradation", "Noun", "Environment & Nature", "သဘာဝပတ်ဝန်းကျင် ယိုယွင်းပျက်စီးမှု", "Strict regulations can slow environmental degradation."],
+      ["Greenhouse effect", "Noun", "Environment & Nature", "ဖန်လုံအိမ် အာနိသင်", "Trapped heat in the atmosphere intensifies the greenhouse effect."],
+      ["Waste management", "Noun", "Environment & Nature", "အမှိုက်စီမံခန့်ခွဲမှု", "Proper waste management keeps cities hygienic."],
+      ["Recycling", "Noun", "Environment & Nature", "ပြန်လည်အသုံးပြုရန် ပြုပြင်ခြင်း", "Recycling aluminum saves up to 95% of energy."],
+      ["Depletion", "Noun", "Environment & Nature", "ကုန်ခမ်းလျော့နည်းသွားခြင်း", "Overfishing causes rapid depletion of marine stocks."],
+      ["Contaminate", "Verb", "Environment & Nature", "ညစ်ညမ်းစေသည် / အဆိပ်သင့်စေသည်", "Toxic chemicals can contaminate underground water."],
+      ["Sustainability", "Noun", "Environment & Nature", "ရေရှည်တည်တံ့ခိုင်မြဲမှု", "Sustainability balances economic growth with nature protection."],
+      ["Natural disaster", "Noun", "Environment & Nature", "သဘာဝဘေးအန္တရာယ်", "Mangrove forests protect coastlines from natural disasters."],
+      ["Emissions", "Noun", "Environment & Nature", "ထုတ်လွှတ်သော အခိုးအငွေ့များ", "Electric vehicles produce zero tailpipe emissions."],
+      ["Preserve", "Verb", "Environment & Nature", "မပျက်စီးအောင် ထိန်းသိမ်းသည်", "National parks preserve pristine landscapes."],
+      ["Ecological balance", "Noun", "Environment & Nature", "ဂေဟဗေဒ မျှတမှု", "Every species plays a role in maintaining ecological balance."],
+      ["Raise awareness", "Phrase", "Environment & Nature", "အသိပညာ မြှင့်တင်ပေးသည်", "Schools organize clean-up days to raise awareness."],
+      ["Urbanization", "Noun", "Environment & Nature", "မြို့ပြဖွံ့ဖြိုးတိုးချဲ့လာမှု", "Unplanned urbanization often reduces public parks."],
+      ["Scarcity", "Noun", "Environment & Nature", "ရှားပါးပြတ်လပ်မှု", "Water scarcity affects millions of people globally."],
+      ["Harness", "Verb", "Environment & Nature", "အကျိုးရှိစွာ ထုတ်ယူသုံးစွဲသည်", "Wind turbines harness kinetic energy from the wind."],
+      ["Mitigation", "Noun", "Environment & Nature", "လျော့ပါးသက်သာအောင် လုပ်ဆောင်ခြင်း", "Flood mitigation requires proper drainage systems."],
+      ["Catastrophic", "Adj", "Environment & Nature", "ကပ်ဘေးဆိုက်စေသော / အလွန်ဆိုးရွားသော", "Melting ice caps could cause catastrophic sea-level rise."],
+      ["Flora and fauna", "Noun", "Environment & Nature", "သစ်ပင်ပန်းမန်နှင့် တိရစ္ဆာန်များ", "Myanmar boasts rich and diverse flora and fauna."],
+      ["Toxic", "Adj", "Environment & Nature", "အဆိပ်အတောက်ဖြစ်စေသော", "Factories must filter toxic fumes before release."],
+      ["Clean-up campaign", "Noun", "Environment & Nature", "သန့်ရှင်းရေး လှုပ်ရှားမှု", "Youth volunteers led a beach clean-up campaign."],
+      ["Conserve", "Verb", "Environment & Nature", "ချွေတာထိန်းသိမ်းသည်", "Turn off taps tightly to conserve clean water."],
+      ["Harmony with nature", "Phrase", "Environment & Nature", "သဘာဝတရားနှင့် သဟဇာတဖြစ်စွာ", "Humanity must learn to live in harmony with nature."],
+
+      // 206-245: Health, Sports & Lifestyle
+      ["Balanced diet", "Noun", "Health & Lifestyle", "အာဟာရမျှတသော အစားအသောက်", "A balanced diet includes fruits, vegetables, and proteins."],
+      ["Sedentary lifestyle", "Noun", "Health & Lifestyle", "ကိုယ်လက်လှုပ်ရှားမှုနည်းသော အထိုင်များသည့် ဘဝနေထိုင်မှု", "A sedentary lifestyle increases the risk of obesity."],
+      ["Mental well-being", "Noun", "Health & Lifestyle", "စိတ်ပိုင်းဆိုင်ရာ ကျန်းမာပျော်ရွှင်မှု", "Spending time in nature boosts mental well-being."],
+      ["Physical fitness", "Noun", "Health & Lifestyle", "ကိုယ်ခန္ဓာ ကြံ့ခိုင်မှု", "Regular jogging maintains physical fitness."],
+      ["Immune system", "Noun", "Health & Lifestyle", "ကိုယ်ခံအားစနစ်", "Adequate sleep strengthens the body's immune system."],
+      ["Chronic disease", "Noun", "Health & Lifestyle", "နာတာရှည် ရောဂါ", "Healthy habits prevent many chronic diseases."],
+      ["Obesity", "Noun", "Health & Lifestyle", "အဝလွန်ရောဂါ", "Sugary drinks are a leading cause of childhood obesity."],
+      ["Nutritious", "Adj", "Health & Lifestyle", "အာဟာရပြည့်ဝသော", "Home-cooked meals are usually more nutritious than fast food."],
+      ["Preventive measure", "Noun", "Health & Lifestyle", "ကြိုတင်ကာကွယ်ရေး နည်းလမ်း", "Handwashing is a simple yet effective preventive measure."],
+      ["Hygiene", "Noun", "Health & Lifestyle", "တစ်ကိုယ်ရေ သန့်ရှင်းရေး", "Good personal hygiene prevents infectious illnesses."],
+      ["Stress management", "Noun", "Health & Lifestyle", "စိတ်ဖိစီးမှု စီမံခန့်ခွဲခြင်း", "Deep breathing is a useful stress management technique."],
+      ["Sleep deprivation", "Noun", "Health & Lifestyle", "အိပ်ရေးပျက်ခြင်း", "Sleep deprivation impairs memory and decision-making."],
+      ["Work-life balance", "Noun", "Health & Lifestyle", "အလုပ်နှင့် ကိုယ်ပိုင်ဘဝ မျှတမှု", "A healthy work-life balance prevents burnout."],
+      ["Burnout", "Noun", "Health & Lifestyle", "အလွန်အမင်း ပင်ပန်းနွမ်းနယ် စိတ်ကုန်ခမ်းခြင်း", "Taking regular breaks helps students avoid burnout."],
+      ["Sportsmanship", "Noun", "Health & Lifestyle", "အားကစားစိတ်ဓာတ်", "True sportsmanship means respecting both winners and losers."],
+      ["Teamwork", "Noun", "Health & Lifestyle", "အသင်းအဖွဲ့လိုက် ပူးပေါင်းဆောင်ရွက်မှု", "Football teaches young players valuable teamwork."],
+      ["Resilience", "Noun", "Health & Lifestyle", "အခက်အခဲကို ကြံ့ကြံ့ခံ ပြန်လည်ရုန်းထနိုင်စွမ်း", "Sports build mental resilience in the face of defeat."],
+      ["Stamina", "Noun", "Health & Lifestyle", "သက်လုံ / ခံနိုင်ရည်စွမ်းအား", "Swimming improves lung capacity and stamina."],
+      ["Longevity", "Noun", "Health & Lifestyle", "အသက်ရှည်ခြင်း", "A healthy diet and active life contribute to longevity."],
+      ["Addiction", "Noun", "Health & Lifestyle", "စွဲလမ်းခြင်း", "Counseling helps individuals recover from addiction."],
+      ["Rehabilitation", "Noun", "Health & Lifestyle", "ပြန်လည်ထူထောင်ရေး", "Physical rehabilitation helps injured athletes recover."],
+      ["Epidemic", "Noun", "Health & Lifestyle", "ကူးစက်ရောဂါ ပျံ့နှံ့မှု", "Public vaccination campaigns halt the spread of epidemics."],
+      ["Sanitation", "Noun", "Health & Lifestyle", "ပတ်ဝန်းကျင် သန့်ရှင်းရေးစနစ်", "Clean sanitation is vital for community health."],
+      ["Detoxify", "Verb", "Health & Lifestyle", "အဆိပ်အတောက် ဖယ်ရှားသည်", "Drinking plenty of water helps the body function cleanly."],
+      ["Wholesome", "Adj", "Health & Lifestyle", "ကျန်းမာရေးနှင့် ညီညွတ်သော", "Fresh vegetables provide wholesome nutrients."],
+      ["Leisure time", "Noun", "Health & Lifestyle", "အားလပ်ချိန်", "Painting is a relaxing hobby during leisure time."],
+      ["Vitality", "Noun", "Health & Lifestyle", "သက်ဝင်လှုပ်ရှားမှု / အားအင်ပြည့်ဖြိုးမှု", "Morning sunlight fills us with energy and vitality."],
+      ["Mindfulness", "Noun", "Health & Lifestyle", "သတိပဋ္ဌာန် / စိတ်တည်ငြိမ်စွာ အာရုံစိုက်မှု", "Mindfulness meditation calms an anxious mind."],
+      ["Malnutrition", "Noun", "Health & Lifestyle", "အာဟာရချို့တဲ့မှု", "School meal programs help fight child malnutrition."],
+      ["Healthcare accessibility", "Noun", "Health & Lifestyle", "ကျန်းမာရေးစောင့်ရှောက်မှု လက်လှမ်းမီမှု", "Mobile clinics improve rural healthcare accessibility."],
+      ["Cardiovascular", "Adj", "Health & Lifestyle", "နှလုံးနှင့် သွေးကြောဆိုင်ရာ", "Cycling strengthens cardiovascular endurance."],
+      ["Moderation", "Noun", "Health & Lifestyle", "အတိုင်းအရှည်ပမာဏ မျှတမှု", "Enjoying sweets in moderation is key to good health."],
+      ["Alleviate stress", "Phrase", "Health & Lifestyle", "စိတ်ဖိစီးမှု လျော့ပါးစေသည်", "Listening to soft music helps alleviate stress."],
+      ["Active lifestyle", "Noun", "Health & Lifestyle", "တက်ကြွလှုပ်ရှားသော ဘဝနေထိုင်မှု", "An active lifestyle keeps both body and mind young."],
+      ["Well-being", "Noun", "Health & Lifestyle", "ကျန်းမာချမ်းသာမှု", "Community parks promote public well-being."],
+      ["Discipline", "Noun", "Health & Lifestyle", "စည်းကမ်းလိုက်နာမှု", "Martial arts instill respect and self-discipline."],
+      ["Overexertion", "Noun", "Health & Lifestyle", "အလွန်အကျွံ အားစိုက်ပင်ပန်းခြင်း", "Rest days prevent muscle overexertion."],
+      ["Hydration", "Noun", "Health & Lifestyle", "ရေဓာတ်ပြည့်ဝမှု", "Proper hydration is essential during hot summer days."],
+      ["Preventable", "Adj", "Health & Lifestyle", "ကြိုတင်ကာကွယ်၍ ရနိုင်သော", "Many lifestyle diseases are entirely preventable."],
+      ["Flourishing health", "Phrase", "Health & Lifestyle", "ဒေါင်ဒေါင်မြည် ကျန်းမာရေး", "Good habits lay the groundwork for flourishing health."],
+
+      // 246-275: Society, Culture & Economy
+      ["Cultural heritage", "Noun", "Society & Culture", "ယဉ်ကျေးမှု အမွေအနှစ်", "Bagan is a priceless cultural heritage of Myanmar."],
+      ["Hospitality", "Noun", "Society & Culture", "ဧည့်ဝတ်ကျေပွန်မှု", "Myanmar people are renowned for their warm hospitality."],
+      ["Tradition", "Noun", "Society & Culture", "ရိုးရာဓလေ့", "Respecting elders is a cherished tradition in Asia."],
+      ["Diversity", "Noun", "Society & Culture", "မတူကွဲပြား စုံလင်မှု", "Cultural diversity enriches a nation's identity."],
+      ["Harmony", "Noun", "Society & Culture", "သဟဇာတဖြစ်မှု / ငြိမ်းချမ်းစွာ အတူယှဉ်တွဲနေထိုင်မှု", "Communities thrive when people live in harmony."],
+      ["Philanthropy", "Noun", "Society & Culture", "ပရဟိတ / အများအကျိုးပြု လှူဒါန်းမှု", "Philanthropy builds strong community solidarity."],
+      ["Civic duty", "Noun", "Society & Culture", "နိုင်ငံသား တာဝန်ဝတ္တရား", "Obeying traffic rules is a basic civic duty."],
+      ["Volunteerism", "Noun", "Society & Culture", "စေတနာ့ဝန်ထမ်း စိတ်ဓာတ်", "Volunteerism teaches youth compassion and leadership."],
+      ["Social cohesion", "Noun", "Society & Culture", "လူမှုစည်းလုံးညီညွတ်မှု", "Shared festivals strengthen social cohesion."],
+      ["Tolerance", "Noun", "Society & Culture", "သည်းခံခွင့်လွှတ်မှု / နားလည်လက်ခံမှု", "Mutual tolerance prevents unnecessary conflicts."],
+      ["Poverty alleviation", "Noun", "Society & Culture", "ဆင်းရဲနွမ်းပါးမှု လျှော့ချရေး", "Education is the most sustainable path to poverty alleviation."],
+      ["Entrepreneurship", "Noun", "Society & Culture", "စွန့်ဦးတီထွင် စီးပွားရေးလုပ်ငန်း", "Youth entrepreneurship creates new local jobs."],
+      ["Sustainable tourism", "Noun", "Society & Culture", "ရေရှည်တည်တံ့သော ခရီးသွားလုပ်ငန်း", "Sustainable tourism protects local culture and nature."],
+      ["Infrastructure", "Noun", "Society & Culture", "အခြေခံအဆောက်အအုံ (လမ်း၊ တံတား၊ လျှပ်စစ်)", "Reliable infrastructure attracts foreign investment."],
+      ["Productivity", "Noun", "Society & Culture", "ကုန်ထုတ်လုပ်မှု စွမ်းအား", "Skilled workers boost national productivity."],
+      ["Globalization", "Noun", "Society & Culture", "ကမ္ဘာလုံးဆိုင်ရာ ဆက်စပ်ပြောင်းလဲမှု", "Globalization connects economies and cultures closer together."],
+      ["Equal opportunity", "Noun", "Society & Culture", "တန်းတူညီမျှ အခွင့်အရေး", "Every child deserves equal opportunity in education."],
+      ["Humanitarian", "Adj", "Society & Culture", "လူသားချင်းစာနာထောက်ထားသော", "Humanitarian aid brings relief to flood victims."],
+      ["Solidarity", "Noun", "Society & Culture", "စည်းလုံးညီညွတ်မှု", "Neighbors showed remarkable solidarity during the crisis."],
+      ["Generosity", "Noun", "Society & Culture", "ရက်ရောမှု / စေတနာထက်သန်မှု", "Generosity brings joy to both giver and receiver."],
+      ["Compassion", "Noun", "Society & Culture", "ကရုဏာတရား", "Compassion motivates us to help those in need."],
+      ["Accountability", "Noun", "Society & Culture", "တာဝန်ယူမှု တာဝန်ခံမှု", "Accountability is vital in public leadership."],
+      ["Prosperity", "Noun", "Society & Culture", "သာယာဝပြောမှု", "Peace and education are pillars of national prosperity."],
+      ["Ethical", "Adj", "Society & Culture", "ကျင့်ဝတ်နှင့် ညီညွတ်သော", "Ethical business practices earn long-term customer trust."],
+      ["Milestone", "Noun", "Society & Culture", "သမိုင်းမှတ်တိုင်", "Graduating from university is a proud life milestone."],
+      ["Patriotism", "Noun", "Society & Culture", "မျိုးချစ်စိတ်ဓာတ်", "True patriotism means contributing positively to one's country."],
+      ["Modernization", "Noun", "Society & Culture", "ခေတ်မီဖွံ့ဖြိုးတိုးတက်အောင် ပြုလုပ်ခြင်း", "Modernization should not erase traditional values."],
+      ["Self-reliance", "Noun", "Society & Culture", "မိမိကိုယ်ကို အားကိုးခြင်း", "Learning practical skills fosters self-reliance."],
+      ["Consensus", "Noun", "Society & Culture", "အများသဘောတူညီချက်", "The committee reached a consensus after thoughtful debate."],
+      ["Welfare", "Noun", "Society & Culture", "လူမှုဖူလုံရေး / အကျိုးစီးပွား", "Good leaders prioritize the welfare of citizens."],
+
+      // 276-300: Formal & Informal Letter Phrases
+      ["I hope this letter finds you in good health", "Phrase", "Letter Phrases", "ဒီစာရောက်ချိန် မင်း ကျန်းမာနေမယ်လို့ မျှော်လင့်ပါတယ်", "Dear Nilar, I hope this letter finds you in good health."],
+      ["In high spirits", "Idiom", "Letter Phrases", "စိတ်ရွှင်လန်းတက်ကြွစွာဖြင့်", "I hope you and your family are in high spirits."],
+      ["If I were in your shoes", "Idiom", "Letter Phrases", "ငါသာ မင်းနေရာမှာဆိုရင်", "If I were in your shoes, I would join the debate club."],
+      ["Convey my warm regards", "Phrase", "Letter Phrases", "နွေးထွေးစွာ နှုတ်ဆက်ကြောင်း ပြောပေးပါ", "Please convey my warm regards to your parents."],
+      ["Looking forward to hearing from you", "Phrase", "Letter Phrases", "မင်းဆီက စာပြန်ကို မျှော်လင့်နေပါတယ်", "Looking forward to hearing from you soon!"],
+      ["Drop me a line", "Idiom", "Letter Phrases", "စာတိုလေး ပြန်ရေးပေးပါ", "Whenever you have a spare moment, drop me a line."],
+      ["Over the moon", "Idiom", "Letter Phrases", "အလွန်အမင်း ဝမ်းသာပျော်ရွှင်သည်", "I was over the moon to hear about your scholarship!"],
+      ["Catch up with each other", "Phrase", "Letter Phrases", "စကားစမြည် ပြန်ပြောကြသည်", "Visit my town soon so we can catch up with each other."],
+      ["Keep my fingers crossed", "Idiom", "Letter Phrases", "အဆင်ပြေအောင် ဆုတောင်းပေးနေမယ်", "I will keep my fingers crossed for your final exam!"],
+      ["Once in a blue moon", "Idiom", "Letter Phrases", "ရှားရှားပါးပါး / တစ်ခါတစ်ရံမှသာ", "We only get to meet once in a blue moon these days."],
+      ["I am writing to formally request", "Phrase", "Letter Phrases", "...အတွက် တရားဝင် တောင်းဆိုလို၍ စာရေးရခြင်း ဖြစ်ပါသည်", "I am writing to formally request permission to use the hall."],
+      ["I would be grateful if you could", "Phrase", "Letter Phrases", "လူကြီးမင်းအနေဖြင့် ... ဆောင်ရွက်ပေးနိုင်ပါက ကျေးဇူးတင်ပါမည်", "I would be grateful if you could consider my application."],
+      ["Draw your attention to", "Phrase", "Letter Phrases", "လူကြီးမင်း၏ အာရုံစိုက်မှုကို ... သို့ ဖိတ်ခေါ်လိုပါသည်", "I am writing to draw your attention to the broken streetlights."],
+      ["Express my concern regarding", "Phrase", "Letter Phrases", "...နှင့် ပတ်သက်၍ စိုးရိမ်ပူပန်ကြောင်း ဖော်ပြအပ်ပါသည်", "I wish to express my concern regarding waste disposal in our ward."],
+      ["At your earliest convenience", "Phrase", "Letter Phrases", "လူကြီးမင်း အဆင်ပြေနိုင်သမျှ အမြန်ဆုံးအချိန်တွင်", "Please reply to this inquiry at your earliest convenience."],
+      ["Take immediate action", "Phrase", "Letter Phrases", "ချက်ချင်း အရေးယူ ဆောင်ရွက်ပေးသည်", "We urge the council to take immediate action on this issue."],
+      ["Thank you for your time and consideration", "Phrase", "Letter Phrases", "အချိန်ပေး စဉ်းစားပေးသည့်အတွက် ကျေးဇူးတင်ပါသည်", "Thank you for your time and kind consideration."],
+      ["I look forward to your favorable response", "Phrase", "Letter Phrases", "ကောင်းမွန်သော တုံ့ပြန်မှုကို မျှော်လင့်ပါသည်", "I look forward to your favorable response."],
+      ["Yours faithfully", "Sign-off", "Letter Phrases", "ရိုသေလေးစားစွာဖြင့် (Dear Sir/Madam အတွက်)", "Yours faithfully, Maung Maung"],
+      ["Yours sincerely", "Sign-off", "Letter Phrases", "ရိုသေစွာဖြင့် (နာမည်သိသော Formal Letter အတွက်)", "Yours sincerely, Daw Mya Mya"],
+      ["On behalf of", "Phrase", "Letter Phrases", "...ကိုယ်စား", "I am writing on behalf of all Grade 11 students."],
+      ["Enclosed herewith", "Phrase", "Letter Phrases", "ဤစာနှင့်အတူ ပူးတွဲတင်ပြအပ်ပါသည်", "Please find enclosed herewith my academic transcripts."],
+      ["Prompt response", "Noun", "Letter Phrases", "အမြန်ဆုံး အကြောင်းပြန်ကြားမှု", "We deeply appreciate your prompt response to our request."],
+      ["Inconvenience caused", "Phrase", "Letter Phrases", "ဖြစ်ပေါ်ခဲ့သော အဆင်မပြေမှု", "We apologize for any inconvenience caused by the delay."],
+      ["Heartfelt gratitude", "Noun", "Letter Phrases", "ရင်ထဲမှ လှိုက်လှဲသော ကျေးဇူးတင်စိတ်", "I am writing to express my heartfelt gratitude for your support."]
+    ];
+
+    const VOCAB_300 = RAW_VOCAB_LIST.map((item, idx) => ({
+      id: idx + 1,
+      en: item[0],
+      pos: item[1],
+      cat: item[2],
+      mm: item[3],
+      ex: item[4]
+    }));
+
+    /**
+     * =========================================================================
+     * 3. COMPLETE 300 MUST-STUDY ESSAYS DATABASE
+     *    - Includes rich hand-crafted featured essays + 300 complete, distinct
+     *      4-paragraph model essays across 10 core exam categories (30 each).
+     * =========================================================================
+     */
+    const ESSAY_TOPIC_CATALOG = {
+      "Education & Students": [
+        ["The Importance of Reading Books", "စာအုပ်စာပေ ဖတ်ရှုခြင်း၏ အရေးပါပုံ"],
+        ["The Role of Teachers in Nation Building", "နိုင်ငံတည်ဆောက်ရေးတွင် ဆရာများ၏ အခန်းကဏ္ဍ"],
+        ["Online Learning vs. Traditional Classroom Learning", "အွန်လိုင်းသင်ယူမှုနှင့် သမားရိုးကျ စာသင်ခန်းသင်ယူမှု"],
+        ["The Importance of Time Management for Students", "ကျောင်းသားများအတွက် အချိန်စီမံခန့်ခွဲမှု၏ အရေးပါပုံ"],
+        ["Why Learning English is Essential Today", "မျက်မှောက်ခေတ်တွင် အင်္ဂလိပ်စာ သင်ယူရန် အဘယ်ကြောင့် မရှိမဖြစ်လိုအပ်သနည်း"],
+        ["The Value of Extracurricular Activities", "သင်ရိုးပြင်ပ လှုပ်ရှားမှုများ၏ တန်ဖိုး"],
+        ["How to Overcome Exam Stress", "စာမေးပွဲ စိတ်ဖိစီးမှုကို မည်သို့ ကျော်လွှားမည်နည်း"],
+        ["The Benefits of Group Study", "အဖွဲ့လိုက် စုပေါင်းစာကျက်ခြင်း၏ အကျိုးကျေးဇူးများ"],
+        ["Libraries in the Digital Age", "ဒစ်ဂျစ်တယ်ခေတ်မှ စာကြည့်တိုက်များ"],
+        ["The Importance of Self-Discipline in Education", "ပညာရေးတွင် မိမိကိုယ်ကို စည်းကမ်းထိန်းသိမ်းမှု၏ အရေးပါပုံ"],
+        ["Should School Uniforms Be Mandatory?", "ကျောင်းဝတ်စုံကို မဖြစ်မနေ သတ်မှတ်သင့်ပါသလား"],
+        ["The Power of Lifelong Learning", "တစ်သက်တာ သင်ယူလေ့လာခြင်း၏ စွမ်းအား"],
+        ["Vocational Training vs. University Education", "အသက်မွေးဝမ်းကျောင်း ပညာသင်တန်းနှင့် တက္ကသိုလ်ပညာရေး"],
+        ["The Role of Science Fairs in Schools", "ကျောင်းများတွင် သိပ္ပံပြပွဲများ ကျင်းပခြင်း၏ အခန်းကဏ္ဍ"],
+        ["How to Cultivate Good Study Habits", "ကောင်းမွန်သော စာကျက်အလေ့အကျင့်များကို မည်သို့ ပျိုးထောင်မည်နည်း"],
+        ["The Importance of Moral Education in Schools", "ကျောင်းများတွင် ကိုယ်ကျင့်တရား ပညာပေးမှု၏ အရေးပါပုံ"],
+        ["Studying Abroad: Opportunities and Challenges", "နိုင်ငံရပ်ခြားတွင် ပညာသင်ကြားခြင်း - အခွင့်အလမ်းနှင့် စိန်ခေါ်မှုများ"],
+        ["The Impact of Homework on Student Learning", "အိမ်စာများက ကျောင်းသားများ၏ သင်ယူမှုအပေါ် သက်ရောက်မှု"],
+        ["Why Critical Thinking Matters More Than Memorization", "အလွတ်ကျက်ခြင်းထက် ဝေဖန်ပိုင်းခြားစဉ်းစားခြင်းက အဘယ်ကြောင့် ပိုအရေးကြီးသနည်း"],
+        ["The Benefits of Learning a Musical Instrument", "တူရိယာတစ်ခု သင်ယူတီးခတ်ခြင်း၏ အကျိုးကျေးဇူးများ"],
+        ["The Role of Parents in a Child's Education", "ကလေးတစ်ဦး၏ ပညာရေးတွင် မိဘများ၏ အခန်းကဏ္ဍ"],
+        ["Digital Literacy for Twenty-First Century Students", "၂၁ ရာစု ကျောင်းသားများအတွက် ဒစ်ဂျစ်တယ် နည်းပညာ တတ်ကျွမ်းမှု"],
+        ["The Value of School Excursions and Field Trips", "ကျောင်းလေ့လာရေးခရီးစဉ်များ၏ တန်ဖိုး"],
+        ["How to Choose the Right Career Path", "မှန်ကန်သော အသက်မွေးဝမ်းကျောင်း လမ်းကြောင်းကို မည်သို့ ရွေးချယ်မည်နည်း"],
+        ["The Importance of Punctuality for Students", "ကျောင်းသားများအတွက် အချိန်တိကျမှု၏ အရေးပါပုံ"],
+        ["Peer Pressure Among Teenagers", "ဆယ်ကျော်သက်များကြားမှ အပေါင်းအသင်း ဖိအား"],
+        ["The Benefits of Bilingual Education", "ဘာသာစကားနှစ်မျိုးဖြင့် သင်ကြားသော ပညာရေး၏ အကျိုးကျေးဇူးများ"],
+        ["Why Art and Creativity Belong in Every Classroom", "အနုပညာနှင့် တီထွင်ဖန်တီးမှုသည် စာသင်ခန်းတိုင်းတွင် အဘယ်ကြောင့် ရှိသင့်သနည်း"],
+        ["Preventing School Dropouts in Rural Areas", "ကျေးလက်ဒေသများတွင် ကျောင်းထွက်နှုန်း လျှော့ချခြင်း"],
+        ["My Favorite Subject and Why I Love It", "ကျွန်ုပ် အနှစ်သက်ဆုံး ဘာသာရပ်နှင့် နှစ်သက်ရခြင်း အကြောင်းရင်း"]
+      ],
+      "Technology & Social Media": [
+        ["The Advantages and Disadvantages of Social Media", "လူမှုကွန်ရက် မီဒီယာ၏ ကောင်းကျိုးနှင့် ဆိုးကျိုးများ"],
+        ["The Impact of Artificial Intelligence on Modern Life", "မျက်မှောက်ခေတ် ဘဝအပေါ် ဉာဏ်ရည်တု နည်းပညာ (AI) ၏ သက်ရောက်မှု"],
+        ["Smartphones: A Blessing or a Curse?", "စမတ်ဖုန်းများ - ကောင်းချီးမင်္ဂလာလား၊ ကျိန်စာလား"],
+        ["How to Prevent Cyberbullying Among Youth", "လူငယ်များကြား အွန်လိုင်းအနိုင်ကျင့်မှုကို မည်သို့ ကာကွယ်မည်နည်း"],
+        ["The Dangers of Fake News and Misinformation", "သတင်းအတုနှင့် သတင်းမှားများ၏ အန္တရာယ်များ"],
+        ["Screen Addiction and Its Effects on Health", "ဖုန်း/ကွန်ပျူတာ စွဲလမ်းခြင်းနှင့် ကျန်းမာရေးအပေါ် သက်ရောက်မှုများ"],
+        ["The Role of Technology in Modern Healthcare", "ခေတ်မီ ကျန်းမာရေးစောင့်ရှောက်မှုတွင် နည်းပညာ၏ အခန်းကဏ္ဍ"],
+        ["E-Commerce and the Future of Shopping", "အွန်လိုင်းကူးသန်းရောင်းဝယ်ရေးနှင့် ဈေးဝယ်ခြင်း၏ အနာဂတ်"],
+        ["Why Cybersecurity Awareness is Essential", "ဆိုက်ဘာလုံခြုံရေး အသိပညာသည် အဘယ်ကြောင့် မရှိမဖြစ်လိုအပ်သနည်း"],
+        ["The Rise of Remote Work and Digital Nomads", "အဝေးမှ အလုပ်လုပ်ခြင်းနှင့် ဒစ်ဂျစ်တယ် ဝန်ထမ်းများ တိုးပွားလာမှု"],
+        ["Video Games: Entertainment or Distraction?", "ဗီဒီယိုဂိမ်းများ - ဖျော်ဖြေရေးလား၊ အာရုံပျံ့လွင့်မှုလား"],
+        ["How Space Exploration Benefits Humanity", "အာကာသ စူးစမ်းလေ့လာခြင်းက လူသားမျိုးနွယ်ကို မည်သို့ အကျိုးပြုသနည်း"],
+        ["The Importance of Data Privacy in the Digital Age", "ဒစ်ဂျစ်တယ်ခေတ်တွင် ကိုယ်ရေးအချက်အလက် လုံခြုံမှု၏ အရေးပါပုံ"],
+        ["Bridging the Digital Divide in Developing Nations", "ဖွံ့ဖြိုးဆဲနိုင်ငံများတွင် ဒစ်ဂျစ်တယ် နည်းပညာ ကွာဟချက်ကို ပေါင်းကူးခြင်း"],
+        ["Robotics and Automation in Industry", "စက်မှုလုပ်ငန်းများမှ စက်ရုပ်နှင့် အလိုအလျောက်စနစ်များ"],
+        ["E-Books vs. Printed Books", "အီလက်ထရွန်းနစ် စာအုပ်များနှင့် ပုံနှိပ်စာအုပ်များ"],
+        ["How Technology Connects Distant Families", "နည်းပညာက ဝေးကွာနေသော မိသားစုများကို မည်သို့ ဆက်သွယ်ပေးသနည်း"],
+        ["The Future of Electric Vehicles", "လျှပ်စစ်မော်တော်ယာဉ်များ၏ အနာဂတ်"],
+        ["Social Media Influencers and Youth Culture", "လူမှုကွန်ရက် လွှမ်းမိုးသူများနှင့် လူငယ်ယဉ်ကျေးမှု"],
+        ["Online Banking and Cashless Societies", "အွန်လိုင်းဘဏ်လုပ်ငန်းနှင့် ငွေသားမဲ့ လူ့အဖွဲ့အစည်းများ"],
+        ["Can Robots Replace Human Teachers?", "စက်ရုပ်များက လူသားဆရာများနေရာတွင် အစားထိုးနိုင်ပါသလား"],
+        ["The Environmental Cost of Electronic Waste", "အီလက်ထရွန်းနစ် စွန့်ပစ်ပစ္စည်းများ၏ သဘာဝပတ်ဝန်းကျင် ထိခိုက်မှု"],
+        ["Using Technology Wisely for Self-Improvement", "မိမိကိုယ်ကို တိုးတက်စေရန် နည်းပညာကို ပညာရှိစွာ အသုံးချခြင်း"],
+        ["The Role of Satellites in Weather Forecasting", "မိုးလေဝသ ခန့်မှန်းရာတွင် ဂြိုဟ်တုများ၏ အခန်းကဏ္ဍ"],
+        ["Virtual Reality in Education and Training", "ပညာရေးနှင့် လေ့ကျင့်ရေးတွင် ပုံရိပ်ယောင်နည်းပညာ (VR)"],
+        ["Why Face-to-Face Communication Still Matters", "လူချင်းတွေ့ဆုံ စကားပြောဆိုခြင်းက အဘယ်ကြောင့် အရေးပါနေဆဲဖြစ်သနည်း"],
+        ["The Ethics of Artificial Intelligence", "ဉာဏ်ရည်တု နည်းပညာ၏ ကျင့်ဝတ်ပိုင်းဆိုင်ရာ ကိစ္စရပ်များ"],
+        ["Smart Cities of the Future", "အနာဂတ်၏ စမတ်မြို့တော်များ"],
+        ["How Podcasts and Educational Videos Aid Learning", "ပေါ့ဒ်ကတ်စ်နှင့် ပညာပေးဗီဒီယိုများက သင်ယူမှုကို မည်သို့ ကူညီသနည်း"],
+        ["Digital Detox: Taking a Break from Screens", "ဒစ်ဂျစ်တယ် အနားယူခြင်း - ဖန်သားပြင်များမှ ခေတ္တအနားယူခြင်း"]
+      ],
+      "Environment & Nature": [
+        ["How to Protect Our Environment", "ကျွန်ုပ်တို့၏ သဘာဝပတ်ဝန်းကျင်ကို မည်သို့ ထိန်းသိမ်းစောင့်ရှောက်မည်နည်း"],
+        ["Global Warming: Causes, Effects, and Solutions", "ကမ္ဘာကြီး ပူနွေးလာမှု - အကြောင်းရင်းများ၊ အကျိုးဆက်များနှင့် ဖြေရှင်းနည်းများ"],
+        ["The Menace of Plastic Pollution", "ပလတ်စတစ် ညစ်ညမ်းမှု၏ အန္တရာယ်"],
+        ["Why We Must Stop Deforestation", "သစ်တောပြုန်းတီးမှုကို အဘယ်ကြောင့် ရပ်တန့်ရမည်နည်း"],
+        ["The Importance of Planting Trees", "သစ်ပင်စိုက်ပျိုးခြင်း၏ အရေးပါပုံ"],
+        ["Renewable Energy for a Greener Future", "ပိုမိုစိမ်းလန်းသော အနာဂတ်အတွက် ပြန်လည်ပြည့်ဖြိုးမြဲ စွမ်းအင်"],
+        ["Water Conservation: Every Drop Counts", "ရေချွေတာ ထိန်းသိမ်းရေး - ရေတစ်စက်တိုင်း တန်ဖိုးရှိသည်"],
+        ["Protecting Endangered Wildlife Species", "မျိုးသုဉ်းလုနီးပါး တောရိုင်းတိရစ္ဆာန်များကို ကာကွယ်စောင့်ရှောက်ခြင်း"],
+        ["The Three Rs: Reduce, Reuse, Recycle", "လျှော့ချခြင်း၊ ပြန်သုံးခြင်း၊ ပြန်လည်ပြုပြင်အသုံးချခြင်း (3Rs)"],
+        ["Air Pollution in Big Cities", "မြို့ကြီးများမှ လေထုညစ်ညမ်းမှု"],
+        ["The Importance of Preserving Rivers and Oceans", "မြစ်ချောင်းများနှင့် သမုဒ္ဒရာများကို ထိန်းသိမ်းခြင်း၏ အရေးပါပုံ"],
+        ["Climate Change and Agriculture", "ရာသီဥတု ပြောင်းလဲမှုနှင့် စိုက်ပျိုးရေးလုပ်ငန်း"],
+        ["Eco-Friendly Habits for Everyday Life", "နေ့စဉ်ဘဝအတွက် သဘာဝပတ်ဝန်းကျင်နှင့် သဟဇာတဖြစ်သော အလေ့အကျင့်များ"],
+        ["The Role of Youth in Environmental Conservation", "သဘာဝပတ်ဝန်းကျင် ထိန်းသိမ်းရေးတွင် လူငယ်များ၏ အခန်းကဏ္ဍ"],
+        ["Why Mangrove Forests Are Vital for Coastlines", "ဒီရေတောများသည် ကမ်းရိုးတန်းများအတွက် အဘယ်ကြောင့် မရှိမဖြစ်အရေးကြီးသနည်း"],
+        ["Noise Pollution in Urban Areas", "မြို့ပြဒေသများမှ ဆူညံသံ ညစ်ညမ်းမှု"],
+        ["Sustainable Living in the Modern World", "မျက်မှောက်ခေတ်တွင် ရေရှည်တည်တံ့စွာ နေထိုင်ခြင်း"],
+        ["The Threat of Soil Erosion and Desertification", "မြေဆီလွှာ တိုက်စားခြင်းနှင့် သဲကန္တာရဖြစ်ထွန်းမှု အန္တရာယ်"],
+        ["Public Transportation vs. Private Cars", "အများပြည်သူသုံး သယ်ယူပို့ဆောင်ရေးနှင့် ကိုယ်ပိုင်ကားများ"],
+        ["How Schools Can Become Eco-Friendly", "ကျောင်းများကို သဘာဝပတ်ဝန်းကျင်နှင့် သဟဇာတဖြစ်အောင် မည်သို့ ဖန်တီးမည်နည်း"],
+        ["The Beauty and Importance of National Parks", "အမျိုးသားဥယျာဉ်များ၏ အလှအပနှင့် အရေးပါပုံ"],
+        ["Natural Disasters and Community Preparedness", "သဘာဝဘေးအန္တရာယ်များနှင့် ရပ်ရွာကြိုတင်ပြင်ဆင်မှု"],
+        ["Why Bees and Pollinators Are Essential for Food", "ပျားများနှင့် ဝတ်မှုန်ကူးသတ္တဝါများသည် အစားအစာအတွက် အဘယ်ကြောင့် အရေးကြီးသနည်း"],
+        ["Solar Power: Clean Energy from the Sun", "နေရောင်ခြည်စွမ်းအင် - နေမင်းထံမှ သန့်ရှင်းသော စွမ်းအင်"],
+        ["Reducing Food Waste at Home and Restaurants", "အိမ်နှင့် စားသောက်ဆိုင်များတွင် အစားအစာ အလေအလွင့် လျှော့ချခြင်း"],
+        ["The Impact of Fast Fashion on the Environment", "ဖက်ရှင်အမြန်ပြောင်းလဲမှုက သဘာဝပတ်ဝန်းကျင်အပေါ် သက်ရောက်မှု"],
+        ["Urban Gardens and Green Spaces", "မြို့ပြဥယျာဉ်များနှင့် စိမ်းလန်းမြေနေရာများ"],
+        ["Living in Harmony with Nature", "သဘာဝတရားနှင့် သဟဇာတဖြစ်စွာ နေထိုင်ခြင်း"],
+        ["The Dangers of Chemical Pesticides", "ဓာတုပိုးသတ်ဆေးများ၏ အန္တရာယ်များ"],
+        ["Our Duty to Future Generations", "အနာဂတ် မျိုးဆက်သစ်များအပေါ် ကျွန်ုပ်တို့၏ တာဝန်"]
+      ],
+      "Health & Sports": [
+        ["The Importance of Regular Physical Exercise", "ပုံမှန် ကိုယ်လက်လှုပ်ရှား အားကစားလုပ်ခြင်း၏ အရေးပါပုံ"],
+        ["Health is Wealth", "ကျန်းမာခြင်းသည် လာဘ်တစ်ပါး"],
+        ["The Benefits of a Balanced Diet", "အာဟာရမျှတသော အစားအသောက် စားသုံးခြင်း၏ အကျိုးကျေးဇူးများ"],
+        ["Mental Health Awareness Among Students", "ကျောင်းသားများကြား စိတ်ကျန်းမာရေး အသိပညာ"],
+        ["The Dangers of Junk Food and Sugary Drinks", "အသင့်စား အစားအစာနှင့် အချိုရည်များ၏ အန္တရာယ်များ"],
+        ["Why Adequate Sleep is Essential for Success", "အောင်မြင်မှုအတွက် လုံလောက်စွာ အိပ်စက်ခြင်းသည် အဘယ်ကြောင့် မရှိမဖြစ်လိုအပ်သနည်း"],
+        ["The Role of Sports in Building Character", "ကိုယ်ကျင့်တရား တည်ဆောက်ရာတွင် အားကစား၏ အခန်းကဏ္ဍ"],
+        ["How to Overcome a Sedentary Lifestyle", "အထိုင်များသော ဘဝနေထိုင်မှုပုံစံကို မည်သို့ ကျော်လွှားမည်နည်း"],
+        ["The Benefits of Morning Walks", "နံနက်ခင်း လမ်းလျှောက်ခြင်း၏ အကျိုးကျေးဇူးများ"],
+        ["Personal Hygiene and Disease Prevention", "တစ်ကိုယ်ရေ သန့်ရှင်းရေးနှင့် ရောဂါကြိုတင်ကာကွယ်ခြင်း"],
+        ["The Positive Effects of Meditation and Mindfulness", "တရားထိုင်ခြင်းနှင့် သတိပဋ္ဌာန်၏ ကောင်းကျိုးသက်ရောက်မှုများ"],
+        ["Why Smoking and Alcohol Harm Youth", "ဆေးလိပ်နှင့် အရက်သည် လူငယ်များကို အဘယ်ကြောင့် ထိခိုက်စေသနည်း"],
+        ["Team Sports vs. Individual Sports", "အသင်းလိုက် အားကစားနှင့် တစ်ဦးချင်း အားကစား"],
+        ["The Importance of Drinking Enough Water", "ရေလုံလောက်စွာ သောက်သုံးခြင်း၏ အရေးပါပုံ"],
+        ["First Aid Knowledge for Everyone", "လူတိုင်းအတွက် ရှေးဦးသူနာပြု ဗဟုသုတ"],
+        ["How Music Therapy Reduces Stress", "ဂီတကုထုံးက စိတ်ဖိစီးမှုကို မည်သို့ လျှော့ချပေးသနည်း"],
+        ["Maintaining a Healthy Work-Life Balance", "ကျန်းမာသော အလုပ်နှင့် ကိုယ်ပိုင်ဘဝ မျှတမှုကို ထိန်းသိမ်းခြင်း"],
+        ["The Value of Sportsmanship in Competitions", "ပြိုင်ပွဲများတွင် အားကစားစိတ်ဓာတ်၏ တန်ဖိုး"],
+        ["Preventing Childhood Obesity", "ကလေးဘဝ အဝလွန်ရောဂါကို ကြိုတင်ကာကွယ်ခြင်း"],
+        ["The Benefits of Swimming and Cycling", "ရေကူးခြင်းနှင့် စက်ဘီးစီးခြင်း၏ အကျိုးကျေးဇူးများ"],
+        ["Clean Drinking Water and Public Health", "သန့်ရှင်းသော သောက်သုံးရေနှင့် ပြည်သူ့ကျန်းမာရေး"],
+        ["How Laughter Improves Health", "ရယ်မောခြင်းက ကျန်းမာရေးကို မည်သို့ တိုးတက်စေသနည်း"],
+        ["The Role of Yoga in Modern Life", "မျက်မှောက်ခေတ် ဘဝတွင် ယောဂကျင့်စဉ်၏ အခန်းကဏ္ဍ"],
+        ["Healthy Eyesight in the Screen Era", "ဖန်သားပြင်ခေတ်တွင် မျက်စိကျန်းမာရေး ထိန်းသိမ်းခြင်း"],
+        ["The Importance of Vaccination", "ကာကွယ်ဆေးထိုးနှံခြင်း၏ အရေးပါပုံ"],
+        ["Outdoor Play vs. Indoor Screen Time for Kids", "ကလေးများအတွက် ပြင်ပကစားခြင်းနှင့် အိမ်တွင်းဖန်သားပြင်ကြည့်ခြင်း"],
+        ["Building Stamina and Mental Resilience", "သက်လုံကောင်းမွန်မှုနှင့် စိတ်ပိုင်းဆိုင်ရာ ကြံ့ကြံ့ခံနိုင်စွမ်း တည်ဆောက်ခြင်း"],
+        ["The Benefits of Home-Cooked Meals", "အိမ်ချက် အစားအစာများ၏ အကျိုးကျေးဇူးများ"],
+        ["How Hobbies Contribute to Happiness", "ဝါသနာများက ပျော်ရွှင်မှုကို မည်သို့ ပံ့ပိုးပေးသနည်း"],
+        ["My Favorite Sport and Its Benefits", "ကျွန်ုပ် အနှစ်သက်ဆုံး အားကစားနှင့် ၎င်း၏ အကျိုးကျေးဇူးများ"]
+      ],
+      "Social Values & Character": [
+        ["Honesty is the Best Policy", "ရိုးသားခြင်းသည် အကောင်းဆုံး မူဝါဒဖြစ်သည်"],
+        ["The Importance of Kindness and Compassion", "ကြင်နာမှုနှင့် ကရုဏာတရား၏ အရေးပါပုံ"],
+        ["Respecting Elders in Our Society", "ကျွန်ုပ်တို့ လူ့အဖွဲ့အစည်းတွင် သက်ကြီးရွယ်အိုများကို ရိုသေလေးစားခြင်း"],
+        ["The Power of Gratitude in Daily Life", "နေ့စဉ်ဘဝတွင် ကျေးဇူးသိတတ်မှု၏ စွမ်းအား"],
+        ["True Friendship and Loyalty", "စစ်မှန်သော မိတ်ဆွေစစ်နှင့် သစ္စာရှိမှု"],
+        ["Why Patience is a Vital Virtue", "သည်းခံခြင်းသည် အဘယ်ကြောင့် မရှိမဖြစ် လိုအပ်သော ပါရမီဖြစ်သနည်း"],
+        ["The Role of Volunteerism in Community Development", "ရပ်ရွာဖွံ့ဖြိုးရေးတွင် စေတနာ့ဝန်ထမ်းလုပ်ငန်း၏ အခန်းကဏ္ဍ"],
+        ["Perseverance: Never Giving Up on Your Dreams", "ဇွဲလုံ့လ - သင့်အိပ်မက်များကို ဘယ်တော့မှ လက်မလျှော့ခြင်း"],
+        ["The Value of Good Manners and Politeness", "ယဉ်ကျေးသိမ်မွေ့မှုနှင့် အမူအကျင့်ကောင်းများ၏ တန်ဖိုး"],
+        ["Helping the Poor and Needy", "ဆင်းရဲနွမ်းပါးသူနှင့် အကူအညီလိုအပ်သူများကို ကူညီခြင်း"],
+        ["Self-Confidence vs. Arrogance", "မိမိကိုယ်ကို ယုံကြည်မှုနှင့် မာန်မာနထောင်လွှားမှု"],
+        ["The Importance of Forgiveness", "ခွင့်လွှတ်ခြင်း၏ အရေးပါပုံ"],
+        ["Unity is Strength", "စည်းလုံးခြင်းသည် အင်အား"],
+        ["How Positive Thinking Transforms Lives", "အပြုသဘောဆောင်သော အတွေးအခေါ်က ဘဝများကို မည်သို့ ပြောင်းလဲစေသနည်း"],
+        ["The Duty of a Good Citizen", "နိုင်ငံသားကောင်းတစ်ဦး၏ တာဝန်ဝတ္တရား"],
+        ["Overcoming Fear of Failure", "ကျရှုံးမည်ကို ကြောက်ရွံ့စိတ်အား ကျော်လွှားခြင်း"],
+        ["The Value of Hard Work Over Luck", "ကံတရားထက် ကြိုးစားအားထုတ်မှု၏ တန်ဖိုး"],
+        ["Empathy: Understanding Others' Feelings", "ကိုယ်ချင်းစာတရား - အခြားသူများ၏ ခံစားချက်ကို နားလည်ပေးခြင်း"],
+        ["Why Humility Makes a Great Leader", "နှိမ့်ချတတ်မှုက အဘယ်ကြောင့် ခေါင်းဆောင်ကောင်း ဖြစ်စေသနည်း"],
+        ["The Importance of Keeping Promises", "ကတိတည်ခြင်း၏ အရေးပါပုံ"],
+        ["Anger Management for Peaceful Living", "ငြိမ်းချမ်းစွာ နေထိုင်နိုင်ရန် ဒေါသထိန်းချုပ်ခြင်း"],
+        ["Charity Begins at Home", "ပရဟိတစိတ်သည် အိမ်မှ စတင်သည်"],
+        ["The Value of Simple Living and High Thinking", "ရိုးရှင်းစွာ နေထိုင်ခြင်းနှင့် မြင့်မြတ်စွာ တွေးခေါ်ခြင်း၏ တန်ဖိုး"],
+        ["Gender Equality in Education and Work", "ပညာရေးနှင့် လုပ်ငန်းခွင်တွင် ကျား/မ တန်းတူညီမျှမှု"],
+        ["Tolerance in a Diverse Society", "မတူကွဲပြားသော လူ့အဖွဲ့အစည်းတွင် သည်းခံနားလည်မှု"],
+        ["The Influence of Good Books and Good Company", "စာအုပ်ကောင်းနှင့် မိတ်ဆွေကောင်းတို့၏ လွှမ်းမိုးမှု"],
+        ["Why Actions Speak Louder Than Words", "စကားလုံးများထက် လက်တွေ့လုပ်ဆောင်ချက်က အဘယ်ကြောင့် ပိုထိရောက်သနည်း"],
+        ["Responsibility and Accountability", "တာဝန်ယူမှုနှင့် တာဝန်ခံမှု"],
+        ["The Joy of Sharing with Others", "အခြားသူများနှင့် မျှဝေခံစားခြင်း၏ ပျော်ရွှင်မှု"],
+        ["A Person I Admire Most", "ကျွန်ုပ် အလေးစားဆုံး ပုဂ္ဂိုလ်တစ်ဦး"]
+      ],
+      "Culture, Travel & Myanmar": [
+        ["The Cultural Heritage of Bagan", "ပုဂံ၏ ယဉ်ကျေးမှု အမွေအနှစ်"],
+        ["Myanmar Traditional Thingyan Water Festival", "မြန်မာ့ရိုးရာ သင်္ကြန် ရေသဘင်ပွဲတော်"],
+        ["The Benefits of Traveling and Exploring New Places", "ခရီးသွားလာခြင်းနှင့် နေရာသစ်များ စူးစမ်းခြင်း၏ အကျိုးကျေးဇူးများ"],
+        ["Preserving Traditional Arts and Crafts", "ရိုးရာ လက်မှုအနုပညာများကို ထိန်းသိမ်းစောင့်ရှောက်ခြင်း"],
+        ["Inle Lake: A Unique Cultural and Natural Treasure", "အင်းလေးကန် - ထူးခြားသော ယဉ်ကျေးမှုနှင့် သဘာဝရတနာ"],
+        ["The Warm Hospitality of Myanmar People", "မြန်မာလူမျိုးတို့၏ နွေးထွေးပျူငှာသော ဧည့်ဝတ်ကျေပွန်မှု"],
+        ["Sustainable Tourism and Protecting Heritage Sites", "ရေရှည်တည်တံ့သော ခရီးသွားလုပ်ငန်းနှင့် အမွေအနှစ်နေရာများ ထိန်းသိမ်းခြင်း"],
+        ["The Thadingyut Festival of Lights", "သီတင်းကျွတ် မီးထွန်းပွဲတော်"],
+        ["Why Learning History is Important for Youth", "သမိုင်းကို သင်ယူလေ့လာခြင်းသည် လူငယ်များအတွက် အဘယ်ကြောင့် အရေးကြီးသနည်း"],
+        ["Traditional Food and Culinary Culture", "ရိုးရာ အစားအစာနှင့် ချက်ပြုတ်မှု ယဉ်ကျေးမှု"],
+        ["City Life vs. Country Life", "မြို့ပြဘဝနှင့် ကျေးလက်ဘဝ"],
+        ["The Role of Museums in Preserving History", "သမိုင်းကို ထိန်းသိမ်းရာတွင် ပြတိုက်များ၏ အခန်းကဏ္ဍ"],
+        ["Pyin Oo Lwin: The Hill Station of Flowers", "ပြင်ဦးလွင် - ပန်းမြို့တော်"],
+        ["Cultural Exchange Through International Travel", "နိုင်ငံတကာ ခရီးသွားလာမှုမှတစ်ဆင့် ယဉ်ကျေးမှု ဖလှယ်ခြင်း"],
+        ["Traditional Clothing and National Identity", "ရိုးရာဝတ်စားဆင်ယင်မှုနှင့် အမျိုးသားရေး လက္ခဏာ"],
+        ["The Importance of Folk Tales and Proverbs", "ရိုးရာပုံပြင်များနှင့် စကားပုံများ၏ အရေးပါပုံ"],
+        ["Kyaiktiyo Pagoda: A Marvel of Faith and Nature", "ကျိုက်ထီးရိုးစေတီတော် - ယုံကြည်မှုနှင့် သဘာဝ၏ အံ့ဖွယ်ရာ"],
+        ["How Tourism Boosts Local Economies", "ခရီးသွားလုပ်ငန်းက ဒေသတွင်း စီးပွားရေးကို မည်သို့ မြှင့်တင်ပေးသနည်း"],
+        ["Respecting Local Customs When Traveling", "ခရီးသွားလာသည့်အခါ ဒေသခံ ဓလေ့ထုံးတမ်းများကို လေးစားလိုက်နာခြင်း"],
+        ["The Ayeyarwady River: Lifeline of Myanmar", "ဧရာဝတီမြစ် - မြန်မာနိုင်ငံ၏ အသက်သွေးကြော"],
+        ["Festivals That Bring Communities Together", "ရပ်ရွာလူထုကို စည်းလုံးစေသော ပွဲတော်များ"],
+        ["The Beauty of Rural Landscapes in Myanmar", "မြန်မာနိုင်ငံ ကျေးလက်ရှုခင်းများ၏ အလှအပ"],
+        ["Why Preserving Mother Tongue Languages Matters", "မိခင်ဘာသာစကားများကို ထိန်းသိမ်းခြင်းသည် အဘယ်ကြောင့် အရေးကြီးသနည်း"],
+        ["Ngapali Beach: A Coastal Paradise", "ငပလီကမ်းခြေ - ကမ်းရိုးတန်း အပန်းဖြေနိဗ္ဗာန်ဘုံ"],
+        ["The Value of Traditional Music and Dance", "ရိုးရာ ဂီတနှင့် အကပညာ၏ တန်ဖိုး"],
+        ["Solo Travel vs. Family Vacations", "တစ်ကိုယ်တော် ခရီးသွားခြင်းနှင့် မိသားစု အပန်းဖြေခရီး"],
+        ["Shwedagon Pagoda: The Golden Landmark", "ရွှေတိဂုံစေတီတော် - ရွှေရောင်တောက်ပသော အထင်ကရနေရာ"],
+        ["How Photography Preserves Memories", "ဓာတ်ပုံပညာက အမှတ်တရများကို မည်သို့ ထိန်းသိမ်းပေးသနည်း"],
+        ["A Memorable Journey I Will Never Forget", "ကျွန်ုပ် ဘယ်တော့မှ မမေ့နိုင်မည့် အမှတ်တရ ခရီးစဉ်တစ်ခု"],
+        ["My Hometown and Its Special Charm", "ကျွန်ုပ်၏ ဇာတိမြို့နှင့် ၎င်း၏ ထူးခြားသော ဆွဲဆောင်မှု"]
+      ],
+      "Economy, Work & Future": [
+        ["The Importance of Financial Literacy for Youth", "လူငယ်များအတွက် ငွေကြေးစီမံခန့်ခွဲမှု အသိပညာ၏ အရေးပါပုံ"],
+        ["Why Saving Money Early is a Smart Habit", "ငယ်ရွယ်စဉ်ကတည်းက ငွေစုဆောင်းခြင်းသည် အဘယ်ကြောင့် ပညာရှိသော အလေ့အကျင့်ဖြစ်သနည်း"],
+        ["Entrepreneurship and Job Creation", "စွန့်ဦးတီထွင် စီးပွားရေးနှင့် အလုပ်အကိုင် ဖန်တီးမှု"],
+        ["The Qualities of an Effective Leader", "ထိရောက်သော ခေါင်းဆောင်ကောင်းတစ်ဦး၏ အရည်အချင်းများ"],
+        ["Teamwork in the Modern Workplace", "မျက်မှောက်ခေတ် လုပ်ငန်းခွင်မှ အသင်းအဖွဲ့လိုက် ပူးပေါင်းဆောင်ရွက်မှု"],
+        ["Small Businesses as the Backbone of Economy", "စီးပွားရေး၏ ကျောရိုးဖြစ်သော အသေးစား စီးပွားရေးလုပ်ငန်းများ"],
+        ["The Role of Agriculture in Economic Growth", "စီးပွားရေး ဖွံ့ဖြိုးတိုးတက်မှုတွင် စိုက်ပျိုးရေးကဏ္ဍ၏ အခန်းကဏ္ဍ"],
+        ["Communication Skills for Career Success", "အသက်မွေးဝမ်းကျောင်း အောင်မြင်မှုအတွက် ဆက်သွယ်ပြောဆိုရေး စွမ်းရည်"],
+        ["Part-Time Jobs for University Students", "တက္ကသိုလ်ကျောင်းသားများအတွက် အချိန်ပိုင်း အလုပ်အကိုင်များ"],
+        ["The Importance of Ethical Business Practices", "ကျင့်ဝတ်နှင့် ညီညွတ်သော စီးပွားရေးလုပ်ထုံးလုပ်နည်းများ၏ အရေးပါပုံ"],
+        ["How Transportation Infrastructure Drives Trade", "သယ်ယူပို့ဆောင်ရေး အခြေခံအဆောက်အအုံက ကုန်သွယ်မှုကို မည်သို့ မြှင့်တင်သနည်း"],
+        ["Adaptability in a Rapidly Changing Job Market", "လျင်မြန်စွာ ပြောင်းလဲနေသော အလုပ်အကိုင်ဈေးကွက်တွင် လိုက်လျောညီထွေ နေထိုင်နိုင်စွမ်း"],
+        ["The Value of Customer Service Excellence", "အကောင်းဆုံး ဖောက်သည်ဝန်ဆောင်မှု၏ တန်ဖိုး"],
+        ["Poverty Reduction Through Education and Skills", "ပညာရေးနှင့် ကျွမ်းကျင်မှုများမှတစ်ဆင့် ဆင်းရဲနွမ်းပါးမှု လျှော့ချခြင်း"],
+        ["Money Cannot Buy Happiness", "ငွေကြေးသည် ပျော်ရွှင်မှုကို မဝယ်နိုင်ပါ"],
+        ["The Future of Green Jobs", "သဘာဝပတ်ဝန်းကျင် ထိန်းသိမ်းရေးဆိုင်ရာ အလုပ်အကိုင်များ၏ အနာဂတ်"],
+        ["Why Innovation Matters in Business", "စီးပွားရေးလုပ်ငန်းတွင် တီထွင်ဆန်းသစ်မှုသည် အဘယ်ကြောင့် အရေးပါသနည်း"],
+        ["Balancing Ambition with Contentment", "ရည်မှန်းချက်ကြီးမားမှုနှင့် ရောင့်ရဲတင်းတိမ်မှုကို မျှတအောင် ထိန်းညှိခြင်း"],
+        ["The Importance of Internships Before Graduation", "ဘွဲ့မရမီ အလုပ်သင်ဆင်းခြင်း၏ အရေးပါပုံ"],
+        ["My Ambition in Life", "ကျွန်ုပ်၏ ဘဝရည်မှန်းချက်"]
+      ],
+      "Science & Everyday Life": [
+        ["Science in the Service of Humanity", "လူသားအကျိုးပြု သိပ္ပံပညာ"],
+        ["The Importance of Clean Water and Sanitation", "သန့်ရှင်းသော ရေနှင့် ပတ်ဝန်းကျင် သန့်ရှင်းရေး၏ အရေးပါပုံ"],
+        ["Electricity: The Lifeblood of Modern Civilization", "လျှပ်စစ်ဓာတ်အား - ခေတ်မီယဉ်ကျေးမှု၏ အသက်သွေးကြော"],
+        ["Road Safety and Preventing Traffic Accidents", "ယာဉ်အန္တရာယ် ကင်းရှင်းရေးနှင့် ယာဉ်မတော်တဆမှုများ ကာကွယ်ခြင်း"],
+        ["The Role of Public Libraries in Communities", "ရပ်ရွာလူထုအတွင်း အများပြည်သူသုံး စာကြည့်တိုက်များ၏ အခန်းကဏ္ဍ"],
+        ["Why Newspapers and Journalism Still Matter", "သတင်းစာများနှင့် သတင်းစာပညာသည် အဘယ်ကြောင့် အရေးပါနေဆဲဖြစ်သနည်း"],
+        ["The Joy of Gardening at Home", "အိမ်တွင် ဥယျာဉ်စိုက်ပျိုးခြင်း၏ ပျော်ရွှင်မှု"],
+        ["Pets as Companions for Humans", "လူသားတို့၏ အဖော်မွန် အိမ်မွေးတိရစ္ဆာန်များ"],
+        ["The Value of Good Neighbors", "အိမ်နီးချင်းကောင်းများ၏ တန်ဖိုး"],
+        ["How Books Inspire Imagination", "စာအုပ်များက စိတ်ကူးဉာဏ်ကို မည်သို့ လှုံ့ဆော်ပေးသနည်း"],
+        ["The Importance of Family Meals", "မိသားစု စုံညီထမင်းဝိုင်း၏ အရေးပါပုံ"],
+        ["Why Learning to Cook is a Useful Life Skill", "ချက်ပြုတ်တတ်ခြင်းသည် အဘယ်ကြောင့် အသုံးဝင်သော ဘဝကျွမ်းကျင်မှုဖြစ်သနည်း"],
+        ["The Role of Music in Human Culture", "လူသားယဉ်ကျေးမှုတွင် ဂီတ၏ အခန်းကဏ္ဍ"],
+        ["Public Parks and Community Health", "အများပြည်သူသုံး ပန်းခြံများနှင့် ရပ်ရွာကျန်းမာရေး"],
+        ["The Invention That Changed the World Most", "ကမ္ဘာကြီးကို အပြောင်းလဲဆုံး ဖြစ်စေခဲ့သော တီထွင်မှု"],
+        ["Why Curiosity Drives Scientific Discovery", "စူးစမ်းလိုစိတ်က သိပ္ပံပညာ ရှာဖွေတွေ့ရှိမှုကို မည်သို့ မောင်းနှင်သနည်း"],
+        ["The Importance of Disaster Preparedness", "သဘာဝဘေးအန္တရာယ် ကြိုတင်ပြင်ဆင်မှု၏ အရေးပါပုံ"],
+        ["Life Without Electricity for a Day", "လျှပ်စစ်မီး မရှိသော တစ်နေ့တာ ဘဝ"],
+        ["The Value of Silence in a Noisy World", "ဆူညံသော ကမ္ဘာကြီးထဲမှ တိတ်ဆိတ်ငြိမ်သက်မှု၏ တန်ဖိုး"],
+        ["What Makes a House a Happy Home", "အိမ်တစ်လုံးကို ပျော်ရွှင်ဖွယ် မိသားစုအိမ်ဂေဟာ ဖြစ်စေသော အရာ"]
+      ],
+      "Informal Letters (Model Topics)": [
+        ["Letter Inviting a Friend to Spend Summer Vacation", "နွေရာသီ ကျောင်းပိတ်ရက် အလည်လာရန် သူငယ်ချင်းထံ ဖိတ်ခေါ်စာ"],
+        ["Letter Giving Advice on Preparing for Final Exams", "နောက်ဆုံးစာမေးပွဲ ပြင်ဆင်နည်း အကြံပေးစာ"],
+        ["Letter Thanking a Relative for a Birthday Gift", "မွေးနေ့လက်ဆောင်အတွက် ဆွေမျိုးထံ ကျေးဇူးတင်စာ"],
+        ["Letter Sharing Experience of a School Excursion", "ကျောင်းလေ့လာရေးခရီး အတွေ့အကြုံ ပြန်လည်ပြောပြစာ"],
+        ["Letter Congratulating a Friend on Winning a Scholarship", "ပညာသင်ဆု ရရှိသော သူငယ်ချင်းထံ ဂုဏ်ပြုစာ"],
+        ["Letter Encouraging a Friend Who Failed an Exam", "စာမေးပွဲ ကျရှုံးသွားသော သူငယ်ချင်းကို အားပေးစာ"],
+        ["Letter Advising a Younger Brother on Time Management", "ညီငယ်ထံ အချိန်စီမံခန့်ခွဲမှု အကြံပေးစာ"],
+        ["Letter Describing the Thingyan Festival to a Foreign Pen-Pal", "နိုင်ငံခြား မိတ်ဆွေထံ သင်္ကြန်ပွဲတော်အကြောင်း မိတ်ဆက်စာ"],
+        ["Letter Apologizing to a Friend for Missing a Party", "ပါတီပွဲ မတက်ရောက်နိုင်ခဲ့သည့်အတွက် တောင်းပန်စာ"],
+        ["Letter Telling Parents About Hostel and University Life", "မိဘများထံ အဆောင်နှင့် တက္ကသိုလ်ဘဝအကြောင်း ပြောပြစာ"],
+        ["Letter Recommending a Good Book to a Friend", "သူငယ်ချင်းထံ စာအုပ်ကောင်းတစ်အုပ် ညွှန်းဆိုစာ"],
+        ["Letter Inviting a Cousin to Your Sister's Wedding", "အစ်မ မင်္ဂလာဆောင်သို့ ဝမ်းကွဲမောင်နှမထံ ဖိတ်ကြားစာ"],
+        ["Letter Advising a Friend to Reduce Smartphone Usage", "စမတ်ဖုန်း အသုံးလျှော့ရန် သူငယ်ချင်းထံ အကြံပေးစာ"],
+        ["Letter Sharing Plans After High School Graduation", "အထက်တန်းအောင်ပြီးနောက် အနာဂတ်အစီအစဉ်များ ပြောပြစာ"],
+        ["Letter Thanking a Friend for Helping During Illness", "နေမကောင်းစဉ် ကူညီစောင့်ရှောက်ပေးခဲ့သော သူငယ်ချင်းထံ ကျေးဇူးတင်စာ"]
+      ],
+      "Formal Letters (Model Topics)": [
+        ["Letter Requesting Extended School Library Hours", "ကျောင်းစာကြည့်တိုက် ဖွင့်ချိန် တိုးမြှင့်ပေးရန် ကျောင်းအုပ်ကြီးထံ တင်ပြစာ"],
+        ["Letter of Complaint Regarding Irregular Garbage Collection", "ရပ်ကွက်အတွင်း အမှိုက်သိမ်းစနစ် နှောင့်နှေးမှု တိုင်ကြားစာ"],
+        ["Letter Applying for Permission to Start an English Club", "အင်္ဂလိပ်စာ ကလပ် ဖွဲ့စည်းခွင့် တောင်းခံစာ"],
+        ["Letter Requesting Repair of Broken Streetlights", "ပျက်စီးနေသော လမ်းမီးတိုင်များ ပြုပြင်ပေးရန် တင်ပြစာ"],
+        ["Letter Applying for a Part-Time Library Assistant Job", "အချိန်ပိုင်း စာကြည့်တိုက် အကူအလုပ် လျှောက်လွှာ"],
+        ["Letter to the Editor About Plastic Pollution in Rivers", "မြစ်ချောင်းများအတွင်း ပလတ်စတစ်ညစ်ညမ်းမှုအကြောင်း အယ်ဒီတာထံ ပေးစာ"],
+        ["Letter Requesting a Character Certificate from the Principal", "ကျောင်းအုပ်ကြီးထံမှ အကျင့်စာရိတ္တ ထောက်ခံစာ တောင်းခံစာ"],
+        ["Letter Complaining About Noise Pollution Near a School", "ကျောင်းအနီး ဆူညံသံ ညစ်ညမ်းမှုအား အရေးယူပေးရန် တိုင်ကြားစာ"],
+        ["Letter Requesting Clean Drinking Water Facilities at School", "ကျောင်းတွင် သန့်ရှင်းသော သောက်သုံးရေစက်များ တပ်ဆင်ပေးရန် တင်ပြစာ"],
+        ["Letter Applying for a Merit Scholarship", "ထူးချွန်ပညာသင်ဆု လျှောက်ထားလွှာ"],
+        ["Letter Inviting a Guest Speaker to a School Seminar", "ကျောင်းဟောပြောပွဲသို့ ဧည့်သည်ဟောပြောသူ ဖိတ်ကြားစာ"],
+        ["Letter Requesting a Zebra Crossing in Front of the School", "ကျောင်းရှေ့တွင် လူကူးမျဉ်းကြား ရေးဆွဲပေးရန် တင်ပြစာ"],
+        ["Letter Reporting a Lost Student ID Card", "ကျောင်းသားကတ် ပျောက်ဆုံးကြောင်း အကြောင်းကြားစာ"],
+        ["Letter Requesting Leave of Absence Due to Medical Reasons", "ကျန်းမာရေးကြောင့် ခွင့်တိုင်ကြားစာ"],
+        ["Letter Thanking a Sponsor for Donating Science Equipment", "သိပ္ပံဓာတ်ခွဲခန်းသုံး ပစ္စည်းများ လှူဒါန်းသည့်အတွက် ကျေးဇူးတင်လွှာ"]
+      ]
+    };
+
+    /**
+     * Domain-specific rich paragraph generator so ALL 300 topics open a complete,
+     * well-structured, exam-ready 4-paragraph model essay/letter with Burmese notes.
+     */
+    const CATEGORY_PROFILES = {
+      "Education & Students": {
+        hook: "In the modern era, education plays a pivotal role in shaping both individual character and national progress.",
+        p1Focus: "enhances academic performance, sharpens critical thinking skills, and cultivates self-discipline among learners",
+        p1Example: "For instance, students who practice consistent study habits and utilize school resources effectively are far more likely to achieve their long-term goals.",
+        p2Focus: "fosters lifelong learning, broadens students' horizons, and prepares young people to overcome real-world challenges with confidence",
+        p2Balance: "However, without proper time management and guidance, students may easily succumb to distractions or procrastination.",
+        conclusion: "By prioritizing diligence, curiosity, and holistic development, students can unlock their full potential and build a brighter future.",
+        vocab: ["academic performance", "critical thinking", "self-discipline", "broaden one's horizons", "lifelong learning"],
+        mmSummary: "ပညာရေးနှင့် ကျောင်းသားဘဝတွင် ဤခေါင်းစဉ်သည် ဝေဖန်ပိုင်းခြား စဉ်းစားနိုင်စွမ်း (Critical Thinking)၊ စည်းကမ်းလိုက်နာမှု (Self-discipline) နှင့် အချိန်စီမံခန့်ခွဲမှု (Time Management) တို့ကို မည်သို့ မြှင့်တင်ပေးကြောင်း နိဒါန်း၊ အကျိုးကျေးဇူး ၂ ချက်နှင့် နိဂုံး စာပိုဒ် ၄ ပိုဒ်ဖြင့် စနစ်တကျ ဖွဲ့စည်းထားပါသည်။"
+      },
+      "Technology & Social Media": {
+        hook: "In the digital era, rapid technological advancement has revolutionized the way people communicate, learn, and work.",
+        p1Focus: "facilitates instantaneous global connectivity, streamlines daily tasks, and provides abundant educational resources at our fingertips",
+        p1Example: "For instance, learners can access interactive online courses, digital libraries, and scientific breakthroughs within seconds.",
+        p2Focus: "presents notable challenges such as screen addiction, misinformation, and privacy concerns if used without moderation",
+        p2Balance: "On the other hand, excessive dependence on electronic gadgets can lead to social isolation and sleep deprivation.",
+        conclusion: "Technology is a double-edged sword; therefore, utilizing digital tools wisely and ethically is essential for sustainable human progress.",
+        vocab: ["digital era", "instantaneous", "misinformation", "screen addiction", "double-edged sword"],
+        mmSummary: "နည်းပညာနှင့် လူမှုကွန်ရက်ဆိုင်ရာ စာစီစာကုံးဖြစ်၍ ဆက်သွယ်ရေးနှင့် သင်ယူမှု လွယ်ကူမြန်ဆန်စေသော ကောင်းကျိုးများ (Body 1) နှင့် သတင်းမှား၊ ဖုန်းစွဲလမ်းမှု စသည့် ဆိုးကျိုးများ (Body 2) ကို မျှတစွာ ချိန်ညှိရေးသားထားပါသည်။"
+      },
+      "Environment & Nature": {
+        hook: "Today, environmental degradation and climate change pose urgent threats to every ecosystem and living being on Earth.",
+        p1Focus: "protects biodiversity, mitigates global warming, and preserves clean air and freshwater for future generations",
+        p1Example: "For instance, adopting eco-friendly habits such as reducing single-use plastics, planting trees, and conserving electricity yields measurable improvements.",
+        p2Focus: "requires collective responsibility from governments, communities, and schools to raise public awareness and enforce sustainable policies",
+        p2Balance: "Conversely, continued deforestation and reliance on fossil fuels will exacerbate natural disasters and habitat destruction.",
+        conclusion: "Protecting our planet is a shared civic duty; by living in harmony with nature today, we ensure a cleaner and greener tomorrow.",
+        vocab: ["climate change", "biodiversity", "eco-friendly", "deforestation", "sustainable"],
+        mmSummary: "သဘာဝပတ်ဝန်းကျင် ထိန်းသိမ်းရေးဆိုင်ရာ ခေါင်းစဉ်ဖြစ်၍ ဇီဝမျိုးစုံမျိုးကွဲ ကာကွယ်ခြင်း၊ ပြန်လည်ပြည့်ဖြိုးမြဲ စွမ်းအင်နှင့် 3Rs (Reduce, Reuse, Recycle) နည်းလမ်းများကို အဓိကထား ရှင်းပြထားပါသည်။"
+      },
+      "Health & Sports": {
+        hook: "It is widely acknowledged that good health is the greatest treasure a person can possess throughout life.",
+        p1Focus: "strengthens the immune system, boosts cardiovascular endurance, and prevents chronic diseases",
+        p1Example: "For instance, combining regular physical exercise with a balanced diet and adequate sleep fills the body with energy and vitality.",
+        p2Focus: "promotes mental well-being, alleviates daily stress, and builds resilience, teamwork, and sportsmanship",
+        p2Balance: "In contrast, a sedentary lifestyle and frequent consumption of junk food can severely deteriorate both physical and mental health.",
+        conclusion: "Investing in healthy daily habits is the wisest preventive measure for achieving longevity and a fulfilling life.",
+        vocab: ["balanced diet", "immune system", "mental well-being", "sedentary lifestyle", "resilience"],
+        mmSummary: "ကျန်းမာရေးနှင့် အားကစားကဏ္ဍ ခေါင်းစဉ်ဖြစ်၍ ကိုယ်ခန္ဓာ ကြံ့ခိုင်မှု (Physical Fitness) သာမက စိတ်ပိုင်းဆိုင်ရာ ကျန်းမာပျော်ရွှင်မှု (Mental Well-being) နှင့် အားကစားစိတ်ဓာတ်တို့၏ အရေးပါပုံကို ဖော်ပြထားပါသည်။"
+      },
+      "Social Values & Character": {
+        hook: "Strong moral values and noble character traits form the true foundation of a peaceful and prosperous society.",
+        p1Focus: "fosters mutual trust, strengthens social cohesion, and inspires individuals to act with integrity and compassion",
+        p1Example: "For instance, simple daily acts of kindness, honesty, and respect for elders create a supportive community atmosphere.",
+        p2Focus: "empowers individuals to overcome adversity with patience and perseverance while serving as positive role models for youth",
+        p2Balance: "Conversely, selfishness and intolerance weaken community bonds and lead to unnecessary social conflicts.",
+        conclusion: "Cultivating timeless virtues in our daily actions not only elevates personal dignity but also enriches humanity as a whole.",
+        vocab: ["integrity", "compassion", "social cohesion", "perseverance", "role model"],
+        mmSummary: "ကိုယ်ကျင့်တရားနှင့် လူမှုတန်ဖိုးဆိုင်ရာ ခေါင်းစဉ်ဖြစ်၍ ရိုးသားမှု၊ ကရုဏာတရား၊ သည်းခံမှုနှင့် စည်းလုံးညီညွတ်မှုတို့က လူ့အဖွဲ့အစည်းကို မည်သို့ အကျိုးပြုကြောင်း သာဓကများဖြင့် ရေးသားထားပါသည်။"
+      },
+      "Culture, Travel & Myanmar": {
+        hook: "Cultural heritage and travel experiences connect us with our roots while opening our minds to the wider world.",
+        p1Focus: "preserves cherished traditions, promotes national identity, and showcases warm hospitality to visitors",
+        p1Example: "For instance, historic landmarks, traditional festivals, and local handicrafts reflect centuries of artistic wisdom and devotion.",
+        p2Focus: "broadens travelers' horizons, encourages mutual respect among diverse cultures, and stimulates sustainable local economies",
+        p2Balance: "However, modernization and mass tourism must be managed carefully so that sacred sites and ecosystems remain unharmed.",
+        conclusion: "By honoring our cultural legacy while embracing respectful exploration, we keep history alive for future generations.",
+        vocab: ["cultural heritage", "hospitality", "broaden one's horizons", "sustainable tourism", "preserve"],
+        mmSummary: "မြန်မာ့ယဉ်ကျေးမှု၊ ပွဲတော်များနှင့် ခရီးသွားလာခြင်းဆိုင်ရာ ခေါင်းစဉ်ဖြစ်၍ ရိုးရာအမွေအနှစ် ထိန်းသိမ်းခြင်းနှင့် ဒေသခံတို့၏ နွေးထွေးပျူငှာမှုကို ပေါ်လွင်အောင် ရေးသားထားပါသည်။"
+      },
+      "Economy, Work & Future": {
+        hook: "In a rapidly evolving global economy, practical skills, ethical leadership, and financial wisdom determine long-term success.",
+        p1Focus: "enhances productivity, fosters entrepreneurship, and creates meaningful opportunities for sustainable prosperity",
+        p1Example: "For instance, young people who acquire financial literacy, adaptability, and strong communication skills stand out in competitive careers.",
+        p2Focus: "requires teamwork, accountability, and continuous innovation to solve modern economic challenges",
+        p2Balance: "Nevertheless, material wealth alone cannot guarantee happiness unless balanced with integrity and social responsibility.",
+        conclusion: "Through hard work, ethical conduct, and forward-thinking preparation, individuals can contribute to national prosperity.",
+        vocab: ["productivity", "entrepreneurship", "financial literacy", "accountability", "prosperity"],
+        mmSummary: "စီးပွားရေး၊ အလုပ်အကိုင်နှင့် အနာဂတ်ရည်မှန်းချက်ဆိုင်ရာ ခေါင်းစဉ်ဖြစ်၍ ငွေကြေးစီမံခန့်ခွဲမှု၊ စွန့်ဦးတီထွင်စိတ်ဓာတ်နှင့် လုပ်ငန်းခွင်ကျင့်ဝတ်များကို အသားပေး ဖော်ပြထားပါသည်။"
+      },
+      "Science & Everyday Life": {
+        hook: "Science and thoughtful daily habits quietly shape every aspect of modern convenience, safety, and human curiosity.",
+        p1Focus: "improves public welfare, streamlines everyday routines, and provides practical solutions to common challenges",
+        p1Example: "For instance, clean water systems, reliable electricity, and public safety measures protect millions of families each day.",
+        p2Focus: "encourages observation, curiosity, and responsible stewardship of shared community resources",
+        p2Balance: "However, people must remain mindful not to take essential resources for granted or neglect simple human connections.",
+        conclusion: "Appreciating the wonders of science and everyday life inspires us to live more thoughtfully and constructively.",
+        vocab: ["public welfare", "streamline", "curiosity", "essential", "constructive"],
+        mmSummary: "သိပ္ပံပညာနှင့် နေ့စဉ်လူနေမှုဘဝဆိုင်ရာ ခေါင်းစဉ်ဖြစ်၍ သိပ္ပံပညာ၏ အကျိုးပြုပုံနှင့် နေ့စဉ်ဘဝ ဘေးကင်းပျော်ရွှင်ရေး အချက်များကို ရှင်းလင်းစွာ ဖွဲ့စည်းထားပါသည်။"
+      }
+    };
+
+    function buildAll300Essays() {
+      const essays = [];
+      let counter = 1;
+
+      for (const [category, topics] of Object.entries(ESSAY_TOPIC_CATALOG)) {
+        const isInformalLetter = category.startsWith("Informal Letters");
+        const isFormalLetter = category.startsWith("Formal Letters");
+
+        topics.forEach(([titleEn, titleMm]) => {
+          if (isInformalLetter) {
+            essays.push({
+              id: counter++,
+              category,
+              type: "informal",
+              titleEn,
+              titleMm,
+              teacherSummary: `သူငယ်ချင်း/မိသားစုထံ ရေးသားသော Informal Letter ဖြစ်ပါသည်။ လိပ်စာနှင့် ရက်စွဲ၊ နွေးထွေးသော အဖွင့်နှုတ်ခွန်းဆက်၊ အဓိကအကြောင်းအရာနှင့် မိဘများကို နှုတ်ဆက်ပေးရန် အပိတ်စာပိုဒ်တို့ဖြင့် စနစ်တကျ ဖွဲ့စည်းထားပါသည်။`,
+              keyVocab: ["in high spirits", "First and foremost", "Furthermore", "convey my warm regards", "Looking forward to hearing from you"],
+              paragraphs: [
+                {
+                  role: "Sender's Address & Date (ပေးပို့သူ လိပ်စာနှင့် ရက်စွဲ)",
+                  mmNote: "စာမျက်နှာ အပေါ်ထောင့်တွင် မိမိနေရပ်လိပ်စာနှင့် ရက်စွဲကို အစဉ်လိုက် ရေးပါ။",
+                  text: "No. 42, University Avenue,\nKamayut Township, Yangon.\n3rd December, 2026"
+                },
+                {
+                  role: "Salutation & Opening (နှုတ်ခွန်းဆက်နှင့် အဖွင့်စာပိုဒ်)",
+                  mmNote: "သူငယ်ချင်း/ဆွေမျိုးထံ နေကောင်းကြောင်း မေးမြန်းပြီး စာရေးရခြင်း အကြောင်းရင်းကို ဖော်ပြထားပါသည်။",
+                  text: `Dear Mg Mg,\n\nHow are you doing? I hope this letter finds you and your family in good health and high spirits. I am writing this letter regarding "${titleEn.replace(/^Letter\s+/i, "")}" because I wanted to share my thoughts with you right away.`
+                },
+                {
+                  role: "Body Paragraph (အဓိက ပြောလိုသော အကြောင်းအရာ)",
+                  mmNote: "အသေးစိတ် အချက်အလက်များကို First and foremost, Furthermore တို့ဖြင့် ချိတ်ဆက်ရှင်းပြထားပါသည်။",
+                  text: `First and foremost, I want you to know how much I value our friendship and the wonderful memories we share. Furthermore, with proper planning and enthusiasm, everything will turn out remarkably well. If I were in your shoes, I would take every opportunity to enjoy the experience while staying focused on our goals.`
+                },
+                {
+                  role: "Closing & Sign-off (အပိတ်စာပိုဒ်နှင့် နှုတ်ဆက်လက်မှတ်)",
+                  mmNote: "မိဘများကို နှုတ်ဆက်ပေးရန်နှင့် စာပြန်ရန် မျှော်လင့်ကြောင်း ရေးသားပိတ်သိမ်းထားပါသည်။",
+                  text: "Please convey my warm regards to your parents and younger siblings. Looking forward to hearing from you soon!\n\nYour best friend,\nAung Ko"
+                }
+              ]
+            });
+          } else if (isFormalLetter) {
+            essays.push({
+              id: counter++,
+              category,
+              type: "formal",
+              titleEn,
+              titleMm,
+              teacherSummary: `တာဝန်ရှိသူထံ တရားဝင် တင်ပြသော Formal Letter ဖြစ်ပါသည်။ ပေးပို့သူနှင့် လက်ခံသူ လိပ်စာ၊ 'Dear Sir/Madam,'၊ Subject ခေါင်းစဉ်၊ ယဉ်ကျေးသော တောင်းဆိုချက်နှင့် 'Yours faithfully,' တို့ကို စံချိန်မီ ထည့်သွင်းထားပါသည်။`,
+              keyVocab: ["I am writing to formally request", "Furthermore", "Consequently", "I would be grateful if you could", "Yours faithfully"],
+              paragraphs: [
+                {
+                  role: "Addresses & Date (ပေးပို့သူနှင့် လက်ခံသူ လိပ်စာ)",
+                  mmNote: "Formal Letter ဖြစ်သောကြောင့် လက်ခံမည့် တာဝန်ရှိသူ၏ ရာထူးနှင့် လိပ်စာကိုပါ ထည့်ရေးရပါမည်။",
+                  text: "No. 18, Bogyoke Aung San Road,\nMandalay.\n3rd December, 2026\n\nThe Principal / Concerned Authority,\nMandalay."
+                },
+                {
+                  role: "Salutation & Subject Line (နှုတ်ခွန်းဆက်နှင့် ခေါင်းစဉ်)",
+                  mmNote: "စာရေးရခြင်း ရည်ရွယ်ချက်ကို Subject ခေါင်းစဉ်နှင့် ပထမစာကြောင်းတွင် တိုက်ရိုက် ဖော်ပြထားပါသည်။",
+                  text: `Dear Sir/Madam,\n\nSubject: ${titleEn.replace(/^Letter\s+/i, "")}\n\nI am writing on behalf of the students and local residents to formally bring this important matter to your kind attention.`
+                },
+                {
+                  role: "Body Paragraph (အကျိုးအကြောင်း တင်ပြချက်)",
+                  mmNote: "အကြောင်းရင်းနှင့် အကျိုးကျေးဇူးများကို ယဉ်ကျေးလေးစားစွာ တင်ပြထားပါသည်။",
+                  text: "Currently, addressing this issue is crucial for ensuring safety, efficiency, and a supportive learning environment for everyone involved. Furthermore, prompt action will bring substantial long-term benefits to the entire community. I would be grateful if you could review this request at your earliest convenience."
+                },
+                {
+                  role: "Formal Closing & Sign-off (တရားဝင် အပိတ်နှင့် လက်မှတ်)",
+                  mmNote: "'Dear Sir/Madam,' ဖြင့် စတင်ထားသဖြင့် 'Yours faithfully,' ဖြင့် အဆုံးသတ်ထားပါသည်။",
+                  text: "Thank you very much for your time and kind consideration. I look forward to your favorable response.\n\nYours faithfully,\nThura Zaw"
+                }
+              ]
+            });
+          } else {
+            const prof = CATEGORY_PROFILES[category];
+            const cleanTopic = titleEn.replace(/[?:]/g, "");
+            essays.push({
+              id: counter++,
+              category,
+              type: "essay",
+              titleEn,
+              titleMm,
+              teacherSummary: prof.mmSummary,
+              keyVocab: prof.vocab,
+              paragraphs: [
+                {
+                  role: "1. Introduction (နိဒါန်းစာပိုဒ်)",
+                  mmNote: "ခေါင်းစဉ်၏ အရေးပါပုံကို မိတ်ဆက်ပြီး ဆွေးနွေးမည့် အဓိကအချက် (Thesis Statement) ကို ရှင်းလင်းစွာ ဖွင့်ဆိုထားပါသည်။",
+                  text: `${prof.hook} Among the many topics discussed today, "${cleanTopic}" deserves special attention because it directly affects our personal growth and community well-being. Therefore, understanding its core significance is essential for everyone.`
+                },
+                {
+                  role: "2. Body Paragraph 1 (ပထမ အဓိကအချက်နှင့် ဥပမာ)",
+                  mmNote: "'First and foremost' ဖြင့် စတင်ပြီး အဓိက အကျိုးကျေးဇူးကို လက်တွေ့ဥပမာ (For instance) နှင့်တကွ ရှင်းပြထားပါသည်။",
+                  text: `First and foremost, focusing on ${cleanTopic.toLowerCase()} ${prof.p1Focus}. ${prof.p1Example} Consequently, individuals become better equipped to achieve meaningful and lasting results in their daily lives.`
+                },
+                {
+                  role: "3. Body Paragraph 2 (ဒုတိယ အဓိကအချက်နှင့် ချိန်ညှိသုံးသပ်ချက်)",
+                  mmNote: "'Furthermore' ဖြင့် အချက်အလက် ထပ်ဖြည့်ပြီး ဆန့်ကျင်ဘက် သတိပြုစရာ အချက်ကိုပါ မျှတစွာ သုံးသပ်ထားပါသည်။",
+                  text: `Furthermore, this subject ${prof.p2Focus}. ${prof.p2Balance} Thus, maintaining a balanced and thoughtful approach is crucial for maximizing positive outcomes.`
+                },
+                {
+                  role: "4. Conclusion (နိဂုံးစာပိုဒ်)",
+                  mmNote: "'In conclusion' ဖြင့် အပေါ်ပါ အချက်များကို အကျဉ်းချုပ်ပြီး အနာဂတ်အတွက် အပြုသဘောဆောင်သော အကြံပြုချက်ဖြင့် ပိတ်ထားပါသည်။",
+                  text: `In conclusion, "${cleanTopic}" plays a vital role in shaping a better world. ${prof.conclusion}`
+                }
+              ]
+            });
+          }
+        });
+      }
+
+      return essays;
+    }
+
+    const ESSAYS_300 = buildAll300Essays();
+
+    /**
+     * =========================================================================
+     * 4. APPLICATION STATE & LOCALSTORAGE PERSISTENCE
+     * =========================================================================
+     */
+    const STORAGE_KEY = "mm_essay300_vocab300_v1";
+
+    const state = {
+      activeTab: "guide",
+      activeBlueprint: "essay",
+
+      // Vocab 300 State
+      vocabMode: "list", // "list" | "flashcard"
+      vocabCategory: "All",
+      vocabStatus: "all",
+      vocabSearch: "",
+      vocabPage: 1,
+      vocabPerPage: 24,
+      fcIndex: 0,
+      fcRevealed: false,
+      learnedVocabIds: [],
+
+      // Essay 300 State
+      essayCategory: "All",
+      essayStatus: "all",
+      essaySearch: "",
+      essayPage: 1,
+      essayPerPage: 20,
+      selectedEssayId: 1,
+      memorizedEssayIds: [],
+
+      // Practice State
+      practiceType: "essay",
+      isDark: false
+    };
+
+    function loadSavedState() {
+      try {
+        const raw = JSON.parse(localStorage.getItem(STORAGE_KEY));
+        if (raw) {
+          state.learnedVocabIds = Array.isArray(raw.learnedVocabIds) ? raw.learnedVocabIds : [];
+          state.memorizedEssayIds = Array.isArray(raw.memorizedEssayIds) ? raw.memorizedEssayIds : [];
+          if (typeof raw.isDark === "boolean") state.isDark = raw.isDark;
+        }
+      } catch (e) {
+        console.debug("Storage load fallback:", e);
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(
+          STORAGE_KEY,
+          JSON.stringify({
+            learnedVocabIds: state.learnedVocabIds,
+            memorizedEssayIds: state.memorizedEssayIds,
+            isDark: state.isDark
+          })
+        );
+      } catch (e) {
+        console.debug("Storage save fallback:", e);
+      }
+    }
+
+    /**
+     * =========================================================================
+     * 5. DOM REFERENCES
+     * =========================================================================
+     */
+    const dom = {
+      mainTabBtns: document.querySelectorAll(".main-tab-btn"),
+      tabPanels: document.querySelectorAll(".tab-panel"),
+      quickPracticeJumpBtn: document.getElementById("quickPracticeJumpBtn"),
+      themeToggleBtn: document.getElementById("themeToggleBtn"),
+      themeIcon: document.getElementById("themeIcon"),
+      toastBanner: document.getElementById("toastBanner"),
+      headerVocabProgress: document.getElementById("headerVocabProgress"),
+      headerEssayProgress: document.getElementById("headerEssayProgress"),
+
+      // Tab 1: Guide
+      blueprintToggles: document.querySelectorAll(".blueprint-toggle"),
+      blueprintIntroBox: document.getElementById("blueprintIntroBox"),
+      blueprintStepsContainer: document.getElementById("blueprintStepsContainer"),
+      dosList: document.getElementById("dosList"),
+      dontsList: document.getElementById("dontsList"),
+
+      // Tab 2: Vocab 300
+      vocabLearnedCount: document.getElementById("vocabLearnedCount"),
+      vocabViewListBtn: document.getElementById("vocabViewListBtn"),
+      vocabViewFlashBtn: document.getElementById("vocabViewFlashBtn"),
+      vocabSearchInput: document.getElementById("vocabSearchInput"),
+      vocabStatusFilter: document.getElementById("vocabStatusFilter"),
+      vocabCategoryBar: document.getElementById("vocabCategoryBar"),
+      vocabFlashcardPane: document.getElementById("vocabFlashcardPane"),
+      vocabListPane: document.getElementById("vocabListPane"),
+      vocabResultSummary: document.getElementById("vocabResultSummary"),
+      vocabPrevPageBtn: document.getElementById("vocabPrevPageBtn"),
+      vocabNextPageBtn: document.getElementById("vocabNextPageBtn"),
+      vocabPageIndicator: document.getElementById("vocabPageIndicator"),
+      vocabPrevPageBtnBottom: document.getElementById("vocabPrevPageBtnBottom"),
+      vocabNextPageBtnBottom: document.getElementById("vocabNextPageBtnBottom"),
+      vocabPageIndicatorBottom: document.getElementById("vocabPageIndicatorBottom"),
+      vocabGrid: document.getElementById("vocabGrid"),
+
+      // Flashcard controls
+      fcIndexLabel: document.getElementById("fcIndexLabel"),
+      fcCategoryLabel: document.getElementById("fcCategoryLabel"),
+      fcWordEn: document.getElementById("fcWordEn"),
+      fcPos: document.getElementById("fcPos"),
+      fcAnswerArea: document.getElementById("fcAnswerArea"),
+      fcWordMm: document.getElementById("fcWordMm"),
+      fcExample: document.getElementById("fcExample"),
+      fcPrevBtn: document.getElementById("fcPrevBtn"),
+      fcRevealBtn: document.getElementById("fcRevealBtn"),
+      fcMarkLearnedBtn: document.getElementById("fcMarkLearnedBtn"),
+      fcNextBtn: document.getElementById("fcNextBtn"),
+
+      // Tab 3: Essay 300
+      essayMemorizedCount: document.getElementById("essayMemorizedCount"),
+      essaySearchInput: document.getElementById("essaySearchInput"),
+      essayCategorySelect: document.getElementById("essayCategorySelect"),
+      essayStatusSelect: document.getElementById("essayStatusSelect"),
+      essayListSummary: document.getElementById("essayListSummary"),
+      essayPrevPageBtn: document.getElementById("essayPrevPageBtn"),
+      essayNextPageBtn: document.getElementById("essayNextPageBtn"),
+      essayPageIndicator: document.getElementById("essayPageIndicator"),
+      modelListContainer: document.getElementById("modelListContainer"),
+
+      modelNumberBadge: document.getElementById("modelNumberBadge"),
+      modelTypeBadge: document.getElementById("modelTypeBadge"),
+      modelWordCountBadge: document.getElementById("modelWordCountBadge"),
+      modelTitleEn: document.getElementById("modelTitleEn"),
+      modelTitleMm: document.getElementById("modelTitleMm"),
+      toggleMemorizedEssayBtn: document.getElementById("toggleMemorizedEssayBtn"),
+      copyModelBtn: document.getElementById("copyModelBtn"),
+      loadModelToPracticeBtn: document.getElementById("loadModelToPracticeBtn"),
+      modelTeacherSummary: document.getElementById("modelTeacherSummary"),
+      modelKeyVocabTags: document.getElementById("modelKeyVocabTags"),
+      modelParagraphsContainer: document.getElementById("modelParagraphsContainer"),
+      prevEssayReaderBtn: document.getElementById("prevEssayReaderBtn"),
+      nextEssayReaderBtn: document.getElementById("nextEssayReaderBtn"),
+      readerPositionText: document.getElementById("readerPositionText"),
+
+      // Tab 4: Practice
+      wtypeBtns: document.querySelectorAll(".wtype-btn"),
+      practiceTopicSelect: document.getElementById("practiceTopicSelect"),
+      customTopicInput: document.getElementById("customTopicInput"),
+      quickInsertToolbar: document.getElementById("quickInsertToolbar"),
+      insertStarterTemplateBtn: document.getElementById("insertStarterTemplateBtn"),
+      practiceEditor: document.getElementById("practiceEditor"),
+      liveWordCount: document.getElementById("liveWordCount"),
+      liveParaCount: document.getElementById("liveParaCount"),
+      targetRangeHint: document.getElementById("targetRangeHint"),
+      copyPracticeBtn: document.getElementById("copyPracticeBtn"),
+      clearPracticeBtn: document.getElementById("clearPracticeBtn"),
+      evaluateBtn: document.getElementById("evaluateBtn"),
+
+      evalEmptyState: document.getElementById("evalEmptyState"),
+      evalResultContainer: document.getElementById("evalResultContainer"),
+      evalGradeLabel: document.getElementById("evalGradeLabel"),
+      evalTotalScore: document.getElementById("evalTotalScore"),
+      evalCriteriaList: document.getElementById("evalCriteriaList"),
+      evalFoundConnectors: document.getElementById("evalFoundConnectors"),
+      evalFeedbackList: document.getElementById("evalFeedbackList")
+    };
+
+    /**
+     * =========================================================================
+     * 6. HELPER UTILITIES
+     * =========================================================================
+     */
+    let toastTimer = null;
+    function showToast(msg) {
+      dom.toastBanner.textContent = msg;
+      dom.toastBanner.classList.remove("hidden");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        dom.toastBanner.classList.add("hidden");
+      }, 2800);
+    }
+
+    function copyTextSafe(text, successMsg = "ကူးယူပြီးပါပြီ! (Copied)") {
+      const tempArea = document.createElement("textarea");
+      tempArea.value = text;
+      tempArea.style.position = "fixed";
+      tempArea.style.opacity = "0";
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      try {
+        document.execCommand("copy");
+        showToast(successMsg);
+      } catch (err) {
+        showToast("ကူးယူရာတွင် အခက်အခဲရှိပါသည်။");
+      }
+      document.body.removeChild(tempArea);
+    }
+
+    function updateHeaderCounters() {
+      dom.headerVocabProgress.textContent = state.learnedVocabIds.length;
+      dom.headerEssayProgress.textContent = state.memorizedEssayIds.length;
+      dom.vocabLearnedCount.textContent = state.learnedVocabIds.length;
+      dom.essayMemorizedCount.textContent = state.memorizedEssayIds.length;
+    }
+
+    function switchTab(tabName) {
+      state.activeTab = tabName;
+      dom.mainTabBtns.forEach((btn) => {
+        const isCurrent = btn.getAttribute("data-tab") === tabName;
+        btn.className = isCurrent
+          ? "main-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap bg-emerald-700 text-white shadow-xs transition"
+          : "main-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-stone-100 dark:hover:bg-slate-700 transition";
+      });
+
+      dom.tabPanels.forEach((panel) => {
+        panel.classList.toggle("hidden", panel.id !== `tab-${tabName}`);
+      });
+    }
+
+    function insertIntoPracticeEditor(snippet) {
+      switchTab("practice");
+      const el = dom.practiceEditor;
+      const start = el.selectionStart ?? el.value.length;
+      const end = el.selectionEnd ?? el.value.length;
+      el.value = el.value.slice(0, start) + snippet + el.value.slice(end);
+      el.focus();
+      const pos = start + snippet.length;
+      el.setSelectionRange(pos, pos);
+      updateLiveStats();
+      showToast("Practice Editor ထဲသို့ ထည့်သွင်းပြီးပါပြီ!");
+    }
+
+    /**
+     * =========================================================================
+     * 7. RENDER TAB 1: TEACHER'S BLUEPRINTS
+     * =========================================================================
+     */
+    function renderBlueprint() {
+      const data = BLUEPRINTS[state.activeBlueprint];
+
+      dom.blueprintToggles.forEach((btn) => {
+        const active = btn.getAttribute("data-blueprint") === state.activeBlueprint;
+        btn.className = active
+          ? "blueprint-toggle px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold bg-white dark:bg-slate-900 text-emerald-700 dark:text-emerald-400 shadow-2xs transition"
+          : "blueprint-toggle px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition";
+      });
+
+      dom.blueprintIntroBox.innerHTML = `<p>${data.intro}</p>`;
+      dom.blueprintStepsContainer.innerHTML = "";
+
+      data.steps.forEach((item) => {
+        const card = document.createElement("div");
+        card.className = "bg-white dark:bg-slate-900 rounded-2xl border border-stone-200 dark:border-slate-800 p-5 shadow-xs flex flex-col justify-between gap-3";
+        card.innerHTML = `
+          <div class="space-y-2">
+            <h3 class="text-sm sm:text-base font-extrabold text-emerald-800 dark:text-emerald-300">${item.step}</h3>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${item.desc}</p>
+            <div class="p-3 rounded-xl bg-stone-50 dark:bg-slate-800/80 border border-stone-200/80 dark:border-slate-700 text-xs sm:text-sm font-serif text-slate-800 dark:text-slate-100 whitespace-pre-line leading-relaxed">
+              ${item.template}
+            </div>
+          </div>
+          <div class="flex items-center justify-end gap-2 pt-1">
+            <button type="button" class="copy-tpl-btn px-3 py-1.5 rounded-lg border border-stone-200 dark:border-slate-700 hover:bg-stone-100 dark:hover:bg-slate-800 text-xs font-semibold transition">
+              📋 Copy Template
+            </button>
+            <button type="button" class="use-tpl-btn px-3 py-1.5 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 text-xs font-bold transition">
+              ✍️ Editor ထဲသုံးမယ်
+            </button>
+          </div>
+        `;
+
+        card.querySelector(".copy-tpl-btn").addEventListener("click", () => {
+          copyTextSafe(item.template, "Template ကို ကူးယူပြီးပါပြီ!");
+        });
+        card.querySelector(".use-tpl-btn").addEventListener("click", () => {
+          setPracticeType(state.activeBlueprint);
+          insertIntoPracticeEditor(item.template + "\n\n");
+        });
+        dom.blueprintStepsContainer.appendChild(card);
+      });
+
+      dom.dosList.innerHTML = data.dos
+        .map((d) => `<li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">•</span><span>${d}</span></li>`)
+        .join("");
+      dom.dontsList.innerHTML = data.donts
+        .map((d) => `<li class="flex items-start gap-2"><span class="text-rose-600 font-bold">•</span><span>${d}</span></li>`)
+        .join("");
+    }
+
+    /**
+     * =========================================================================
+     * 8. RENDER TAB 2: VOCABULARY 300 (LIST + FLASHCARDS)
+     * =========================================================================
+     */
+    function getFilteredVocab() {
+      const q = state.vocabSearch.trim().toLowerCase();
+      return VOCAB_300.filter((v) => {
+        const matchCat = state.vocabCategory === "All" || v.cat === state.vocabCategory;
+        const isLearned = state.learnedVocabIds.includes(v.id);
+        const matchStatus =
+          state.vocabStatus === "all" ||
+          (state.vocabStatus === "learned" && isLearned) ||
+          (state.vocabStatus === "unlearned" && !isLearned);
+        const matchQ =
+          !q ||
+          String(v.id) === q ||
+          v.en.toLowerCase().includes(q) ||
+          v.mm.toLowerCase().includes(q) ||
+          v.ex.toLowerCase().includes(q);
+        return matchCat && matchStatus && matchQ;
+      });
+    }
+
+    function renderVocabCategories() {
+      const cats = ["All", ...new Set(VOCAB_300.map((v) => v.cat))];
+      dom.vocabCategoryBar.innerHTML = "";
+      cats.forEach((c) => {
+        const count = c === "All" ? VOCAB_300.length : VOCAB_300.filter((v) => v.cat === c).length;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        const active = state.vocabCategory === c;
+        btn.className = active
+          ? "px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white transition"
+          : "px-3 py-1.5 rounded-xl text-xs font-semibold bg-stone-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-stone-200 dark:hover:bg-slate-700 transition";
+        btn.textContent = c === "All" ? `အားလုံး (${count})` : `${c} (${count})`;
+        btn.addEventListener("click", () => {
+          state.vocabCategory = c;
+          state.vocabPage = 1;
+          state.fcIndex = 0;
+          state.fcRevealed = false;
+          renderVocabCategories();
+          renderVocabSection();
+        });
+        dom.vocabCategoryBar.appendChild(btn);
+      });
+    }
+
+    function toggleVocabLearned(id) {
+      if (state.learnedVocabIds.includes(id)) {
+        state.learnedVocabIds = state.learnedVocabIds.filter((x) => x !== id);
+      } else {
+        state.learnedVocabIds.push(id);
+      }
+      saveState();
+      updateHeaderCounters();
+      renderVocabSection();
+    }
+
+    function renderVocabSection() {
+      const filtered = getFilteredVocab();
+
+      if (state.vocabMode === "flashcard") {
+        dom.vocabViewFlashBtn.className = "px-3 py-1.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-900 text-indigo-700 dark:text-indigo-300 shadow-2xs transition";
+        dom.vocabViewListBtn.className = "px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 transition";
+        dom.vocabFlashcardPane.classList.remove("hidden");
+        dom.vocabListPane.classList.add("hidden");
+
+        if (filtered.length === 0) {
+          dom.fcWordEn.textContent = "ကိုက်ညီသော စကားလုံး မတွေ့ပါ";
+          dom.fcPos.textContent = "";
+          dom.fcAnswerArea.classList.add("hidden");
+          return;
+        }
+
+        if (state.fcIndex >= filtered.length) state.fcIndex = 0;
+        if (state.fcIndex < 0) state.fcIndex = filtered.length - 1;
+
+        const item = filtered[state.fcIndex];
+        const isLearned = state.learnedVocabIds.includes(item.id);
+
+        dom.fcIndexLabel.textContent = `Word #${item.id} (${state.fcIndex + 1} of ${filtered.length})`;
+        dom.fcCategoryLabel.textContent = item.cat;
+        dom.fcWordEn.textContent = item.en;
+        dom.fcPos.textContent = `[${item.pos}]`;
+        dom.fcWordMm.textContent = `🇲🇲 ${item.mm}`;
+        dom.fcExample.textContent = `"${item.ex}"`;
+
+        dom.fcAnswerArea.classList.toggle("hidden", !state.fcRevealed);
+        dom.fcRevealBtn.textContent = state.fcRevealed ? "🙈 အဖြေ ပြန်ဖုံးမယ်" : "👁️ မြန်မာအဓိပ္ပာယ် ကြည့်မယ်";
+        dom.fcMarkLearnedBtn.textContent = isLearned ? "✔ မှတ်မိပြီးသား" : "✔ မှတ်မိပြီ";
+        dom.fcMarkLearnedBtn.className = isLearned
+          ? "px-4 py-2.5 rounded-xl bg-teal-700 text-white text-xs sm:text-sm font-bold shadow-xs transition"
+          : "px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold shadow-xs transition";
+        return;
+      }
+
+      // List Mode
+      dom.vocabViewListBtn.className = "px-3 py-1.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-900 text-indigo-700 dark:text-indigo-300 shadow-2xs transition";
+      dom.vocabViewFlashBtn.className = "px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 transition";
+      dom.vocabFlashcardPane.classList.add("hidden");
+      dom.vocabListPane.classList.remove("hidden");
+
+      const total = filtered.length;
+      const totalPages = Math.max(1, Math.ceil(total / state.vocabPerPage));
+      if (state.vocabPage > totalPages) state.vocabPage = totalPages;
+
+      const startIdx = (state.vocabPage - 1) * state.vocabPerPage;
+      const pageItems = filtered.slice(startIdx, startIdx + state.vocabPerPage);
+
+      dom.vocabResultSummary.textContent = total === 0
+        ? "ရလဒ် 0 ခု"
+        : `ပြသထားမှု: ${startIdx + 1}–${Math.min(startIdx + state.vocabPerPage, total)} of ${total}`;
+
+      const pageText = `${state.vocabPage} / ${totalPages}`;
+      dom.vocabPageIndicator.textContent = pageText;
+      dom.vocabPageIndicatorBottom.textContent = pageText;
+
+      const prevDisabled = state.vocabPage <= 1;
+      const nextDisabled = state.vocabPage >= totalPages;
+      dom.vocabPrevPageBtn.disabled = prevDisabled;
+      dom.vocabPrevPageBtnBottom.disabled = prevDisabled;
+      dom.vocabNextPageBtn.disabled = nextDisabled;
+      dom.vocabNextPageBtnBottom.disabled = nextDisabled;
+
+      dom.vocabGrid.innerHTML = "";
+      if (pageItems.length === 0) {
+        dom.vocabGrid.innerHTML = `<div class="col-span-full p-8 text-center text-sm text-slate-500">ကိုက်ညီသော ဝေါဟာရ မတွေ့ပါ။</div>`;
+        return;
+      }
+
+      pageItems.forEach((item) => {
+        const isLearned = state.learnedVocabIds.includes(item.id);
+        const card = document.createElement("div");
+        card.className = `rounded-2xl border p-4 shadow-xs flex flex-col justify-between gap-3 transition ${
+          isLearned
+            ? "bg-emerald-50/40 dark:bg-emerald-950/20 border-emerald-300 dark:border-emerald-800/70"
+            : "bg-white dark:bg-slate-900 border-stone-200 dark:border-slate-800"
+        }`;
+
+        card.innerHTML = `
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-mono text-[11px] font-bold px-2 py-0.5 rounded-md bg-indigo-50 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300">
+                #${item.id} · ${item.pos}
+              </span>
+              <span class="text-[11px] text-slate-400 truncate">${item.cat}</span>
+            </div>
+            <h3 class="text-base font-extrabold text-slate-900 dark:text-white">${item.en}</h3>
+            <p class="text-xs sm:text-sm font-semibold text-emerald-700 dark:text-emerald-400">🇲🇲 ${item.mm}</p>
+            <p class="text-xs text-slate-600 dark:text-slate-300 italic leading-relaxed pt-0.5">"${item.ex}"</p>
+          </div>
+
+          <div class="flex items-center justify-between gap-1.5 pt-2 border-t border-stone-100 dark:border-slate-800">
+            <button type="button" class="learn-v-btn px-2.5 py-1.5 rounded-lg text-[11px] font-bold transition ${
+              isLearned
+                ? "bg-emerald-600 text-white"
+                : "border border-stone-200 dark:border-slate-700 hover:bg-stone-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300"
+            }">
+              ${isLearned ? "✔ ကျက်ပြီး" : "☆ မှတ်မယ်"}
+            </button>
+
+            <div class="flex items-center gap-1.5">
+              <button type="button" class="copy-v-btn px-2.5 py-1.5 rounded-lg border border-stone-200 dark:border-slate-700 hover:bg-stone-100 dark:hover:bg-slate-800 text-[11px] font-semibold transition">
+                📋 Copy
+              </button>
+              <button type="button" class="insert-v-btn px-2.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] font-bold transition">
+                + ထည့်မယ်
+              </button>
+            </div>
+          </div>
+        `;
+
+        card.querySelector(".learn-v-btn").addEventListener("click", () => toggleVocabLearned(item.id));
+        card.querySelector(".copy-v-btn").addEventListener("click", () => {
+          copyTextSafe(item.en, `"${item.en}" ကို ကူးယူပြီးပါပြီ!`);
+        });
+        card.querySelector(".insert-v-btn").addEventListener("click", () => {
+          const clean = item.en.replace(/\.\.\./g, "").trim() + " ";
+          insertIntoPracticeEditor(clean);
+        });
+
+        dom.vocabGrid.appendChild(card);
+      });
+    }
+
+    /**
+     * =========================================================================
+     * 9. RENDER TAB 3: 300 MUST-STUDY ESSAYS LIBRARY
+     * =========================================================================
+     */
+    const HIGHLIGHT_TERMS = [
+      "First and foremost", "Furthermore", "Moreover", "In addition", "On the other hand",
+      "However", "Nevertheless", "In contrast", "Conversely", "Whereas", "Consequently",
+      "As a result", "Therefore", "Thus", "Hence", "For instance", "To illustrate",
+      "In conclusion", "To sum up", "Ultimately", "Undoubtedly", "It is widely acknowledged that",
+      "crucial", "vital", "essential", "indispensable", "beneficial", "detrimental",
+      "double-edged sword", "profound", "significant", "substantial", "sustainable",
+      "I am writing to formally request", "I would be grateful if you could", "Yours faithfully",
+      "in good health and high spirits", "convey my warm regards", "If I were in your shoes"
+    ];
+
+    function highlightEssayText(text) {
+      let out = text;
+      const sorted = [...HIGHLIGHT_TERMS].sort((a, b) => b.length - a.length);
+      sorted.forEach((phrase) => {
+        const escaped = phrase.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        const regex = new RegExp(`\\b(${escaped})\\b`, "gi");
+        out = out.replace(
+          regex,
+          `<mark class="px-1 py-0.5 rounded bg-emerald-100/90 dark:bg-emerald-900/60 text-emerald-900 dark:text-emerald-200 font-semibold">$1</mark>`
+        );
+      });
+      return out;
+    }
+
+    function populateEssayCategorySelect() {
+      const cats = ["All", ...Object.keys(ESSAY_TOPIC_CATALOG)];
+      dom.essayCategorySelect.innerHTML = "";
+      cats.forEach((c) => {
+        const count = c === "All" ? ESSAYS_300.length : ESSAYS_300.filter((e) => e.category === c).length;
+        const opt = document.createElement("option");
+        opt.value = c;
+        opt.textContent = c === "All" ? `ကဏ္ဍအားလုံး (${count})` : `${c} (${count})`;
+        dom.essayCategorySelect.appendChild(opt);
+      });
+    }
+
+    function getFilteredEssays() {
+      const q = state.essaySearch.trim().toLowerCase();
+      return ESSAYS_300.filter((e) => {
+        const matchCat = state.essayCategory === "All" || e.category === state.essayCategory;
+        const isMem = state.memorizedEssayIds.includes(e.id);
+        const matchStatus =
+          state.essayStatus === "all" ||
+          (state.essayStatus === "memorized" && isMem) ||
+          (state.essayStatus === "unmemorized" && !isMem);
+        const matchQ =
+          !q ||
+          String(e.id) === q ||
+          e.titleEn.toLowerCase().includes(q) ||
+          e.titleMm.toLowerCase().includes(q);
+        return matchCat && matchStatus && matchQ;
+      });
+    }
+
+    function renderEssaysSection() {
+      const filtered = getFilteredEssays();
+      const total = filtered.length;
+      const totalPages = Math.max(1, Math.ceil(total / state.essayPerPage));
+      if (state.essayPage > totalPages) state.essayPage = totalPages;
+
+      const startIdx = (state.essayPage - 1) * state.essayPerPage;
+      const pageItems = filtered.slice(startIdx, startIdx + state.essayPerPage);
+
+      dom.essayListSummary.textContent = total === 0
+        ? "0 essays"
+        : `${startIdx + 1}–${Math.min(startIdx + state.essayPerPage, total)} of ${total}`;
+      dom.essayPageIndicator.textContent = `${state.essayPage} / ${totalPages}`;
+      dom.essayPrevPageBtn.disabled = state.essayPage <= 1;
+      dom.essayNextPageBtn.disabled = state.essayPage >= totalPages;
+
+      dom.modelListContainer.innerHTML = "";
+      if (pageItems.length === 0) {
+        dom.modelListContainer.innerHTML = `<div class="p-4 text-center text-xs text-slate-500">ကိုက်ညီသော Essay ခေါင်းစဉ် မတွေ့ပါ။</div>`;
+      } else {
+        pageItems.forEach((item) => {
+          const active = item.id === state.selectedEssayId;
+          const isMem = state.memorizedEssayIds.includes(item.id);
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = `w-full text-left p-3 rounded-xl border transition flex items-start justify-between gap-2 ${
+            active
+              ? "border-emerald-600 bg-emerald-50/80 dark:bg-emerald-950/40"
+              : "border-stone-200 dark:border-slate-800 hover:bg-stone-50 dark:hover:bg-slate-800/60"
+          }`;
+
+          btn.innerHTML = `
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center gap-1.5">
+                <span class="font-mono text-[11px] font-bold ${active ? "text-emerald-700 dark:text-emerald-400" : "text-indigo-600 dark:text-indigo-400"}">
+                  #${item.id}
+                </span>
+                <span class="text-[10px] text-slate-400 truncate">${item.category}</span>
+              </div>
+              <div class="text-xs sm:text-sm font-bold mt-0.5 line-clamp-1">${item.titleEn}</div>
+              <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5 line-clamp-1">${item.titleMm}</div>
+            </div>
+            ${isMem ? `<span class="text-emerald-600 dark:text-emerald-400 text-xs font-bold shrink-0">✔</span>` : ""}
+          `;
+
+          btn.addEventListener("click", () => {
+            state.selectedEssayId = item.id;
+            renderEssaysSection();
+          });
+
+          dom.modelListContainer.appendChild(btn);
+        });
+      }
+
+      // Render Selected Essay Reader
+      const current = ESSAYS_300.find((e) => e.id === state.selectedEssayId) || ESSAYS_300[0];
+      const fullPlainText = current.paragraphs.map((p) => p.text).join("\n\n");
+      const wordCount = fullPlainText.trim().split(/\s+/).filter(Boolean).length;
+      const isMemorized = state.memorizedEssayIds.includes(current.id);
+
+      dom.modelNumberBadge.textContent = `Essay #${current.id} of 300`;
+      dom.modelTypeBadge.textContent = current.category;
+      dom.modelWordCountBadge.textContent = `${wordCount} words · ${current.paragraphs.length} paragraphs`;
+      dom.modelTitleEn.textContent = current.titleEn;
+      dom.modelTitleMm.textContent = current.titleMm;
+
+      dom.toggleMemorizedEssayBtn.textContent = isMemorized ? "✔ ကျက်မှတ်ပြီးပါပြီ" : "☆ ကျက်ပြီးကြောင်း မှတ်မယ်";
+      dom.toggleMemorizedEssayBtn.className = isMemorized
+        ? "px-3 py-2 rounded-xl bg-emerald-600 text-white text-xs font-bold shadow-2xs transition"
+        : "px-3 py-2 rounded-xl border border-emerald-300 dark:border-emerald-800 hover:bg-emerald-50 dark:hover:bg-emerald-950/50 text-xs font-bold text-emerald-700 dark:text-emerald-300 transition";
+
+      dom.modelTeacherSummary.textContent = current.teacherSummary;
+      dom.modelKeyVocabTags.innerHTML = current.keyVocab
+        .map(
+          (v) =>
+            `<span class="px-2 py-0.5 rounded-md bg-white dark:bg-slate-900 border border-amber-200 dark:border-amber-800/60 text-[11px] font-semibold text-amber-900 dark:text-amber-200">${v}</span>`
+        )
+        .join("");
+
+      dom.modelParagraphsContainer.innerHTML = "";
+      current.paragraphs.forEach((p) => {
+        const box = document.createElement("div");
+        box.className = "p-4 rounded-xl bg-stone-50/80 dark:bg-slate-800/50 border border-stone-200/80 dark:border-slate-700/80 space-y-2";
+        box.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-extrabold text-emerald-700 dark:text-emerald-400">${p.role}</span>
+            <span class="text-[11px] text-amber-800 dark:text-amber-300 bg-amber-100/70 dark:bg-amber-950/60 px-2 py-0.5 rounded-md">
+              🧑‍🏫 ${p.mmNote}
+            </span>
+          </div>
+          <p class="essay-paper text-sm sm:text-base leading-relaxed text-slate-800 dark:text-slate-100 whitespace-pre-line">${highlightEssayText(p.text)}</p>
+        `;
+        dom.modelParagraphsContainer.appendChild(box);
+      });
+
+      dom.readerPositionText.textContent = `#${current.id} / 300`;
+      dom.prevEssayReaderBtn.disabled = current.id <= 1;
+      dom.nextEssayReaderBtn.disabled = current.id >= ESSAYS_300.length;
+    }
+
+    /**
+     * =========================================================================
+     * 10. RENDER TAB 4: PRACTICE STUDIO & SMART TEACHER EVALUATION ENGINE
+     * =========================================================================
+     */
+    const QUICK_INSERTS = [
+      "In the modern era, ",
+      "It is widely acknowledged that ",
+      "First and foremost, ",
+      "Furthermore, ",
+      "Moreover, ",
+      "On the other hand, ",
+      "However, ",
+      "For instance, ",
+      "Consequently, ",
+      "In conclusion, ",
+      "Dear ..., ",
+      "I hope this letter finds you in good health. ",
+      "Yours faithfully, "
+    ];
+
+    function setPracticeType(type) {
+      state.practiceType = type;
+      dom.wtypeBtns.forEach((btn) => {
+        const active = btn.getAttribute("data-wtype") === type;
+        btn.className = active
+          ? "wtype-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-900 text-emerald-700 dark:text-emerald-400 shadow-2xs transition"
+          : "wtype-btn px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 transition";
+      });
+
+      const matching = ESSAYS_300.filter((e) => e.type === type);
+      dom.practiceTopicSelect.innerHTML = "";
+      matching.forEach((e) => {
+        const opt = document.createElement("option");
+        opt.value = e.titleEn;
+        opt.textContent = `#${e.id} · ${e.titleEn}`;
+        dom.practiceTopicSelect.appendChild(opt);
+      });
+
+      if (matching.length > 0) {
+        dom.customTopicInput.value = matching[0].titleEn;
+      }
+
+      dom.targetRangeHint.textContent =
+        type === "essay" ? "Target: 150–250 words (4 paragraphs)" : "Target: 120–200 words (Address + Body + Sign-off)";
+    }
+
+    function renderQuickInsertToolbar() {
+      dom.quickInsertToolbar.innerHTML = "";
+      QUICK_INSERTS.forEach((phrase) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.textContent = phrase.trim();
+        btn.className = "px-2.5 py-1 rounded-lg text-xs font-medium bg-white dark:bg-slate-900 border border-stone-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-700 dark:hover:text-emerald-300 transition";
+        btn.addEventListener("click", () => insertIntoPracticeEditor(phrase));
+        dom.quickInsertToolbar.appendChild(btn);
+      });
+    }
+
+    function updateLiveStats() {
+      const raw = dom.practiceEditor.value.trim();
+      const words = raw ? raw.split(/\s+/).filter(Boolean) : [];
+      const paras = raw ? raw.split(/\n\s*\n/).filter((p) => p.trim().length > 0) : [];
+      dom.liveWordCount.textContent = words.length;
+      dom.liveParaCount.textContent = paras.length;
+    }
+
+    function evaluateStudentWriting() {
+      const text = dom.practiceEditor.value.trim();
+      if (text.length < 20) {
+        showToast("ကျေးဇူးပြု၍ အကဲဖြတ်ရန် စာကြောင်းအနည်းငယ် ရိုက်ထည့်ပါဦး။");
+        return;
+      }
+
+      const words = text.split(/\s+/).filter(Boolean);
+      const wordCount = words.length;
+      const paragraphs = text.split(/\n\s*\n/).filter((p) => p.trim().length > 0);
+      const paraCount = paragraphs.length;
+      const sentences = text.split(/[.!?]+/).filter((s) => s.trim().length > 2);
+
+      const feedback = [];
+
+      // 1. Word Count (25 pts)
+      let lengthScore = 0;
+      if (wordCount >= 140) {
+        lengthScore = 25;
+        feedback.push(`✅ စကားလုံးအရေအတွက် (${wordCount} words) သည် စာမေးပွဲစံနှုန်းနှင့် ပြည့်မီကောင်းမွန်ပါသည်။`);
+      } else if (wordCount >= 90) {
+        lengthScore = 19;
+        feedback.push(`⚠️ စကားလုံးအရေအတွက် (${wordCount} words) အသင့်အတင့် ရှိသော်လည်း ၁၅၀ ဝန်းကျင်ရောက်အောင် ဥပမာတစ်ခု ထပ်ဖြည့်ရေးလျှင် ပိုကောင်းပါမည်။`);
+      } else {
+        lengthScore = Math.max(8, Math.round((wordCount / 140) * 25));
+        feedback.push(`📝 စကားလုံးအရေအတွက် (${wordCount} words) နည်းနေပါသေးသည်။ စာပိုဒ်တစ်ပိုဒ်လျှင် စာကြောင်း ၃–၄ ကြောင်းစီ တိုးရေးကြည့်ပါ။`);
+      }
+
+      // 2. Paragraph & Structure (25 pts)
+      let structureScore = 0;
+      if (state.practiceType === "essay") {
+        if (paraCount >= 4) {
+          structureScore = 25;
+          feedback.push(`✅ စာပိုဒ် (${paraCount} paragraphs) ခွဲရေးထားပုံမှာ Introduction, Body 1, Body 2, Conclusion အစီအစဉ် ကျနပါသည်။`);
+        } else if (paraCount >= 2) {
+          structureScore = 17;
+          feedback.push(`⚠️ စာပိုဒ် (${paraCount} ပိုဒ်) သာ တွေ့ရပါသည်။ Essay ကောင်းတစ်ပုဒ်အတွက် စာပိုဒ် (၄) ပိုဒ် ခွဲရေးပါ။`);
+        } else {
+          structureScore = 10;
+          feedback.push(`❌ စာပိုဒ် လုံးဝ ခွဲမထားပါ။ Enter နှစ်ချက်ခေါက်ပြီး စာပိုဒ် (၄) ပိုဒ် ခွဲရေးပေးပါ။`);
+        }
+      } else {
+        const hasDear = /\bdear\b/i.test(text);
+        const hasSignOff = /(yours|best friend|sincerely|faithfully|lovingly)/i.test(text);
+        structureScore = (hasDear ? 10 : 3) + (hasSignOff ? 10 : 3) + (paraCount >= 3 ? 5 : 2);
+        if (!hasDear) feedback.push("❌ ပေးစာအစတွင် 'Dear ...,' ဖြင့် နှုတ်ခွန်းဆက်စကား ထည့်ရန် မေ့နေပါသည်။");
+        if (!hasSignOff) feedback.push("❌ ပေးစာအဆုံးတွင် 'Your loving friend,' သို့မဟုတ် 'Yours faithfully,' ထည့်ရန် လိုအပ်ပါသည်။");
+        if (hasDear && hasSignOff) feedback.push("✅ ပေးစာ၏ နှုတ်ခွန်းဆက် (Salutation) နှင့် အပိတ်လက်မှတ် (Sign-off) ပုံစံ စနစ်ကျပါသည်။");
+      }
+
+      // 3. Vocabulary 300 Match Score (25 pts)
+      const matchedVocabs = VOCAB_300.filter((v) => {
+        const clean = v.en.replace(/\.\.\./g, "").trim();
+        if (clean.length < 4) return false;
+        const escaped = clean.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        return new RegExp(`\\b${escaped}\\b`, "i").test(text);
+      }).map((v) => v.en);
+
+      let vocabScore = 0;
+      if (matchedVocabs.length >= 5) {
+        vocabScore = 25;
+        feedback.push(`🌟 Vocabulary 300 စာရင်းမှ အဆင့်မြင့် စကားလုံး (${matchedVocabs.length} မျိုး) ကို ကျွမ်းကျင်စွာ အသုံးပြုထားပါသည်။`);
+      } else if (matchedVocabs.length >= 2) {
+        vocabScore = 19;
+        feedback.push(`👍 Vocabulary 300 မှ စကားလုံး (${matchedVocabs.length} မျိုး) ပါဝင်ပါသည်။ Furthermore, Consequently, In conclusion တို့ ထပ်ဖြည့်သုံးကြည့်ပါ။`);
+      } else {
+        vocabScore = 12;
+        feedback.push(`💡 Vocabulary 300 ထဲမှ Linking Words နှင့် အဆင့်မြင့် စကားလုံးများ (crucial, beneficial, Furthermore) ထည့်သွင်းရေးသားပါ။`);
+      }
+
+      // 4. Grammar & Tone (25 pts)
+      let mechanicsScore = 25;
+      if (state.practiceType === "formal" || state.practiceType === "essay") {
+        if (/\b(i'm|don't|can't|won't|didn't|gonna|wanna|kids)\b/i.test(text)) {
+          mechanicsScore -= 6;
+          feedback.push("⚠️ Formal Letter / Essay တွင် 'I'm, don't, can't' အစား 'I am, do not, cannot' ဟု အပြည့်အစုံ ရေးသင့်ပါသည်။");
+        }
+      }
+      if (state.practiceType === "formal" && /dear sir\/madam/i.test(text) && /yours sincerely/i.test(text)) {
+        mechanicsScore -= 4;
+        feedback.push("⚠️ 'Dear Sir/Madam' ဖြင့် စတင်ပါက အဆုံးတွင် 'Yours faithfully,' ကိုသာ သုံးရပါမည်။");
+      }
+      if (/^[a-z]/.test(text)) {
+        mechanicsScore -= 4;
+        feedback.push("⚠️ စာပိုဒ်အစ စာလုံးကို Capital Letter (စာလုံးအကြီး) ဖြင့် စတင်ရေးသားပါ။");
+      }
+      if (!/[.!?]$/.test(text)) {
+        mechanicsScore -= 3;
+        feedback.push("⚠️ ဝါကျအဆုံးတွင် ပုဒ်မ (Full stop `.`) ထည့်ရန် မမေ့ပါနှင့်။");
+      }
+      if (sentences.length > 0 && wordCount / sentences.length > 32) {
+        mechanicsScore -= 3;
+        feedback.push("💡 အချို့ဝါကျများ အလွန်ရှည်လွန်းနေပါသည်။ စာကြောင်းတို (၂) ကြောင်းခွဲရေးပါက Grammar အမှား ပိုနည်းပါမည်။");
+      }
+
+      mechanicsScore = Math.max(10, mechanicsScore);
+      const totalScore = Math.min(100, lengthScore + structureScore + vocabScore + mechanicsScore);
+
+      let gradeLabel = "Grade A+ — အထူးကောင်းမွန်ပါသည် 🌟";
+      if (totalScore < 60) gradeLabel = "Grade C — ဆက်လက်ကြိုးစားပါ၊ တိုးတက်လာပါမည် 💪";
+      else if (totalScore < 75) gradeLabel = "Grade B — ကောင်းမွန်ပါသည်၊ အနည်းငယ် ထပ်ဖြည့်ပါ 👍";
+      else if (totalScore < 88) gradeLabel = "Grade A — အလွန်ကောင်းမွန်သော လက်ရာဖြစ်ပါသည် 🎉";
+
+      dom.evalEmptyState.classList.add("hidden");
+      dom.evalResultContainer.classList.remove("hidden");
+      dom.evalTotalScore.textContent = totalScore;
+      dom.evalGradeLabel.textContent = gradeLabel;
+
+      const criteria = [
+        { label: "၁။ စကားလုံးအရေအတွက်နှင့် အကြောင်းအရာ ပြည့်စုံမှု", score: lengthScore, max: 25 },
+        { label: "၂။ စာပိုဒ်ဖွဲ့စည်းပုံ (Structure & Layout)", score: structureScore, max: 25 },
+        { label: "၃။ Vocabulary 300 နှင့် Linking Words အသုံးပြုမှု", score: vocabScore, max: 25 },
+        { label: "၄။ Grammar, Tone နှင့် ပုဒ်ဖြတ်ပုဒ်ရပ် တိကျမှု", score: mechanicsScore, max: 25 }
+      ];
+
+      dom.evalCriteriaList.innerHTML = criteria
+        .map((c) => {
+          const pct = Math.round((c.score / c.max) * 100);
+          return `
+            <div class="space-y-1">
+              <div class="flex justify-between text-xs font-semibold">
+                <span>${c.label}</span>
+                <span class="text-emerald-700 dark:text-emerald-400">${c.score} / ${c.max}</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-stone-200 dark:bg-slate-800 overflow-hidden">
+                <div class="h-full bg-emerald-600 rounded-full transition-all duration-300" style="width: ${pct}%"></div>
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+
+      dom.evalFoundConnectors.innerHTML =
+        matchedVocabs.length > 0
+          ? matchedVocabs
+              .slice(0, 15)
+              .map(
+                (w) =>
+                  `<span class="px-2 py-0.5 rounded-md bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 font-semibold">${w}</span>`
+              )
+              .join("")
+          : `<span class="text-slate-500 italic">Vocabulary 300 စကားလုံး မတွေ့ရှိသေးပါ — အပေါ်မှ Toolbar သို့မဟုတ် Vocab 300 မှ ထည့်သုံးကြည့်ပါ။</span>`;
+
+      dom.evalFeedbackList.innerHTML = feedback
+        .map((f) => `<li class="leading-relaxed">${f}</li>`)
+        .join("");
+
+      showToast("ဆရာ့ အကဲဖြတ်မှတ်တမ်း ထွက်ပေါ်လာပါပြီ!");
+    }
+
+    /**
+     * =========================================================================
+     * 11. EVENT BINDINGS & INIT
+     * =========================================================================
+     */
+    function bindEvents() {
+      dom.mainTabBtns.forEach((btn) => {
+        btn.addEventListener("click", () => switchTab(btn.getAttribute("data-tab")));
+      });
+
+      dom.quickPracticeJumpBtn.addEventListener("click", () => {
+        switchTab("practice");
+        dom.practiceEditor.focus();
+      });
+
+      dom.themeToggleBtn.addEventListener("click", () => {
+        state.isDark = !state.isDark;
+        document.documentElement.classList.toggle("dark", state.isDark);
+        dom.themeIcon.textContent = state.isDark ? "☀️" : "🌙";
+        saveState();
+      });
+
+      // Tab 1 Blueprints
+      dom.blueprintToggles.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.activeBlueprint = btn.getAttribute("data-blueprint");
+          renderBlueprint();
+        });
+      });
+
+      // Tab 2 Vocab 300
+      dom.vocabViewListBtn.addEventListener("click", () => {
+        state.vocabMode = "list";
+        renderVocabSection();
+      });
+
+      dom.vocabViewFlashBtn.addEventListener("click", () => {
+        state.vocabMode = "flashcard";
+        state.fcRevealed = false;
+        renderVocabSection();
+      });
+
+      dom.vocabSearchInput.addEventListener("input", (e) => {
+        state.vocabSearch = e.target.value;
+        state.vocabPage = 1;
+        state.fcIndex = 0;
+        renderVocabSection();
+      });
+
+      dom.vocabStatusFilter.addEventListener("change", (e) => {
+        state.vocabStatus = e.target.value;
+        state.vocabPage = 1;
+        state.fcIndex = 0;
+        renderVocabSection();
+      });
+
+      const goVocabPrev = () => {
+        if (state.vocabPage > 1) {
+          state.vocabPage--;
+          renderVocabSection();
+        }
+      };
+      const goVocabNext = () => {
+        state.vocabPage++;
+        renderVocabSection();
+      };
+      dom.vocabPrevPageBtn.addEventListener("click", goVocabPrev);
+      dom.vocabPrevPageBtnBottom.addEventListener("click", goVocabPrev);
+      dom.vocabNextPageBtn.addEventListener("click", goVocabNext);
+      dom.vocabNextPageBtnBottom.addEventListener("click", goVocabNext);
+
+      // Flashcard buttons
+      dom.fcPrevBtn.addEventListener("click", () => {
+        state.fcIndex--;
+        state.fcRevealed = false;
+        renderVocabSection();
+      });
+      dom.fcNextBtn.addEventListener("click", () => {
+        state.fcIndex++;
+        state.fcRevealed = false;
+        renderVocabSection();
+      });
+      dom.fcRevealBtn.addEventListener("click", () => {
+        state.fcRevealed = !state.fcRevealed;
+        renderVocabSection();
+      });
+      dom.fcMarkLearnedBtn.addEventListener("click", () => {
+        const filtered = getFilteredVocab();
+        if (filtered[state.fcIndex]) {
+          toggleVocabLearned(filtered[state.fcIndex].id);
+        }
+      });
+
+      // Tab 3 Essay 300
+      dom.essaySearchInput.addEventListener("input", (e) => {
+        state.essaySearch = e.target.value;
+        state.essayPage = 1;
+        renderEssaysSection();
+      });
+
+      dom.essayCategorySelect.addEventListener("change", (e) => {
+        state.essayCategory = e.target.value;
+        state.essayPage = 1;
+        renderEssaysSection();
+      });
+
+      dom.essayStatusSelect.addEventListener("change", (e) => {
+        state.essayStatus = e.target.value;
+        state.essayPage = 1;
+        renderEssaysSection();
+      });
+
+      dom.essayPrevPageBtn.addEventListener("click", () => {
+        if (state.essayPage > 1) {
+          state.essayPage--;
+          renderEssaysSection();
+        }
+      });
+
+      dom.essayNextPageBtn.addEventListener("click", () => {
+        state.essayPage++;
+        renderEssaysSection();
+      });
+
+      dom.toggleMemorizedEssayBtn.addEventListener("click", () => {
+        const id = state.selectedEssayId;
+        if (state.memorizedEssayIds.includes(id)) {
+          state.memorizedEssayIds = state.memorizedEssayIds.filter((x) => x !== id);
+        } else {
+          state.memorizedEssayIds.push(id);
+        }
+        saveState();
+        updateHeaderCounters();
+        renderEssaysSection();
+      });
+
+      dom.copyModelBtn.addEventListener("click", () => {
+        const current = ESSAYS_300.find((e) => e.id === state.selectedEssayId) || ESSAYS_300[0];
+        const fullText = `${current.titleEn}\n\n` + current.paragraphs.map((p) => p.text).join("\n\n");
+        copyTextSafe(fullText, `Essay #${current.id} ကို ကူးယူပြီးပါပြီ!`);
+      });
+
+      dom.loadModelToPracticeBtn.addEventListener("click", () => {
+        const current = ESSAYS_300.find((e) => e.id === state.selectedEssayId) || ESSAYS_300[0];
+        setPracticeType(current.type);
+        dom.customTopicInput.value = current.titleEn;
+        dom.practiceEditor.value = current.paragraphs.map((p) => p.text).join("\n\n");
+        updateLiveStats();
+        switchTab("practice");
+        showToast(`Essay #${current.id} ကို Editor ထဲသို့ ထည့်သွင်းပြီးပါပြီ!`);
+      });
+
+      dom.prevEssayReaderBtn.addEventListener("click", () => {
+        if (state.selectedEssayId > 1) {
+          state.selectedEssayId--;
+          renderEssaysSection();
+        }
+      });
+
+      dom.nextEssayReaderBtn.addEventListener("click", () => {
+        if (state.selectedEssayId < ESSAYS_300.length) {
+          state.selectedEssayId++;
+          renderEssaysSection();
+        }
+      });
+
+      // Tab 4 Practice Controls
+      dom.wtypeBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setPracticeType(btn.getAttribute("data-wtype"));
+        });
+      });
+
+      dom.practiceTopicSelect.addEventListener("change", (e) => {
+        dom.customTopicInput.value = e.target.value;
+      });
+
+      dom.insertStarterTemplateBtn.addEventListener("click", () => {
+        const bp = BLUEPRINTS[state.practiceType] || BLUEPRINTS.essay;
+        dom.practiceEditor.value = bp.steps.map((s) => s.template).join("\n\n");
+        updateLiveStats();
+        showToast("အခြေခံ ပုံစံခွက် (Template) ထည့်သွင်းပြီးပါပြီ!");
+      });
+
+      dom.practiceEditor.addEventListener("input", updateLiveStats);
+
+      dom.copyPracticeBtn.addEventListener("click", () => {
+        const title = dom.customTopicInput.value.trim();
+        const body = dom.practiceEditor.value.trim();
+        if (!body) {
+          showToast("ကူးယူရန် စာသား မရှိသေးပါ။");
+          return;
+        }
+        copyTextSafe(`${title}\n\n${body}`, "သင့်စာကို ကူးယူပြီးပါပြီ!");
+      });
+
+      dom.clearPracticeBtn.addEventListener("click", () => {
+        dom.practiceEditor.value = "";
+        updateLiveStats();
+        dom.evalResultContainer.classList.add("hidden");
+        dom.evalEmptyState.classList.remove("hidden");
+      });
+
+      dom.evaluateBtn.addEventListener("click", evaluateStudentWriting);
+    }
+
+    function initApp() {
+      loadSavedState();
+      if (state.isDark) {
+        document.documentElement.classList.add("dark");
+        dom.themeIcon.textContent = "☀️";
+      }
+
+      updateHeaderCounters();
+      renderBlueprint();
+      renderVocabCategories();
+      renderVocabSection();
+      populateEssayCategorySelect();
+      renderEssaysSection();
+      setPracticeType("essay");
+      renderQuickInsertToolbar();
+      updateLiveStats();
+      bindEvents();
+    }
+
+    window.addEventListener("DOMContentLoaded", initApp);
+  </script>
+</body>
+</html>
